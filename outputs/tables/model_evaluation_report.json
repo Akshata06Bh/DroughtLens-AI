@@ -1,0 +1,1105 @@
+{
+  "metadata": {
+    "generated_utc": "2026-12-15T19:07:49.025687+00:00",
+    "classification": {
+      "artifact": "models/drought_classifier.joblib",
+      "selected_model": "Gradient Boosting",
+      "selection_justification": "Gradient Boosting achieved the highest chronological validation (2023) Macro-F1 (0.7724) with High-severity recall (0.8824) and strong unseen test generalization (Test Accuracy=0.775, Test Macro-F1=0.7729).",
+      "target": "Drought_Severity_Label",
+      "input_features": [
+        "Month",
+        "Rainfall_mm",
+        "Temperature_C",
+        "Temp_Max_C",
+        "Temp_Min_C",
+        "Humidity_pct",
+        "Soil_Moisture_pct",
+        "Solar_Radiation_MJ_m2_day",
+        "Diurnal_Temp_Range_C",
+        "District",
+        "Season"
+      ],
+      "excluded_leakage_columns": [
+        "Drought_Index",
+        "Drought_Severity_Code",
+        "Rainfall_Anomaly_pct"
+      ],
+      "split_strategy": {
+        "train": "2015-2022 (n=480)",
+        "validation": "2023 (n=60)",
+        "test": "2024-2025 (n=120)",
+        "group_cv": "5-fold GroupKFold by District on training split"
+      },
+      "is_synthetic_target": false
+    },
+    "regression": {
+      "artifact": "models/yield_regressor.joblib",
+      "selected_model": "Polynomial (Deg-2 Ridge)",
+      "selection_criterion": "Lowest chronological Validation (2023) RMSE",
+      "target": "Crop_Yield_ton_ha",
+      "excluded_leakage_columns": [
+        "Production_tonnes",
+        "Cultivated_Area_ha",
+        "Mean_Drought_Index",
+        "High_Drought_Months"
+      ],
+      "split_strategy": {
+        "train_years": "2015-2022 (n=280)",
+        "validation_year": "2023 (n=35)",
+        "test_years": "2024-2025 (n=70)"
+      },
+      "is_synthetic_target": true,
+      "disclaimer": "Crop yield targets come from the separately labelled synthetic agronomic demonstration dataset; real-world yield accuracy is not claimed."
+    }
+  },
+  "regression_comparison": [
+    {
+      "model": "Simple Linear Regression (Rainfall only)",
+      "cv_rmse_mean": 0.3371,
+      "train_metrics": {
+        "mae": 0.2663,
+        "mse": 0.1129,
+        "rmse": 0.336,
+        "r2": 0.7236,
+        "adjusted_r2": 0.7226
+      },
+      "val_metrics": {
+        "mae": 0.1981,
+        "mse": 0.0608,
+        "rmse": 0.2465,
+        "r2": 0.7646,
+        "adjusted_r2": 0.7575
+      },
+      "test_metrics": {
+        "mae": 0.272,
+        "mse": 0.1021,
+        "rmse": 0.3195,
+        "r2": 0.7778,
+        "adjusted_r2": 0.7745
+      }
+    },
+    {
+      "model": "Multiple Linear Regression",
+      "cv_rmse_mean": 0.18,
+      "cv_rmse_std": 0.0273,
+      "train_metrics": {
+        "mae": 0.13,
+        "mse": 0.0298,
+        "rmse": 0.1727,
+        "r2": 0.927,
+        "adjusted_r2": 0.921
+      },
+      "val_metrics": {
+        "mae": 0.1286,
+        "mse": 0.0224,
+        "rmse": 0.1496,
+        "r2": 0.9133,
+        "adjusted_r2": 0.7733
+      },
+      "test_metrics": {
+        "mae": 0.1232,
+        "mse": 0.026,
+        "rmse": 0.1612,
+        "r2": 0.9434,
+        "adjusted_r2": 0.9186
+      }
+    },
+    {
+      "model": "Polynomial (Deg-2 Ridge)",
+      "cv_rmse_mean": 0.1576,
+      "cv_rmse_std": 0.0331,
+      "train_metrics": {
+        "mae": 0.1012,
+        "mse": 0.0179,
+        "rmse": 0.1339,
+        "r2": 0.9561,
+        "adjusted_r2": 0.9526
+      },
+      "val_metrics": {
+        "mae": 0.0837,
+        "mse": 0.0111,
+        "rmse": 0.1053,
+        "r2": 0.957,
+        "adjusted_r2": 0.8876
+      },
+      "test_metrics": {
+        "mae": 0.1271,
+        "mse": 0.0276,
+        "rmse": 0.1661,
+        "r2": 0.9399,
+        "adjusted_r2": 0.9137
+      }
+    },
+    {
+      "model": "Decision Tree Regressor",
+      "cv_rmse_mean": 0.2086,
+      "cv_rmse_std": 0.0302,
+      "train_metrics": {
+        "mae": 0.0955,
+        "mse": 0.0152,
+        "rmse": 0.1232,
+        "r2": 0.9628,
+        "adjusted_r2": 0.9598
+      },
+      "val_metrics": {
+        "mae": 0.1154,
+        "mse": 0.0211,
+        "rmse": 0.1452,
+        "r2": 0.9183,
+        "adjusted_r2": 0.7864
+      },
+      "test_metrics": {
+        "mae": 0.1273,
+        "mse": 0.0282,
+        "rmse": 0.1679,
+        "r2": 0.9386,
+        "adjusted_r2": 0.9117
+      }
+    },
+    {
+      "model": "Random Forest Regressor",
+      "cv_rmse_mean": 0.1624,
+      "cv_rmse_std": 0.0266,
+      "train_metrics": {
+        "mae": 0.0518,
+        "mse": 0.005,
+        "rmse": 0.0708,
+        "r2": 0.9877,
+        "adjusted_r2": 0.9867
+      },
+      "val_metrics": {
+        "mae": 0.1067,
+        "mse": 0.0165,
+        "rmse": 0.1284,
+        "r2": 0.9362,
+        "adjusted_r2": 0.833
+      },
+      "test_metrics": {
+        "mae": 0.0952,
+        "mse": 0.0169,
+        "rmse": 0.1301,
+        "r2": 0.9631,
+        "adjusted_r2": 0.947
+      }
+    },
+    {
+      "model": "Gradient Boosting Regressor",
+      "cv_rmse_mean": 0.1213,
+      "cv_rmse_std": 0.0188,
+      "train_metrics": {
+        "mae": 0.0434,
+        "mse": 0.0029,
+        "rmse": 0.0537,
+        "r2": 0.9929,
+        "adjusted_r2": 0.9924
+      },
+      "val_metrics": {
+        "mae": 0.1134,
+        "mse": 0.019,
+        "rmse": 0.138,
+        "r2": 0.9263,
+        "adjusted_r2": 0.8071
+      },
+      "test_metrics": {
+        "mae": 0.0868,
+        "mse": 0.0134,
+        "rmse": 0.1156,
+        "r2": 0.9709,
+        "adjusted_r2": 0.9581
+      }
+    }
+  ],
+  "classification_comparison": [
+    {
+      "model": "Logistic Regression",
+      "stratified_cv_macro_f1": 0.7956,
+      "district_group_cv_macro_f1": 0.7067,
+      "train_metrics": {
+        "accuracy": 0.8208,
+        "macro_precision": 0.8247,
+        "macro_recall": 0.8208,
+        "macro_f1": 0.8218,
+        "high_drought_precision": 0.8176,
+        "high_drought_recall": 0.8688,
+        "high_drought_f1": 0.8424,
+        "roc_auc_macro_ovr": 0.9411,
+        "confusion_matrix": [
+          [
+            135,
+            23,
+            2
+          ],
+          [
+            11,
+            120,
+            29
+          ],
+          [
+            0,
+            21,
+            139
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.9247,
+            "recall": 0.8438,
+            "f1_score": 0.8824,
+            "support": 160
+          },
+          "Moderate": {
+            "precision": 0.7317,
+            "recall": 0.75,
+            "f1_score": 0.7407,
+            "support": 160
+          },
+          "High": {
+            "precision": 0.8176,
+            "recall": 0.8688,
+            "f1_score": 0.8424,
+            "support": 160
+          }
+        }
+      },
+      "val_metrics": {
+        "accuracy": 0.7167,
+        "macro_precision": 0.754,
+        "macro_recall": 0.726,
+        "macro_f1": 0.7174,
+        "high_drought_precision": 0.5769,
+        "high_drought_recall": 0.8824,
+        "high_drought_f1": 0.6977,
+        "roc_auc_macro_ovr": 0.8604,
+        "confusion_matrix": [
+          [
+            12,
+            3,
+            5
+          ],
+          [
+            1,
+            16,
+            6
+          ],
+          [
+            0,
+            2,
+            15
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.9231,
+            "recall": 0.6,
+            "f1_score": 0.7273,
+            "support": 20
+          },
+          "Moderate": {
+            "precision": 0.7619,
+            "recall": 0.6957,
+            "f1_score": 0.7273,
+            "support": 23
+          },
+          "High": {
+            "precision": 0.5769,
+            "recall": 0.8824,
+            "f1_score": 0.6977,
+            "support": 17
+          }
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.85,
+        "macro_precision": 0.8472,
+        "macro_recall": 0.8543,
+        "macro_f1": 0.8498,
+        "high_drought_precision": 0.8276,
+        "high_drought_recall": 0.8571,
+        "high_drought_f1": 0.8421,
+        "roc_auc_macro_ovr": 0.9521,
+        "confusion_matrix": [
+          [
+            40,
+            3,
+            0
+          ],
+          [
+            6,
+            38,
+            5
+          ],
+          [
+            0,
+            4,
+            24
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.8696,
+            "recall": 0.9302,
+            "f1_score": 0.8989,
+            "support": 43
+          },
+          "Moderate": {
+            "precision": 0.8444,
+            "recall": 0.7755,
+            "f1_score": 0.8085,
+            "support": 49
+          },
+          "High": {
+            "precision": 0.8276,
+            "recall": 0.8571,
+            "f1_score": 0.8421,
+            "support": 28
+          }
+        }
+      },
+      "overfitting_gap_acc": 0.1041
+    },
+    {
+      "model": "K-Nearest Neighbors (k=7)",
+      "stratified_cv_macro_f1": 0.7267,
+      "district_group_cv_macro_f1": 0.7136,
+      "train_metrics": {
+        "accuracy": 0.7896,
+        "macro_precision": 0.7917,
+        "macro_recall": 0.7896,
+        "macro_f1": 0.7899,
+        "high_drought_precision": 0.7688,
+        "high_drought_recall": 0.8313,
+        "high_drought_f1": 0.7988,
+        "roc_auc_macro_ovr": 0.9342,
+        "confusion_matrix": [
+          [
+            133,
+            20,
+            7
+          ],
+          [
+            14,
+            113,
+            33
+          ],
+          [
+            3,
+            24,
+            133
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.8867,
+            "recall": 0.8313,
+            "f1_score": 0.8581,
+            "support": 160
+          },
+          "Moderate": {
+            "precision": 0.7197,
+            "recall": 0.7063,
+            "f1_score": 0.7129,
+            "support": 160
+          },
+          "High": {
+            "precision": 0.7688,
+            "recall": 0.8313,
+            "f1_score": 0.7988,
+            "support": 160
+          }
+        }
+      },
+      "val_metrics": {
+        "accuracy": 0.65,
+        "macro_precision": 0.6538,
+        "macro_recall": 0.6629,
+        "macro_f1": 0.6525,
+        "high_drought_precision": 0.6364,
+        "high_drought_recall": 0.8235,
+        "high_drought_f1": 0.7179,
+        "roc_auc_macro_ovr": 0.8189,
+        "confusion_matrix": [
+          [
+            12,
+            5,
+            3
+          ],
+          [
+            5,
+            13,
+            5
+          ],
+          [
+            0,
+            3,
+            14
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.7059,
+            "recall": 0.6,
+            "f1_score": 0.6486,
+            "support": 20
+          },
+          "Moderate": {
+            "precision": 0.619,
+            "recall": 0.5652,
+            "f1_score": 0.5909,
+            "support": 23
+          },
+          "High": {
+            "precision": 0.6364,
+            "recall": 0.8235,
+            "f1_score": 0.7179,
+            "support": 17
+          }
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.7917,
+        "macro_precision": 0.7891,
+        "macro_recall": 0.808,
+        "macro_f1": 0.7908,
+        "high_drought_precision": 0.6579,
+        "high_drought_recall": 0.8929,
+        "high_drought_f1": 0.7576,
+        "roc_auc_macro_ovr": 0.9157,
+        "confusion_matrix": [
+          [
+            36,
+            5,
+            2
+          ],
+          [
+            4,
+            34,
+            11
+          ],
+          [
+            0,
+            3,
+            25
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.9,
+            "recall": 0.8372,
+            "f1_score": 0.8675,
+            "support": 43
+          },
+          "Moderate": {
+            "precision": 0.8095,
+            "recall": 0.6939,
+            "f1_score": 0.7473,
+            "support": 49
+          },
+          "High": {
+            "precision": 0.6579,
+            "recall": 0.8929,
+            "f1_score": 0.7576,
+            "support": 28
+          }
+        }
+      },
+      "overfitting_gap_acc": 0.1396
+    },
+    {
+      "model": "Gaussian Naive Bayes",
+      "stratified_cv_macro_f1": 0.6234,
+      "district_group_cv_macro_f1": 0.5179,
+      "train_metrics": {
+        "accuracy": 0.6292,
+        "macro_precision": 0.626,
+        "macro_recall": 0.6292,
+        "macro_f1": 0.6261,
+        "high_drought_precision": 0.5989,
+        "high_drought_recall": 0.6813,
+        "high_drought_f1": 0.6374,
+        "roc_auc_macro_ovr": 0.8138,
+        "confusion_matrix": [
+          [
+            124,
+            22,
+            14
+          ],
+          [
+            32,
+            69,
+            59
+          ],
+          [
+            1,
+            50,
+            109
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.7898,
+            "recall": 0.775,
+            "f1_score": 0.7823,
+            "support": 160
+          },
+          "Moderate": {
+            "precision": 0.4894,
+            "recall": 0.4313,
+            "f1_score": 0.4585,
+            "support": 160
+          },
+          "High": {
+            "precision": 0.5989,
+            "recall": 0.6813,
+            "f1_score": 0.6374,
+            "support": 160
+          }
+        }
+      },
+      "val_metrics": {
+        "accuracy": 0.4167,
+        "macro_precision": 0.4219,
+        "macro_recall": 0.4242,
+        "macro_f1": 0.42,
+        "high_drought_precision": 0.3182,
+        "high_drought_recall": 0.4118,
+        "high_drought_f1": 0.359,
+        "roc_auc_macro_ovr": 0.6404,
+        "confusion_matrix": [
+          [
+            12,
+            3,
+            5
+          ],
+          [
+            7,
+            6,
+            10
+          ],
+          [
+            0,
+            10,
+            7
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.6316,
+            "recall": 0.6,
+            "f1_score": 0.6154,
+            "support": 20
+          },
+          "Moderate": {
+            "precision": 0.3158,
+            "recall": 0.2609,
+            "f1_score": 0.2857,
+            "support": 23
+          },
+          "High": {
+            "precision": 0.3182,
+            "recall": 0.4118,
+            "f1_score": 0.359,
+            "support": 17
+          }
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.7417,
+        "macro_precision": 0.7397,
+        "macro_recall": 0.7672,
+        "macro_f1": 0.742,
+        "high_drought_precision": 0.625,
+        "high_drought_recall": 0.8929,
+        "high_drought_f1": 0.7353,
+        "roc_auc_macro_ovr": 0.8744,
+        "confusion_matrix": [
+          [
+            36,
+            7,
+            0
+          ],
+          [
+            6,
+            28,
+            15
+          ],
+          [
+            0,
+            3,
+            25
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.8571,
+            "recall": 0.8372,
+            "f1_score": 0.8471,
+            "support": 43
+          },
+          "Moderate": {
+            "precision": 0.7368,
+            "recall": 0.5714,
+            "f1_score": 0.6437,
+            "support": 49
+          },
+          "High": {
+            "precision": 0.625,
+            "recall": 0.8929,
+            "f1_score": 0.7353,
+            "support": 28
+          }
+        }
+      },
+      "overfitting_gap_acc": 0.2125
+    },
+    {
+      "model": "CART Decision Tree (depth=8)",
+      "stratified_cv_macro_f1": 0.7688,
+      "district_group_cv_macro_f1": 0.6801,
+      "train_metrics": {
+        "accuracy": 0.8875,
+        "macro_precision": 0.8909,
+        "macro_recall": 0.8875,
+        "macro_f1": 0.8881,
+        "high_drought_precision": 0.8757,
+        "high_drought_recall": 0.925,
+        "high_drought_f1": 0.8997,
+        "roc_auc_macro_ovr": 0.9766,
+        "confusion_matrix": [
+          [
+            140,
+            16,
+            4
+          ],
+          [
+            5,
+            138,
+            17
+          ],
+          [
+            0,
+            12,
+            148
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.9655,
+            "recall": 0.875,
+            "f1_score": 0.918,
+            "support": 160
+          },
+          "Moderate": {
+            "precision": 0.8313,
+            "recall": 0.8625,
+            "f1_score": 0.8466,
+            "support": 160
+          },
+          "High": {
+            "precision": 0.8757,
+            "recall": 0.925,
+            "f1_score": 0.8997,
+            "support": 160
+          }
+        }
+      },
+      "val_metrics": {
+        "accuracy": 0.7,
+        "macro_precision": 0.7386,
+        "macro_recall": 0.7064,
+        "macro_f1": 0.708,
+        "high_drought_precision": 0.7,
+        "high_drought_recall": 0.8235,
+        "high_drought_f1": 0.7568,
+        "roc_auc_macro_ovr": 0.8444,
+        "confusion_matrix": [
+          [
+            12,
+            8,
+            0
+          ],
+          [
+            1,
+            16,
+            6
+          ],
+          [
+            0,
+            3,
+            14
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.9231,
+            "recall": 0.6,
+            "f1_score": 0.7273,
+            "support": 20
+          },
+          "Moderate": {
+            "precision": 0.5926,
+            "recall": 0.6957,
+            "f1_score": 0.64,
+            "support": 23
+          },
+          "High": {
+            "precision": 0.7,
+            "recall": 0.8235,
+            "f1_score": 0.7568,
+            "support": 17
+          }
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.7583,
+        "macro_precision": 0.7521,
+        "macro_recall": 0.7706,
+        "macro_f1": 0.7569,
+        "high_drought_precision": 0.6571,
+        "high_drought_recall": 0.8214,
+        "high_drought_f1": 0.7302,
+        "roc_auc_macro_ovr": 0.8837,
+        "confusion_matrix": [
+          [
+            36,
+            5,
+            2
+          ],
+          [
+            7,
+            32,
+            10
+          ],
+          [
+            0,
+            5,
+            23
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.8372,
+            "recall": 0.8372,
+            "f1_score": 0.8372,
+            "support": 43
+          },
+          "Moderate": {
+            "precision": 0.7619,
+            "recall": 0.6531,
+            "f1_score": 0.7033,
+            "support": 49
+          },
+          "High": {
+            "precision": 0.6571,
+            "recall": 0.8214,
+            "f1_score": 0.7302,
+            "support": 28
+          }
+        }
+      },
+      "overfitting_gap_acc": 0.1875
+    },
+    {
+      "model": "Random Forest",
+      "stratified_cv_macro_f1": 0.8173,
+      "district_group_cv_macro_f1": 0.7192,
+      "train_metrics": {
+        "accuracy": 0.9729,
+        "macro_precision": 0.9735,
+        "macro_recall": 0.9729,
+        "macro_f1": 0.973,
+        "high_drought_precision": 0.9695,
+        "high_drought_recall": 0.9938,
+        "high_drought_f1": 0.9815,
+        "roc_auc_macro_ovr": 0.9991,
+        "confusion_matrix": [
+          [
+            153,
+            7,
+            0
+          ],
+          [
+            0,
+            155,
+            5
+          ],
+          [
+            0,
+            1,
+            159
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 1.0,
+            "recall": 0.9563,
+            "f1_score": 0.9776,
+            "support": 160
+          },
+          "Moderate": {
+            "precision": 0.9509,
+            "recall": 0.9688,
+            "f1_score": 0.9598,
+            "support": 160
+          },
+          "High": {
+            "precision": 0.9695,
+            "recall": 0.9938,
+            "f1_score": 0.9815,
+            "support": 160
+          }
+        }
+      },
+      "val_metrics": {
+        "accuracy": 0.7,
+        "macro_precision": 0.7438,
+        "macro_recall": 0.7013,
+        "macro_f1": 0.708,
+        "high_drought_precision": 0.7222,
+        "high_drought_recall": 0.7647,
+        "high_drought_f1": 0.7429,
+        "roc_auc_macro_ovr": 0.9031,
+        "confusion_matrix": [
+          [
+            12,
+            8,
+            0
+          ],
+          [
+            1,
+            17,
+            5
+          ],
+          [
+            0,
+            4,
+            13
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.9231,
+            "recall": 0.6,
+            "f1_score": 0.7273,
+            "support": 20
+          },
+          "Moderate": {
+            "precision": 0.5862,
+            "recall": 0.7391,
+            "f1_score": 0.6538,
+            "support": 23
+          },
+          "High": {
+            "precision": 0.7222,
+            "recall": 0.7647,
+            "f1_score": 0.7429,
+            "support": 17
+          }
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.8,
+        "macro_precision": 0.8033,
+        "macro_recall": 0.8036,
+        "macro_f1": 0.8006,
+        "high_drought_precision": 0.7188,
+        "high_drought_recall": 0.8214,
+        "high_drought_f1": 0.7667,
+        "roc_auc_macro_ovr": 0.9576,
+        "confusion_matrix": [
+          [
+            35,
+            8,
+            0
+          ],
+          [
+            2,
+            38,
+            9
+          ],
+          [
+            0,
+            5,
+            23
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.9459,
+            "recall": 0.814,
+            "f1_score": 0.875,
+            "support": 43
+          },
+          "Moderate": {
+            "precision": 0.7451,
+            "recall": 0.7755,
+            "f1_score": 0.76,
+            "support": 49
+          },
+          "High": {
+            "precision": 0.7188,
+            "recall": 0.8214,
+            "f1_score": 0.7667,
+            "support": 28
+          }
+        }
+      },
+      "overfitting_gap_acc": 0.2729
+    },
+    {
+      "model": "Gradient Boosting",
+      "stratified_cv_macro_f1": 0.8359,
+      "district_group_cv_macro_f1": 0.7068,
+      "train_metrics": {
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "high_drought_precision": 1.0,
+        "high_drought_recall": 1.0,
+        "high_drought_f1": 1.0,
+        "roc_auc_macro_ovr": 1.0,
+        "confusion_matrix": [
+          [
+            160,
+            0,
+            0
+          ],
+          [
+            0,
+            160,
+            0
+          ],
+          [
+            0,
+            0,
+            160
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 160
+          },
+          "Moderate": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 160
+          },
+          "High": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 160
+          }
+        }
+      },
+      "val_metrics": {
+        "accuracy": 0.7667,
+        "macro_precision": 0.776,
+        "macro_recall": 0.776,
+        "macro_f1": 0.7724,
+        "high_drought_precision": 0.75,
+        "high_drought_recall": 0.8824,
+        "high_drought_f1": 0.8108,
+        "roc_auc_macro_ovr": 0.9024,
+        "confusion_matrix": [
+          [
+            15,
+            5,
+            0
+          ],
+          [
+            2,
+            16,
+            5
+          ],
+          [
+            0,
+            2,
+            15
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.8824,
+            "recall": 0.75,
+            "f1_score": 0.8108,
+            "support": 20
+          },
+          "Moderate": {
+            "precision": 0.6957,
+            "recall": 0.6957,
+            "f1_score": 0.6957,
+            "support": 23
+          },
+          "High": {
+            "precision": 0.75,
+            "recall": 0.8824,
+            "f1_score": 0.8108,
+            "support": 17
+          }
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.775,
+        "macro_precision": 0.7673,
+        "macro_recall": 0.7861,
+        "macro_f1": 0.7729,
+        "high_drought_precision": 0.6765,
+        "high_drought_recall": 0.8214,
+        "high_drought_f1": 0.7419,
+        "roc_auc_macro_ovr": 0.9417,
+        "confusion_matrix": [
+          [
+            38,
+            5,
+            0
+          ],
+          [
+            6,
+            32,
+            11
+          ],
+          [
+            0,
+            5,
+            23
+          ]
+        ],
+        "per_class_report": {
+          "Low": {
+            "precision": 0.8636,
+            "recall": 0.8837,
+            "f1_score": 0.8736,
+            "support": 43
+          },
+          "Moderate": {
+            "precision": 0.7619,
+            "recall": 0.6531,
+            "f1_score": 0.7033,
+            "support": 49
+          },
+          "High": {
+            "precision": 0.6765,
+            "recall": 0.8214,
+            "f1_score": 0.7419,
+            "support": 28
+          }
+        }
+      },
+      "overfitting_gap_acc": 0.2333
+    }
+  ],
+  "leakage_audit": {
+    "drought_classifier_leakage_free": true,
+    "yield_regressor_leakage_free": true,
+    "notes": [
+      "Drought_Index, Drought_Severity_Code, and Rainfall_Anomaly_pct are excluded from drought classifier inputs.",
+      "Production_tonnes, Cultivated_Area_ha, Mean_Drought_Index, and High_Drought_Months are excluded from yield regressor inputs.",
+      "All scalers, encoders, and climatological thresholds were fitted strictly on 2015-2022 training data."
+    ]
+  }
+}

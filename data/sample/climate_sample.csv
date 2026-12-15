@@ -1,0 +1,16 @@
+District,State,Latitude,Longitude,Agro_Zone,Year,Month,Quarter,Season,Rainfall_mm,Temperature_C,Temp_Max_C,Temp_Min_C,Humidity_pct,Soil_Moisture_pct,Solar_Radiation_MJ_m2_day,Data_Source,Is_Synthetic
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2015,1,Q1,Rabi,5.27,20.42,31.44,8.44,45.75,60.0,16.84,NASA_POWER_AG_MERRA2,False
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2015,2,Q1,Rabi,14.84,23.96,35.26,13.37,29.89,59.0,20.92,NASA_POWER_AG_MERRA2,False
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2015,3,Q1,Rabi,39.37,26.05,39.01,10.37,45.26,61.0,22.43,NASA_POWER_AG_MERRA2,False
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2015,4,Q2,Zaid,14.1,30.18,42.35,17.28,35.7,60.0,24.82,NASA_POWER_AG_MERRA2,False
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2015,5,Q2,Zaid,39.06,31.61,42.35,21.64,43.24,60.0,25.22,NASA_POWER_AG_MERRA2,False
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2015,6,Q2,Kharif,156.6,27.74,40.35,21.27,67.01,66.0,19.05,NASA_POWER_AG_MERRA2,False
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2015,7,Q3,Kharif,27.9,26.66,35.51,21.59,71.5,64.0,17.0,NASA_POWER_AG_MERRA2,False
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2015,8,Q3,Kharif,56.11,26.45,34.73,21.31,71.55,63.0,15.84,NASA_POWER_AG_MERRA2,False
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2015,9,Q3,Kharif,199.2,25.93,35.17,17.73,73.28,67.0,17.73,NASA_POWER_AG_MERRA2,False
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2015,10,Q4,Kharif,44.95,26.08,34.52,18.24,64.6,66.0,17.81,NASA_POWER_AG_MERRA2,False
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2015,11,Q4,Rabi,25.8,24.36,33.92,15.03,53.83,61.0,16.11,NASA_POWER_AG_MERRA2,False
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2015,12,Q4,Rabi,0.0,22.89,34.08,9.04,36.14,60.0,16.92,NASA_POWER_AG_MERRA2,False
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2016,1,Q1,Rabi,0.0,21.87,35.17,9.64,28.35,59.0,17.56,NASA_POWER_AG_MERRA2,False
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2016,2,Q1,Rabi,1.45,25.69,38.45,12.63,30.77,59.0,20.26,NASA_POWER_AG_MERRA2,False
+Ahilyanagar,Maharashtra,19.0948,74.748,Scarcity Zone,2016,3,Q1,Rabi,11.47,28.96,40.2,16.04,28.04,59.0,22.99,NASA_POWER_AG_MERRA2,False

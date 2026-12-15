@@ -1,0 +1,194 @@
+{
+  "disclaimer": "Global and local feature attributions reflect predictive contribution inside the trained statistical/ML model and do NOT establish physical causation.",
+  "drought_classifier_permutation_importance": [
+    {
+      "feature": "Rainfall_mm",
+      "importance_mean": 0.2648,
+      "importance_std": 0.0413
+    },
+    {
+      "feature": "Humidity_pct",
+      "importance_mean": 0.1538,
+      "importance_std": 0.0357
+    },
+    {
+      "feature": "Soil_Moisture_pct",
+      "importance_mean": 0.0857,
+      "importance_std": 0.0297
+    },
+    {
+      "feature": "Temp_Max_C",
+      "importance_mean": 0.0511,
+      "importance_std": 0.0221
+    },
+    {
+      "feature": "Month",
+      "importance_mean": 0.0238,
+      "importance_std": 0.0233
+    },
+    {
+      "feature": "Season",
+      "importance_mean": 0.0222,
+      "importance_std": 0.0113
+    },
+    {
+      "feature": "Temperature_C",
+      "importance_mean": -0.0022,
+      "importance_std": 0.0219
+    },
+    {
+      "feature": "Solar_Radiation_MJ_m2_day",
+      "importance_mean": -0.012,
+      "importance_std": 0.0152
+    },
+    {
+      "feature": "District",
+      "importance_mean": -0.0122,
+      "importance_std": 0.009
+    },
+    {
+      "feature": "Diurnal_Temp_Range_C",
+      "importance_mean": -0.0144,
+      "importance_std": 0.0088
+    },
+    {
+      "feature": "Temp_Min_C",
+      "importance_mean": -0.0161,
+      "importance_std": 0.018
+    }
+  ],
+  "yield_regressor_permutation_importance": [
+    {
+      "feature": "Synthetic_NDVI_Proxy",
+      "importance_mean": 0.2203,
+      "importance_std": 0.026
+    },
+    {
+      "feature": "Seasonal_Rainfall_mm",
+      "importance_mean": 0.1478,
+      "importance_std": 0.0193
+    },
+    {
+      "feature": "Crop_Name",
+      "importance_mean": 0.1407,
+      "importance_std": 0.0104
+    },
+    {
+      "feature": "Season",
+      "importance_mean": 0.1036,
+      "importance_std": 0.0089
+    },
+    {
+      "feature": "District",
+      "importance_mean": 0.0781,
+      "importance_std": 0.0127
+    },
+    {
+      "feature": "Mean_Soil_Moisture_pct",
+      "importance_mean": 0.0763,
+      "importance_std": 0.0114
+    },
+    {
+      "feature": "Mean_Humidity_pct",
+      "importance_mean": 0.0745,
+      "importance_std": 0.0106
+    },
+    {
+      "feature": "Mean_Temperature_C",
+      "importance_mean": 0.0486,
+      "importance_std": 0.0176
+    },
+    {
+      "feature": "Mean_Solar_Rad_MJ",
+      "importance_mean": 0.0418,
+      "importance_std": 0.0122
+    }
+  ],
+  "mlr_linear_coefficients": [
+    {
+      "feature": "Synthetic_NDVI_Proxy",
+      "coefficient": 0.3657
+    },
+    {
+      "feature": "Crop_Name_Gram",
+      "coefficient": -0.2761
+    },
+    {
+      "feature": "Crop_Name_Wheat",
+      "coefficient": 0.259
+    },
+    {
+      "feature": "Crop_Name_Bajra",
+      "coefficient": -0.2557
+    },
+    {
+      "feature": "Season_Zaid",
+      "coefficient": 0.232
+    },
+    {
+      "feature": "Crop_Name_Groundnut",
+      "coefficient": 0.232
+    },
+    {
+      "feature": "Mean_Solar_Rad_MJ",
+      "coefficient": -0.196
+    },
+    {
+      "feature": "Crop_Name_Soybean",
+      "coefficient": 0.1803
+    },
+    {
+      "feature": "Season_Rabi",
+      "coefficient": -0.1741
+    },
+    {
+      "feature": "District_Solapur",
+      "coefficient": -0.1724
+    },
+    {
+      "feature": "District_Satara",
+      "coefficient": 0.1616
+    },
+    {
+      "feature": "Crop_Name_Jowar",
+      "coefficient": -0.157
+    },
+    {
+      "feature": "District_Ahilyanagar",
+      "coefficient": -0.1048
+    },
+    {
+      "feature": "District_Pune",
+      "coefficient": 0.0759
+    },
+    {
+      "feature": "Mean_Soil_Moisture_pct",
+      "coefficient": 0.0599
+    },
+    {
+      "feature": "Season_Kharif",
+      "coefficient": -0.0579
+    },
+    {
+      "feature": "District_Nashik",
+      "coefficient": 0.0397
+    },
+    {
+      "feature": "Mean_Temperature_C",
+      "coefficient": -0.0344
+    },
+    {
+      "feature": "Crop_Name_Cotton",
+      "coefficient": 0.0175
+    },
+    {
+      "feature": "Mean_Humidity_pct",
+      "coefficient": -0.006
+    },
+    {
+      "feature": "Seasonal_Rainfall_mm",
+      "coefficient": -0.0027
+    }
+  ],
+  "cart_decision_rules": "|--- Humidity_pct <= 0.87\n|   |--- Temp_Max_C <= -0.38\n|   |   |--- Temp_Max_C <= -1.20\n|   |   |   |--- District_Pune <= 0.50\n|   |   |   |   |--- class: Low\n|   |   |   |--- District_Pune >  0.50\n|   |   |   |   |--- class: Low\n|   |   |--- Temp_Max_C >  -1.20\n|   |   |   |--- Soil_Moisture_pct <= 1.10\n|   |   |   |   |--- Humidity_pct <= -1.05\n|   |   |   |   |   |--- class: High\n|   |   |   |   |--- Humidity_pct >  -1.05\n|   |   |   |   |   |--- Temperature_C <= -1.56\n|   |   |   |   |   |   |--- District_Pune <= 0.50\n|   |   |   |   |   |   |   |--- class: Low\n|   |   |   |   |   |   |--- District_Pune >  0.50\n|   |   |   |   |   |   |   |--- class: Moderate\n|   |   |   |   |   |--- Temperature_C >  -1.56\n|   |   |   |   |   |   |--- Rainfall_mm <= -0.54\n|   |   |   |   |   |   |   |--- Soil_Moisture_pct <= -0.65\n|   |   |   |   |   |   |   |   |--- class: Moderate\n|   |   |   |   |   |   |   |--- Soil_Moisture_pct >  -0.65\n|   |   |   |   |   |   |   |   |--- class: Moderate\n|   |   |   |   |   |   |--- Rainfall_mm >  -0.54\n|   |   |   |   |   |   |   |--- Temperature_C <= -0.78\n|   |   |   |   |   |   |   |   |--- class: Low\n|   |   |   |   |   |   |   |--- Temperature_C >  -0.78\n|   |   |   |   |   |   |   |   |--- class: Moderate\n|   |   |   |--- Soil_Moisture_pct >  1.10\n|   |   |   |   |--- class: Low\n|   |--- Temp_Max_C >  -0.38\n|   |   |--- Month <= 0.00\n|   |   |   |--- Rainfall_mm <= -0.57\n|   |   |   |   |--- Soil_Moisture_pct <= -0.58\n|   |   |   |   |   |--- District_Nashik <= 0.50\n|   |   |   |   |   |   |--- Temperature_C <= 0.99\n|   |   |   |   |   |   |   |--- Humidity_pct <= -0.69\n|   |   |   |   |   |   |   |   |--- class: High\n|   |   |   |   |   |   |   |--- Humidity_pct >  -0.69\n|   |   |   |   |   |   |   |   |--- class: Moderate\n|   |   |   |   |   |   |--- Temperature_C >  0.99\n|   |   |   |   |   |   |   |--- class: High\n|   |   |   |   |   |--- District_Nashik >  0.50\n|   |   |   |   |   |   |--- Humidity_pct <= -1.23\n|   |   |   |   |   |   |   |--- Diurnal_Temp_Range_C <= 1.42\n|   |   |   |   |   |   |   |   |--- class: High\n|   |   |   |   |   |   |   |--- Diurnal_Temp_Range_C >  1.42\n|   |   |   |   |   |   |   |   |--- class: Moderate\n|   |   |   |   |   |   |--- Humidity_pct >  -1.23\n|   |   |   |   |   |   |   |--- Temperature_C <= 1.12\n|   |   |   |   |   |   |   |   |--- class: Moderate\n|   |   |   |   |   |   |   |--- Temperature_C >  1.12\n|   |   |   |   |   |   |   |   |--- class: Moderate\n|   |   |   |   |--- Soil_Moisture_pct >  -0.58\n|   |   |   |   |   |--- Temperature_C <= -0.67\n|   |   |   |   |   |   |--- class: Moderate\n|   |   |   |   |   |--- Temperature_C >  -0.67\n|   |   |   |   |   |   |--- class: Moderate\n|   |   |   |--- Rainfall_mm >  -0.57\n|   |   |   |   |--- Temp_Min_C <= -0.92\n|   |   |   |   |   |--- class: Low\n|   |   |   |   |--- Temp_Min_C >  -0.92\n|   |   |   |   |   |--- Temperature_C <= 2.44\n|   |   |   |   |   |   |--- Temp_Min_C <= 0.87\n|   |   |   |   |   |   |   |--- Rainfall_mm <= -0.52\n|   |   |   |   |   |   |   |   |--- class: Moderate\n|   |   |   |   |   |   |   |--- Rainfall_mm >  -0.52\n|   |   |   |   |   |   |   |   |--- class: Moderate\n|   |   |   |   |   |   |--- Temp_Min_C >  0.87\n|   |   |   |   |   |   |   |--- Temperature_C <= 0.89\n|   |   |   |   |   |   |   |   |--- class: Moderate\n|   |   |   |   |   |   |   |--- Temperature_C >  0.89\n|   |   |   |   |   |   |   |   |--- class: High\n|   |   |   |   |   |--- Temperature_C >  2.44\n|   |   |   |   |   |   |--- class: High\n|   |   |--- Month >  0.00\n|   |   |   |--- Soil_Moisture_pct <= 0.19\n|   |   |   |   |--- class: High\n|   |   |   |--- Soil_Moisture_pct >  0.19\n|   |   |   |   |--- Solar_Radiation_MJ_m2_day <= -0.51\n|   |   |   |   |   |--- class: Moderate\n|   |   |   |   |--- Solar_Radiation_MJ_m2_day >  -0.51\n|   |   |   |   |   |--- class: Moderate\n|--- Humidity_pct >  0.87\n|   |--- District_Ahilyanagar <= 0.50\n|   |   |--- Rainfall_mm <= 0.26\n|   |   |   |--- Temp_Max_C <= -0.97\n|   |   |   |   |--- class: Low\n|   |   |   |--- Temp_Max_C >  -0.97\n|   |   |   |   |--- class: Low\n|   |   |--- Rainfall_mm >  0.26\n|   |   |   |--- class: Low\n|   |--- District_Ahilyanagar >  0.50\n|   |   |--- Temperature_C <= -0.11\n|   |   |   |--- class: Low\n|   |   |--- Temperature_C >  -0.11\n|   |   |   |--- class: Moderate\n"
+}

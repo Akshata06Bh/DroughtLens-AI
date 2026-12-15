@@ -1,0 +1,968 @@
+{
+  "target": "Crop_Yield_ton_ha",
+  "is_synthetic_target": true,
+  "synthetic_disclaimer": "Crop yield targets come from the separately labelled synthetic agronomic demonstration dataset; real-world yield accuracy is not claimed.",
+  "split_strategy": {
+    "train_years": "2015-2022 (n=280)",
+    "validation_year": "2023 (n=35)",
+    "test_years": "2024-2025 (n=70)"
+  },
+  "excluded_leakage_columns": [
+    "Production_tonnes",
+    "Cultivated_Area_ha",
+    "Mean_Drought_Index",
+    "High_Drought_Months"
+  ],
+  "selected_model": "Polynomial (Deg-2 Ridge)",
+  "selection_criterion": "Lowest chronological Validation (2023) RMSE",
+  "slr_equation": "Crop_Yield = 1.0614 + 0.000606 * Seasonal_Rainfall_mm",
+  "manual_slr_demo": {
+    "x_rainfall_mm": [
+      100.0,
+      200.0,
+      300.0,
+      400.0,
+      500.0
+    ],
+    "y_yield_ton_ha": [
+      0.85,
+      1.15,
+      1.35,
+      1.65,
+      1.85
+    ],
+    "x_mean": 300.0,
+    "y_mean": 1.3699999999999999,
+    "manual_slope_b": 0.0025,
+    "manual_intercept_a": 0.62,
+    "sklearn_slope": 0.0025,
+    "sklearn_intercept": 0.62,
+    "predicted": [
+      0.87,
+      1.12,
+      1.37,
+      1.62,
+      1.87
+    ],
+    "residuals": [
+      -0.02,
+      0.03,
+      -0.02,
+      0.03,
+      -0.02
+    ],
+    "equation": "Y = 0.6200 + 0.002500 * X"
+  },
+  "polynomial_degree_comparison": [
+    {
+      "degree": 1,
+      "train_rmse": 0.3324,
+      "train_r2": 0.7295,
+      "val_rmse": 0.2501,
+      "val_r2": 0.7577,
+      "fit_diagnosis": "Good/Balanced"
+    },
+    {
+      "degree": 2,
+      "train_rmse": 0.286,
+      "train_r2": 0.7998,
+      "val_rmse": 0.2371,
+      "val_r2": 0.7822,
+      "fit_diagnosis": "Good/Balanced"
+    },
+    {
+      "degree": 3,
+      "train_rmse": 0.2579,
+      "train_r2": 0.8372,
+      "val_rmse": 0.2315,
+      "val_r2": 0.7924,
+      "fit_diagnosis": "Good/Balanced"
+    }
+  ],
+  "mlr_coefficients": [
+    {
+      "feature": "Synthetic_NDVI_Proxy",
+      "coefficient": 0.3657
+    },
+    {
+      "feature": "Crop_Name_Gram",
+      "coefficient": -0.2761
+    },
+    {
+      "feature": "Crop_Name_Wheat",
+      "coefficient": 0.259
+    },
+    {
+      "feature": "Crop_Name_Bajra",
+      "coefficient": -0.2557
+    },
+    {
+      "feature": "Season_Zaid",
+      "coefficient": 0.232
+    },
+    {
+      "feature": "Crop_Name_Groundnut",
+      "coefficient": 0.232
+    },
+    {
+      "feature": "Mean_Solar_Rad_MJ",
+      "coefficient": -0.196
+    },
+    {
+      "feature": "Crop_Name_Soybean",
+      "coefficient": 0.1803
+    },
+    {
+      "feature": "Season_Rabi",
+      "coefficient": -0.1741
+    },
+    {
+      "feature": "District_Solapur",
+      "coefficient": -0.1724
+    },
+    {
+      "feature": "District_Satara",
+      "coefficient": 0.1616
+    },
+    {
+      "feature": "Crop_Name_Jowar",
+      "coefficient": -0.157
+    },
+    {
+      "feature": "District_Ahilyanagar",
+      "coefficient": -0.1048
+    },
+    {
+      "feature": "District_Pune",
+      "coefficient": 0.0759
+    },
+    {
+      "feature": "Mean_Soil_Moisture_pct",
+      "coefficient": 0.0599
+    },
+    {
+      "feature": "Season_Kharif",
+      "coefficient": -0.0579
+    },
+    {
+      "feature": "District_Nashik",
+      "coefficient": 0.0397
+    },
+    {
+      "feature": "Mean_Temperature_C",
+      "coefficient": -0.0344
+    },
+    {
+      "feature": "Crop_Name_Cotton",
+      "coefficient": 0.0175
+    },
+    {
+      "feature": "Mean_Humidity_pct",
+      "coefficient": -0.006
+    },
+    {
+      "feature": "Seasonal_Rainfall_mm",
+      "coefficient": -0.0027
+    }
+  ],
+  "mlr_intercept": 1.5273,
+  "model_comparison": [
+    {
+      "model": "Simple Linear Regression (Rainfall only)",
+      "cv_rmse_mean": 0.3371,
+      "train_metrics": {
+        "mae": 0.2663,
+        "mse": 0.1129,
+        "rmse": 0.336,
+        "r2": 0.7236,
+        "adjusted_r2": 0.7226
+      },
+      "val_metrics": {
+        "mae": 0.1981,
+        "mse": 0.0608,
+        "rmse": 0.2465,
+        "r2": 0.7646,
+        "adjusted_r2": 0.7575
+      },
+      "test_metrics": {
+        "mae": 0.272,
+        "mse": 0.1021,
+        "rmse": 0.3195,
+        "r2": 0.7778,
+        "adjusted_r2": 0.7745
+      }
+    },
+    {
+      "model": "Multiple Linear Regression",
+      "cv_rmse_mean": 0.18,
+      "cv_rmse_std": 0.0273,
+      "train_metrics": {
+        "mae": 0.13,
+        "mse": 0.0298,
+        "rmse": 0.1727,
+        "r2": 0.927,
+        "adjusted_r2": 0.921
+      },
+      "val_metrics": {
+        "mae": 0.1286,
+        "mse": 0.0224,
+        "rmse": 0.1496,
+        "r2": 0.9133,
+        "adjusted_r2": 0.7733
+      },
+      "test_metrics": {
+        "mae": 0.1232,
+        "mse": 0.026,
+        "rmse": 0.1612,
+        "r2": 0.9434,
+        "adjusted_r2": 0.9186
+      }
+    },
+    {
+      "model": "Polynomial (Deg-2 Ridge)",
+      "cv_rmse_mean": 0.1576,
+      "cv_rmse_std": 0.0331,
+      "train_metrics": {
+        "mae": 0.1012,
+        "mse": 0.0179,
+        "rmse": 0.1339,
+        "r2": 0.9561,
+        "adjusted_r2": 0.9526
+      },
+      "val_metrics": {
+        "mae": 0.0837,
+        "mse": 0.0111,
+        "rmse": 0.1053,
+        "r2": 0.957,
+        "adjusted_r2": 0.8876
+      },
+      "test_metrics": {
+        "mae": 0.1271,
+        "mse": 0.0276,
+        "rmse": 0.1661,
+        "r2": 0.9399,
+        "adjusted_r2": 0.9137
+      }
+    },
+    {
+      "model": "Decision Tree Regressor",
+      "cv_rmse_mean": 0.2086,
+      "cv_rmse_std": 0.0302,
+      "train_metrics": {
+        "mae": 0.0955,
+        "mse": 0.0152,
+        "rmse": 0.1232,
+        "r2": 0.9628,
+        "adjusted_r2": 0.9598
+      },
+      "val_metrics": {
+        "mae": 0.1154,
+        "mse": 0.0211,
+        "rmse": 0.1452,
+        "r2": 0.9183,
+        "adjusted_r2": 0.7864
+      },
+      "test_metrics": {
+        "mae": 0.1273,
+        "mse": 0.0282,
+        "rmse": 0.1679,
+        "r2": 0.9386,
+        "adjusted_r2": 0.9117
+      }
+    },
+    {
+      "model": "Random Forest Regressor",
+      "cv_rmse_mean": 0.1624,
+      "cv_rmse_std": 0.0266,
+      "train_metrics": {
+        "mae": 0.0518,
+        "mse": 0.005,
+        "rmse": 0.0708,
+        "r2": 0.9877,
+        "adjusted_r2": 0.9867
+      },
+      "val_metrics": {
+        "mae": 0.1067,
+        "mse": 0.0165,
+        "rmse": 0.1284,
+        "r2": 0.9362,
+        "adjusted_r2": 0.833
+      },
+      "test_metrics": {
+        "mae": 0.0952,
+        "mse": 0.0169,
+        "rmse": 0.1301,
+        "r2": 0.9631,
+        "adjusted_r2": 0.947
+      }
+    },
+    {
+      "model": "Gradient Boosting Regressor",
+      "cv_rmse_mean": 0.1213,
+      "cv_rmse_std": 0.0188,
+      "train_metrics": {
+        "mae": 0.0434,
+        "mse": 0.0029,
+        "rmse": 0.0537,
+        "r2": 0.9929,
+        "adjusted_r2": 0.9924
+      },
+      "val_metrics": {
+        "mae": 0.1134,
+        "mse": 0.019,
+        "rmse": 0.138,
+        "r2": 0.9263,
+        "adjusted_r2": 0.8071
+      },
+      "test_metrics": {
+        "mae": 0.0868,
+        "mse": 0.0134,
+        "rmse": 0.1156,
+        "r2": 0.9709,
+        "adjusted_r2": 0.9581
+      }
+    }
+  ],
+  "test_predictions": [
+    {
+      "district": "Ahilyanagar",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Bajra",
+      "actual_yield": 1.732,
+      "predicted_yield": 1.5717,
+      "residual": 0.1603
+    },
+    {
+      "district": "Ahilyanagar",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Cotton",
+      "actual_yield": 1.861,
+      "predicted_yield": 1.7924,
+      "residual": 0.0686
+    },
+    {
+      "district": "Ahilyanagar",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Soybean",
+      "actual_yield": 2.083,
+      "predicted_yield": 1.9918,
+      "residual": 0.0912
+    },
+    {
+      "district": "Ahilyanagar",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Gram",
+      "actual_yield": 0.655,
+      "predicted_yield": 0.646,
+      "residual": 0.009
+    },
+    {
+      "district": "Ahilyanagar",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Jowar",
+      "actual_yield": 0.719,
+      "predicted_yield": 0.8606,
+      "residual": -0.1416
+    },
+    {
+      "district": "Ahilyanagar",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Wheat",
+      "actual_yield": 1.01,
+      "predicted_yield": 1.3187,
+      "residual": -0.3087
+    },
+    {
+      "district": "Ahilyanagar",
+      "year": 2024,
+      "season": "Zaid",
+      "crop": "Groundnut",
+      "actual_yield": 1.055,
+      "predicted_yield": 0.9501,
+      "residual": 0.1049
+    },
+    {
+      "district": "Ahilyanagar",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Bajra",
+      "actual_yield": 1.557,
+      "predicted_yield": 1.5004,
+      "residual": 0.0566
+    },
+    {
+      "district": "Ahilyanagar",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Cotton",
+      "actual_yield": 1.917,
+      "predicted_yield": 1.71,
+      "residual": 0.207
+    },
+    {
+      "district": "Ahilyanagar",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Soybean",
+      "actual_yield": 1.775,
+      "predicted_yield": 1.8725,
+      "residual": -0.0975
+    },
+    {
+      "district": "Ahilyanagar",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Gram",
+      "actual_yield": 0.85,
+      "predicted_yield": 0.6383,
+      "residual": 0.2117
+    },
+    {
+      "district": "Ahilyanagar",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Jowar",
+      "actual_yield": 0.663,
+      "predicted_yield": 0.6974,
+      "residual": -0.0344
+    },
+    {
+      "district": "Ahilyanagar",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Wheat",
+      "actual_yield": 0.876,
+      "predicted_yield": 1.1101,
+      "residual": -0.2341
+    },
+    {
+      "district": "Ahilyanagar",
+      "year": 2025,
+      "season": "Zaid",
+      "crop": "Groundnut",
+      "actual_yield": 1.542,
+      "predicted_yield": 1.4322,
+      "residual": 0.1098
+    },
+    {
+      "district": "Nashik",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Bajra",
+      "actual_yield": 1.983,
+      "predicted_yield": 1.9703,
+      "residual": 0.0127
+    },
+    {
+      "district": "Nashik",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Cotton",
+      "actual_yield": 2.499,
+      "predicted_yield": 2.2924,
+      "residual": 0.2066
+    },
+    {
+      "district": "Nashik",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Soybean",
+      "actual_yield": 2.442,
+      "predicted_yield": 2.4765,
+      "residual": -0.0345
+    },
+    {
+      "district": "Nashik",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Gram",
+      "actual_yield": 0.772,
+      "predicted_yield": 0.9245,
+      "residual": -0.1525
+    },
+    {
+      "district": "Nashik",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Jowar",
+      "actual_yield": 0.797,
+      "predicted_yield": 1.0686,
+      "residual": -0.2716
+    },
+    {
+      "district": "Nashik",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Wheat",
+      "actual_yield": 1.179,
+      "predicted_yield": 1.52,
+      "residual": -0.341
+    },
+    {
+      "district": "Nashik",
+      "year": 2024,
+      "season": "Zaid",
+      "crop": "Groundnut",
+      "actual_yield": 1.086,
+      "predicted_yield": 0.9861,
+      "residual": 0.0999
+    },
+    {
+      "district": "Nashik",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Bajra",
+      "actual_yield": 1.989,
+      "predicted_yield": 2.0032,
+      "residual": -0.0142
+    },
+    {
+      "district": "Nashik",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Cotton",
+      "actual_yield": 2.515,
+      "predicted_yield": 2.3504,
+      "residual": 0.1646
+    },
+    {
+      "district": "Nashik",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Soybean",
+      "actual_yield": 2.627,
+      "predicted_yield": 2.5482,
+      "residual": 0.0788
+    },
+    {
+      "district": "Nashik",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Gram",
+      "actual_yield": 0.648,
+      "predicted_yield": 0.9112,
+      "residual": -0.2632
+    },
+    {
+      "district": "Nashik",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Jowar",
+      "actual_yield": 0.824,
+      "predicted_yield": 0.937,
+      "residual": -0.113
+    },
+    {
+      "district": "Nashik",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Wheat",
+      "actual_yield": 1.184,
+      "predicted_yield": 1.5304,
+      "residual": -0.3464
+    },
+    {
+      "district": "Nashik",
+      "year": 2025,
+      "season": "Zaid",
+      "crop": "Groundnut",
+      "actual_yield": 1.872,
+      "predicted_yield": 1.621,
+      "residual": 0.251
+    },
+    {
+      "district": "Pune",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Bajra",
+      "actual_yield": 2.131,
+      "predicted_yield": 2.0941,
+      "residual": 0.0369
+    },
+    {
+      "district": "Pune",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Cotton",
+      "actual_yield": 2.499,
+      "predicted_yield": 2.4217,
+      "residual": 0.0773
+    },
+    {
+      "district": "Pune",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Soybean",
+      "actual_yield": 2.716,
+      "predicted_yield": 2.5676,
+      "residual": 0.1484
+    },
+    {
+      "district": "Pune",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Gram",
+      "actual_yield": 0.855,
+      "predicted_yield": 0.8324,
+      "residual": 0.0226
+    },
+    {
+      "district": "Pune",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Jowar",
+      "actual_yield": 0.885,
+      "predicted_yield": 0.9767,
+      "residual": -0.0917
+    },
+    {
+      "district": "Pune",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Wheat",
+      "actual_yield": 1.364,
+      "predicted_yield": 1.4873,
+      "residual": -0.1233
+    },
+    {
+      "district": "Pune",
+      "year": 2024,
+      "season": "Zaid",
+      "crop": "Groundnut",
+      "actual_yield": 1.629,
+      "predicted_yield": 1.0012,
+      "residual": 0.6278
+    },
+    {
+      "district": "Pune",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Bajra",
+      "actual_yield": 2.391,
+      "predicted_yield": 2.172,
+      "residual": 0.219
+    },
+    {
+      "district": "Pune",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Cotton",
+      "actual_yield": 2.463,
+      "predicted_yield": 2.506,
+      "residual": -0.043
+    },
+    {
+      "district": "Pune",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Soybean",
+      "actual_yield": 2.544,
+      "predicted_yield": 2.6741,
+      "residual": -0.1301
+    },
+    {
+      "district": "Pune",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Gram",
+      "actual_yield": 0.818,
+      "predicted_yield": 0.9561,
+      "residual": -0.1381
+    },
+    {
+      "district": "Pune",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Jowar",
+      "actual_yield": 1.048,
+      "predicted_yield": 1.0441,
+      "residual": 0.0039
+    },
+    {
+      "district": "Pune",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Wheat",
+      "actual_yield": 1.4,
+      "predicted_yield": 1.3904,
+      "residual": 0.0096
+    },
+    {
+      "district": "Pune",
+      "year": 2025,
+      "season": "Zaid",
+      "crop": "Groundnut",
+      "actual_yield": 1.748,
+      "predicted_yield": 1.6545,
+      "residual": 0.0935
+    },
+    {
+      "district": "Satara",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Bajra",
+      "actual_yield": 2.329,
+      "predicted_yield": 2.1688,
+      "residual": 0.1602
+    },
+    {
+      "district": "Satara",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Cotton",
+      "actual_yield": 2.368,
+      "predicted_yield": 2.5476,
+      "residual": -0.1796
+    },
+    {
+      "district": "Satara",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Soybean",
+      "actual_yield": 2.603,
+      "predicted_yield": 2.6938,
+      "residual": -0.0908
+    },
+    {
+      "district": "Satara",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Gram",
+      "actual_yield": 0.822,
+      "predicted_yield": 0.8473,
+      "residual": -0.0253
+    },
+    {
+      "district": "Satara",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Jowar",
+      "actual_yield": 0.829,
+      "predicted_yield": 0.953,
+      "residual": -0.124
+    },
+    {
+      "district": "Satara",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Wheat",
+      "actual_yield": 1.252,
+      "predicted_yield": 1.323,
+      "residual": -0.071
+    },
+    {
+      "district": "Satara",
+      "year": 2024,
+      "season": "Zaid",
+      "crop": "Groundnut",
+      "actual_yield": 1.693,
+      "predicted_yield": 1.4865,
+      "residual": 0.2065
+    },
+    {
+      "district": "Satara",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Bajra",
+      "actual_yield": 2.195,
+      "predicted_yield": 2.2645,
+      "residual": -0.0695
+    },
+    {
+      "district": "Satara",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Cotton",
+      "actual_yield": 2.566,
+      "predicted_yield": 2.6472,
+      "residual": -0.0812
+    },
+    {
+      "district": "Satara",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Soybean",
+      "actual_yield": 2.775,
+      "predicted_yield": 2.8345,
+      "residual": -0.0595
+    },
+    {
+      "district": "Satara",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Gram",
+      "actual_yield": 0.653,
+      "predicted_yield": 0.8546,
+      "residual": -0.2016
+    },
+    {
+      "district": "Satara",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Jowar",
+      "actual_yield": 0.853,
+      "predicted_yield": 0.8889,
+      "residual": -0.0359
+    },
+    {
+      "district": "Satara",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Wheat",
+      "actual_yield": 1.363,
+      "predicted_yield": 1.2738,
+      "residual": 0.0892
+    },
+    {
+      "district": "Satara",
+      "year": 2025,
+      "season": "Zaid",
+      "crop": "Groundnut",
+      "actual_yield": 1.865,
+      "predicted_yield": 1.711,
+      "residual": 0.154
+    },
+    {
+      "district": "Solapur",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Bajra",
+      "actual_yield": 1.498,
+      "predicted_yield": 1.506,
+      "residual": -0.008
+    },
+    {
+      "district": "Solapur",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Cotton",
+      "actual_yield": 1.768,
+      "predicted_yield": 1.7353,
+      "residual": 0.0327
+    },
+    {
+      "district": "Solapur",
+      "year": 2024,
+      "season": "Kharif",
+      "crop": "Soybean",
+      "actual_yield": 1.874,
+      "predicted_yield": 1.8852,
+      "residual": -0.0112
+    },
+    {
+      "district": "Solapur",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Gram",
+      "actual_yield": 0.32,
+      "predicted_yield": 0.6678,
+      "residual": -0.3478
+    },
+    {
+      "district": "Solapur",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Jowar",
+      "actual_yield": 0.558,
+      "predicted_yield": 0.7566,
+      "residual": -0.1986
+    },
+    {
+      "district": "Solapur",
+      "year": 2024,
+      "season": "Rabi",
+      "crop": "Wheat",
+      "actual_yield": 0.871,
+      "predicted_yield": 1.0165,
+      "residual": -0.1455
+    },
+    {
+      "district": "Solapur",
+      "year": 2024,
+      "season": "Zaid",
+      "crop": "Groundnut",
+      "actual_yield": 1.075,
+      "predicted_yield": 1.0416,
+      "residual": 0.0334
+    },
+    {
+      "district": "Solapur",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Bajra",
+      "actual_yield": 1.521,
+      "predicted_yield": 1.4706,
+      "residual": 0.0504
+    },
+    {
+      "district": "Solapur",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Cotton",
+      "actual_yield": 1.543,
+      "predicted_yield": 1.7369,
+      "residual": -0.1939
+    },
+    {
+      "district": "Solapur",
+      "year": 2025,
+      "season": "Kharif",
+      "crop": "Soybean",
+      "actual_yield": 2.005,
+      "predicted_yield": 1.8554,
+      "residual": 0.1496
+    },
+    {
+      "district": "Solapur",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Gram",
+      "actual_yield": 0.603,
+      "predicted_yield": 0.6251,
+      "residual": -0.0221
+    },
+    {
+      "district": "Solapur",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Jowar",
+      "actual_yield": 0.663,
+      "predicted_yield": 0.6732,
+      "residual": -0.0102
+    },
+    {
+      "district": "Solapur",
+      "year": 2025,
+      "season": "Rabi",
+      "crop": "Wheat",
+      "actual_yield": 0.856,
+      "predicted_yield": 1.0019,
+      "residual": -0.1459
+    },
+    {
+      "district": "Solapur",
+      "year": 2025,
+      "season": "Zaid",
+      "crop": "Groundnut",
+      "actual_yield": 1.342,
+      "predicted_yield": 1.3924,
+      "residual": -0.0504
+    }
+  ],
+  "logistic_regression_binary_demo": {
+    "task": "Binary Classification: High Drought Severity (1) vs Low/Moderate (0) on Real Monthly Climate",
+    "equation": "P(Y=1) = 1 / (1 + e^(-z))",
+    "disclaimer": "Logistic Regression is a classification model (probability of High drought), NOT used for continuous crop yield.",
+    "test_accuracy": 0.9167,
+    "test_precision": 0.75,
+    "test_recall": 0.9643,
+    "test_f1": 0.8438,
+    "test_roc_auc": 0.9577
+  }
+}

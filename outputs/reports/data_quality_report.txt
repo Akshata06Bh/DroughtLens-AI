@@ -1,0 +1,12 @@
+DroughtLens AI — Data Quality & Preprocessing Report
+============================================================
+Climate Raw Shape:       (660, 18)
+Climate Processed Shape: (660, 24)
+Crop Raw Shape:          (385, 12)
+Crop Processed Shape:    (385, 12)
+Climate Total Missing:   0
+Crop Total Missing:      0
+Climate Grain Dups:      0
+Crop Grain Dups:         0
+
+Outlier Policy: Valid meteorological extremes (monsoon peaks, severe dry spells) are RETAINED.

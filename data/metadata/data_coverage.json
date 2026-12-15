@@ -1,0 +1,68 @@
+{
+  "climate_monthly": {
+    "total_rows": 660,
+    "districts": [
+      "Ahilyanagar",
+      "Nashik",
+      "Pune",
+      "Satara",
+      "Solapur"
+    ],
+    "year_min": 2015,
+    "year_max": 2025,
+    "rows_per_district": {
+      "Ahilyanagar": 132,
+      "Nashik": 132,
+      "Pune": 132,
+      "Satara": 132,
+      "Solapur": 132
+    },
+    "missing_values": {
+      "District": 0,
+      "State": 0,
+      "Latitude": 0,
+      "Longitude": 0,
+      "Agro_Zone": 0,
+      "Year": 0,
+      "Month": 0,
+      "Quarter": 0,
+      "Season": 0,
+      "Rainfall_mm": 0,
+      "Temperature_C": 0,
+      "Temp_Max_C": 0,
+      "Temp_Min_C": 0,
+      "Humidity_pct": 0,
+      "Soil_Moisture_pct": 0,
+      "Solar_Radiation_MJ_m2_day": 0,
+      "Data_Source": 0,
+      "Is_Synthetic": 0
+    }
+  },
+  "crop_yield_seasonal": {
+    "total_rows": 385,
+    "districts": [
+      "Ahilyanagar",
+      "Nashik",
+      "Pune",
+      "Satara",
+      "Solapur"
+    ],
+    "seasons": [
+      "Kharif",
+      "Rabi",
+      "Zaid"
+    ],
+    "crops": [
+      "Bajra",
+      "Cotton",
+      "Gram",
+      "Groundnut",
+      "Jowar",
+      "Soybean",
+      "Wheat"
+    ],
+    "year_min": 2015,
+    "year_max": 2025,
+    "is_synthetic": true
+  }
+}

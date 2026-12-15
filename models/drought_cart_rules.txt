@@ -1,0 +1,97 @@
+|--- Humidity_pct <= 0.87
+|   |--- Temp_Max_C <= -0.38
+|   |   |--- Temp_Max_C <= -1.20
+|   |   |   |--- District_Pune <= 0.50
+|   |   |   |   |--- class: Low
+|   |   |   |--- District_Pune >  0.50
+|   |   |   |   |--- class: Low
+|   |   |--- Temp_Max_C >  -1.20
+|   |   |   |--- Soil_Moisture_pct <= 1.10
+|   |   |   |   |--- Humidity_pct <= -1.05
+|   |   |   |   |   |--- class: High
+|   |   |   |   |--- Humidity_pct >  -1.05
+|   |   |   |   |   |--- Temperature_C <= -1.56
+|   |   |   |   |   |   |--- District_Pune <= 0.50
+|   |   |   |   |   |   |   |--- class: Low
+|   |   |   |   |   |   |--- District_Pune >  0.50
+|   |   |   |   |   |   |   |--- class: Moderate
+|   |   |   |   |   |--- Temperature_C >  -1.56
+|   |   |   |   |   |   |--- Rainfall_mm <= -0.54
+|   |   |   |   |   |   |   |--- Soil_Moisture_pct <= -0.65
+|   |   |   |   |   |   |   |   |--- class: Moderate
+|   |   |   |   |   |   |   |--- Soil_Moisture_pct >  -0.65
+|   |   |   |   |   |   |   |   |--- class: Moderate
+|   |   |   |   |   |   |--- Rainfall_mm >  -0.54
+|   |   |   |   |   |   |   |--- Temperature_C <= -0.78
+|   |   |   |   |   |   |   |   |--- class: Low
+|   |   |   |   |   |   |   |--- Temperature_C >  -0.78
+|   |   |   |   |   |   |   |   |--- class: Moderate
+|   |   |   |--- Soil_Moisture_pct >  1.10
+|   |   |   |   |--- class: Low
+|   |--- Temp_Max_C >  -0.38
+|   |   |--- Month <= 0.00
+|   |   |   |--- Rainfall_mm <= -0.57
+|   |   |   |   |--- Soil_Moisture_pct <= -0.58
+|   |   |   |   |   |--- District_Nashik <= 0.50
+|   |   |   |   |   |   |--- Temperature_C <= 0.99
+|   |   |   |   |   |   |   |--- Humidity_pct <= -0.69
+|   |   |   |   |   |   |   |   |--- class: High
+|   |   |   |   |   |   |   |--- Humidity_pct >  -0.69
+|   |   |   |   |   |   |   |   |--- class: Moderate
+|   |   |   |   |   |   |--- Temperature_C >  0.99
+|   |   |   |   |   |   |   |--- class: High
+|   |   |   |   |   |--- District_Nashik >  0.50
+|   |   |   |   |   |   |--- Humidity_pct <= -1.23
+|   |   |   |   |   |   |   |--- Diurnal_Temp_Range_C <= 1.42
+|   |   |   |   |   |   |   |   |--- class: High
+|   |   |   |   |   |   |   |--- Diurnal_Temp_Range_C >  1.42
+|   |   |   |   |   |   |   |   |--- class: Moderate
+|   |   |   |   |   |   |--- Humidity_pct >  -1.23
+|   |   |   |   |   |   |   |--- Temperature_C <= 1.12
+|   |   |   |   |   |   |   |   |--- class: Moderate
+|   |   |   |   |   |   |   |--- Temperature_C >  1.12
+|   |   |   |   |   |   |   |   |--- class: Moderate
+|   |   |   |   |--- Soil_Moisture_pct >  -0.58
+|   |   |   |   |   |--- Temperature_C <= -0.67
+|   |   |   |   |   |   |--- class: Moderate
+|   |   |   |   |   |--- Temperature_C >  -0.67
+|   |   |   |   |   |   |--- class: Moderate
+|   |   |   |--- Rainfall_mm >  -0.57
+|   |   |   |   |--- Temp_Min_C <= -0.92
+|   |   |   |   |   |--- class: Low
+|   |   |   |   |--- Temp_Min_C >  -0.92
+|   |   |   |   |   |--- Temperature_C <= 2.44
+|   |   |   |   |   |   |--- Temp_Min_C <= 0.87
+|   |   |   |   |   |   |   |--- Rainfall_mm <= -0.52
+|   |   |   |   |   |   |   |   |--- class: Moderate
+|   |   |   |   |   |   |   |--- Rainfall_mm >  -0.52
+|   |   |   |   |   |   |   |   |--- class: Moderate
+|   |   |   |   |   |   |--- Temp_Min_C >  0.87
+|   |   |   |   |   |   |   |--- Temperature_C <= 0.89
+|   |   |   |   |   |   |   |   |--- class: Moderate
+|   |   |   |   |   |   |   |--- Temperature_C >  0.89
+|   |   |   |   |   |   |   |   |--- class: High
+|   |   |   |   |   |--- Temperature_C >  2.44
+|   |   |   |   |   |   |--- class: High
+|   |   |--- Month >  0.00
+|   |   |   |--- Soil_Moisture_pct <= 0.19
+|   |   |   |   |--- class: High
+|   |   |   |--- Soil_Moisture_pct >  0.19
+|   |   |   |   |--- Solar_Radiation_MJ_m2_day <= -0.51
+|   |   |   |   |   |--- class: Moderate
+|   |   |   |   |--- Solar_Radiation_MJ_m2_day >  -0.51
+|   |   |   |   |   |--- class: Moderate
+|--- Humidity_pct >  0.87
+|   |--- District_Ahilyanagar <= 0.50
+|   |   |--- Rainfall_mm <= 0.26
+|   |   |   |--- Temp_Max_C <= -0.97
+|   |   |   |   |--- class: Low
+|   |   |   |--- Temp_Max_C >  -0.97
+|   |   |   |   |--- class: Low
+|   |   |--- Rainfall_mm >  0.26
+|   |   |   |--- class: Low
+|   |--- District_Ahilyanagar >  0.50
+|   |   |--- Temperature_C <= -0.11
+|   |   |   |--- class: Low
+|   |   |--- Temperature_C >  -0.11
+|   |   |   |--- class: Moderate

@@ -1,0 +1,2080 @@
+{
+  "disclaimer": "Discretization thresholds are dataset-derived percentiles (p33/p67), NOT official agricultural thresholds. Association rules show co-occurrence, NOT causation.",
+  "total_transactions": 660,
+  "thresholds": {
+    "min_support": 0.12,
+    "min_confidence": 0.55,
+    "min_lift": 1.05
+  },
+  "discretization_cuts": {
+    "Rainfall_mm": {
+      "p33": 4.03,
+      "p67": 98.07
+    },
+    "Temperature_C": {
+      "p33": 23.59,
+      "p67": 26.14
+    },
+    "Humidity_pct": {
+      "p33": 49.66,
+      "p67": 76.78
+    },
+    "Soil_Moisture_pct": {
+      "p33": 59.0,
+      "p67": 73.0
+    },
+    "Solar_Radiation_MJ_m2_day": {
+      "p33": 16.46,
+      "p67": 19.67
+    }
+  },
+  "algorithm_comparison": [
+    {
+      "algorithm": "Apriori",
+      "execution_time_ms": 150.017,
+      "peak_memory_kb": 244.37,
+      "frequent_itemset_count": 115,
+      "rule_count": 360
+    },
+    {
+      "algorithm": "FP-Growth",
+      "execution_time_ms": 439.54,
+      "peak_memory_kb": 216.06,
+      "frequent_itemset_count": 115,
+      "rule_count": 360
+    },
+    {
+      "algorithm": "ECLAT",
+      "execution_time_ms": 38.298,
+      "peak_memory_kb": 253.11,
+      "frequent_itemset_count": 115,
+      "rule_count": 360
+    }
+  ],
+  "frequent_itemsets": [
+    {
+      "itemset": [
+        "Season_Rabi"
+      ],
+      "length": 1,
+      "support_count": 275,
+      "support": 0.4167
+    },
+    {
+      "itemset": [
+        "Season_Kharif"
+      ],
+      "length": 1,
+      "support_count": 275,
+      "support": 0.4167
+    },
+    {
+      "itemset": [
+        "Drought_Moderate"
+      ],
+      "length": 1,
+      "support_count": 232,
+      "support": 0.3515
+    },
+    {
+      "itemset": [
+        "Soil_Moisture_Low"
+      ],
+      "length": 1,
+      "support_count": 228,
+      "support": 0.3455
+    },
+    {
+      "itemset": [
+        "Drought_Low"
+      ],
+      "length": 1,
+      "support_count": 223,
+      "support": 0.3379
+    },
+    {
+      "itemset": [
+        "Temperature_Low"
+      ],
+      "length": 1,
+      "support_count": 222,
+      "support": 0.3364
+    },
+    {
+      "itemset": [
+        "Temperature_High"
+      ],
+      "length": 1,
+      "support_count": 222,
+      "support": 0.3364
+    },
+    {
+      "itemset": [
+        "Soil_Moisture_High"
+      ],
+      "length": 1,
+      "support_count": 221,
+      "support": 0.3348
+    },
+    {
+      "itemset": [
+        "Rainfall_Low"
+      ],
+      "length": 1,
+      "support_count": 221,
+      "support": 0.3348
+    },
+    {
+      "itemset": [
+        "Humidity_Low"
+      ],
+      "length": 1,
+      "support_count": 220,
+      "support": 0.3333
+    },
+    {
+      "itemset": [
+        "Solar_High"
+      ],
+      "length": 1,
+      "support_count": 220,
+      "support": 0.3333
+    },
+    {
+      "itemset": [
+        "Humidity_High"
+      ],
+      "length": 1,
+      "support_count": 220,
+      "support": 0.3333
+    },
+    {
+      "itemset": [
+        "Rainfall_High"
+      ],
+      "length": 1,
+      "support_count": 220,
+      "support": 0.3333
+    },
+    {
+      "itemset": [
+        "Rainfall_Moderate"
+      ],
+      "length": 1,
+      "support_count": 219,
+      "support": 0.3318
+    },
+    {
+      "itemset": [
+        "Rainfall_High",
+        "Season_Kharif"
+      ],
+      "length": 2,
+      "support_count": 212,
+      "support": 0.3212
+    },
+    {
+      "itemset": [
+        "Drought_High"
+      ],
+      "length": 1,
+      "support_count": 205,
+      "support": 0.3106
+    },
+    {
+      "itemset": [
+        "Humidity_High",
+        "Season_Kharif"
+      ],
+      "length": 2,
+      "support_count": 198,
+      "support": 0.3
+    },
+    {
+      "itemset": [
+        "Rainfall_Low",
+        "Season_Rabi"
+      ],
+      "length": 2,
+      "support_count": 191,
+      "support": 0.2894
+    },
+    {
+      "itemset": [
+        "Humidity_High",
+        "Soil_Moisture_High"
+      ],
+      "length": 2,
+      "support_count": 189,
+      "support": 0.2864
+    },
+    {
+      "itemset": [
+        "Soil_Moisture_Low",
+        "Solar_High"
+      ],
+      "length": 2,
+      "support_count": 182,
+      "support": 0.2758
+    },
+    {
+      "itemset": [
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "length": 2,
+      "support_count": 182,
+      "support": 0.2758
+    },
+    {
+      "itemset": [
+        "Humidity_Low",
+        "Solar_High"
+      ],
+      "length": 2,
+      "support_count": 177,
+      "support": 0.2682
+    },
+    {
+      "itemset": [
+        "Humidity_High",
+        "Rainfall_High"
+      ],
+      "length": 2,
+      "support_count": 174,
+      "support": 0.2636
+    },
+    {
+      "itemset": [
+        "Humidity_High",
+        "Rainfall_High",
+        "Season_Kharif"
+      ],
+      "length": 3,
+      "support_count": 174,
+      "support": 0.2636
+    },
+    {
+      "itemset": [
+        "Season_Rabi",
+        "Temperature_Low"
+      ],
+      "length": 2,
+      "support_count": 172,
+      "support": 0.2606
+    },
+    {
+      "itemset": [
+        "Humidity_Low",
+        "Soil_Moisture_Low"
+      ],
+      "length": 2,
+      "support_count": 171,
+      "support": 0.2591
+    },
+    {
+      "itemset": [
+        "Humidity_High",
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "length": 3,
+      "support_count": 170,
+      "support": 0.2576
+    },
+    {
+      "itemset": [
+        "Drought_Low",
+        "Humidity_High"
+      ],
+      "length": 2,
+      "support_count": 164,
+      "support": 0.2485
+    },
+    {
+      "itemset": [
+        "Solar_High",
+        "Temperature_High"
+      ],
+      "length": 2,
+      "support_count": 162,
+      "support": 0.2455
+    },
+    {
+      "itemset": [
+        "Drought_Low",
+        "Soil_Moisture_High"
+      ],
+      "length": 2,
+      "support_count": 160,
+      "support": 0.2424
+    }
+  ],
+  "rules": [
+    {
+      "antecedent": [
+        "Season_Zaid",
+        "Soil_Moisture_Low"
+      ],
+      "consequent": [
+        "Solar_High",
+        "Temperature_High"
+      ],
+      "support_count": 83,
+      "support": 0.1258,
+      "confidence": 0.9881,
+      "lift": 4.0256,
+      "interpretation": "When Season_Zaid & Soil_Moisture_Low co-occur, Solar_High & Temperature_High appears in 98.8% of cases (Lift=4.03x baseline)."
+    },
+    {
+      "antecedent": [
+        "Season_Zaid"
+      ],
+      "consequent": [
+        "Solar_High",
+        "Temperature_High"
+      ],
+      "support_count": 106,
+      "support": 0.1606,
+      "confidence": 0.9636,
+      "lift": 3.9259,
+      "interpretation": "When Season_Zaid co-occur, Solar_High & Temperature_High appears in 96.4% of cases (Lift=3.93x baseline)."
+    },
+    {
+      "antecedent": [
+        "Solar_High",
+        "Temperature_High"
+      ],
+      "consequent": [
+        "Season_Zaid"
+      ],
+      "support_count": 106,
+      "support": 0.1606,
+      "confidence": 0.6543,
+      "lift": 3.9259,
+      "interpretation": "When Solar_High & Temperature_High co-occur, Season_Zaid appears in 65.4% of cases (Lift=3.93x baseline)."
+    },
+    {
+      "antecedent": [
+        "Season_Zaid",
+        "Solar_High"
+      ],
+      "consequent": [
+        "Soil_Moisture_Low",
+        "Temperature_High"
+      ],
+      "support_count": 83,
+      "support": 0.1258,
+      "confidence": 0.783,
+      "lift": 3.8281,
+      "interpretation": "When Season_Zaid & Solar_High co-occur, Soil_Moisture_Low & Temperature_High appears in 78.3% of cases (Lift=3.83x baseline)."
+    },
+    {
+      "antecedent": [
+        "Soil_Moisture_Low",
+        "Temperature_High"
+      ],
+      "consequent": [
+        "Season_Zaid",
+        "Solar_High"
+      ],
+      "support_count": 83,
+      "support": 0.1258,
+      "confidence": 0.6148,
+      "lift": 3.8281,
+      "interpretation": "When Soil_Moisture_Low & Temperature_High co-occur, Season_Zaid & Solar_High appears in 61.5% of cases (Lift=3.83x baseline)."
+    },
+    {
+      "antecedent": [
+        "Season_Zaid"
+      ],
+      "consequent": [
+        "Soil_Moisture_Low",
+        "Solar_High",
+        "Temperature_High"
+      ],
+      "support_count": 83,
+      "support": 0.1258,
+      "confidence": 0.7545,
+      "lift": 3.8015,
+      "interpretation": "When Season_Zaid co-occur, Soil_Moisture_Low & Solar_High & Temperature_High appears in 75.5% of cases (Lift=3.80x baseline)."
+    },
+    {
+      "antecedent": [
+        "Soil_Moisture_Low",
+        "Solar_High",
+        "Temperature_High"
+      ],
+      "consequent": [
+        "Season_Zaid"
+      ],
+      "support_count": 83,
+      "support": 0.1258,
+      "confidence": 0.6336,
+      "lift": 3.8015,
+      "interpretation": "When Soil_Moisture_Low & Solar_High & Temperature_High co-occur, Season_Zaid appears in 63.4% of cases (Lift=3.80x baseline)."
+    },
+    {
+      "antecedent": [
+        "Season_Zaid"
+      ],
+      "consequent": [
+        "Soil_Moisture_Low",
+        "Temperature_High"
+      ],
+      "support_count": 84,
+      "support": 0.1273,
+      "confidence": 0.7636,
+      "lift": 3.7333,
+      "interpretation": "When Season_Zaid co-occur, Soil_Moisture_Low & Temperature_High appears in 76.4% of cases (Lift=3.73x baseline)."
+    },
+    {
+      "antecedent": [
+        "Soil_Moisture_Low",
+        "Temperature_High"
+      ],
+      "consequent": [
+        "Season_Zaid"
+      ],
+      "support_count": 84,
+      "support": 0.1273,
+      "confidence": 0.6222,
+      "lift": 3.7333,
+      "interpretation": "When Soil_Moisture_Low & Temperature_High co-occur, Season_Zaid appears in 62.2% of cases (Lift=3.73x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_High",
+        "Rainfall_High",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Season_Kharif"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.8467,
+      "lift": 3.7253,
+      "interpretation": "When Humidity_High & Rainfall_High & Soil_Moisture_High co-occur, Drought_Low & Season_Kharif appears in 84.7% of cases (Lift=3.73x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Season_Kharif"
+      ],
+      "consequent": [
+        "Humidity_High",
+        "Rainfall_High",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.8467,
+      "lift": 3.7253,
+      "interpretation": "When Drought_Low & Season_Kharif co-occur, Humidity_High & Rainfall_High & Soil_Moisture_High appears in 84.7% of cases (Lift=3.73x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Humidity_High",
+        "Season_Kharif"
+      ],
+      "consequent": [
+        "Rainfall_High",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.8639,
+      "lift": 3.6787,
+      "interpretation": "When Drought_Low & Humidity_High & Season_Kharif co-occur, Rainfall_High & Soil_Moisture_High appears in 86.4% of cases (Lift=3.68x baseline)."
+    },
+    {
+      "antecedent": [
+        "Rainfall_High",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Humidity_High",
+        "Season_Kharif"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.8194,
+      "lift": 3.6787,
+      "interpretation": "When Rainfall_High & Soil_Moisture_High co-occur, Drought_Low & Humidity_High & Season_Kharif appears in 81.9% of cases (Lift=3.68x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Season_Kharif"
+      ],
+      "consequent": [
+        "Rainfall_High",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 129,
+      "support": 0.1955,
+      "confidence": 0.86,
+      "lift": 3.6619,
+      "interpretation": "When Drought_Low & Season_Kharif co-occur, Rainfall_High & Soil_Moisture_High appears in 86.0% of cases (Lift=3.66x baseline)."
+    },
+    {
+      "antecedent": [
+        "Rainfall_High",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Season_Kharif"
+      ],
+      "support_count": 129,
+      "support": 0.1955,
+      "confidence": 0.8323,
+      "lift": 3.6619,
+      "interpretation": "When Rainfall_High & Soil_Moisture_High co-occur, Drought_Low & Season_Kharif appears in 83.2% of cases (Lift=3.66x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_High",
+        "Solar_High"
+      ],
+      "consequent": [
+        "Soil_Moisture_Low",
+        "Temperature_High"
+      ],
+      "support_count": 84,
+      "support": 0.1273,
+      "confidence": 0.7368,
+      "lift": 3.6023,
+      "interpretation": "When Drought_High & Solar_High co-occur, Soil_Moisture_Low & Temperature_High appears in 73.7% of cases (Lift=3.60x baseline)."
+    },
+    {
+      "antecedent": [
+        "Soil_Moisture_Low",
+        "Temperature_High"
+      ],
+      "consequent": [
+        "Drought_High",
+        "Solar_High"
+      ],
+      "support_count": 84,
+      "support": 0.1273,
+      "confidence": 0.6222,
+      "lift": 3.6023,
+      "interpretation": "When Soil_Moisture_Low & Temperature_High co-occur, Drought_High & Solar_High appears in 62.2% of cases (Lift=3.60x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Humidity_High",
+        "Rainfall_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.9203,
+      "lift": 3.4908,
+      "interpretation": "When Drought_Low & Season_Kharif & Soil_Moisture_High co-occur, Humidity_High & Rainfall_High appears in 92.0% of cases (Lift=3.49x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_High",
+        "Rainfall_High"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.7299,
+      "lift": 3.4908,
+      "interpretation": "When Humidity_High & Rainfall_High co-occur, Drought_Low & Season_Kharif & Soil_Moisture_High appears in 73.0% of cases (Lift=3.49x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Season_Kharif"
+      ],
+      "consequent": [
+        "Humidity_High",
+        "Rainfall_High"
+      ],
+      "support_count": 138,
+      "support": 0.2091,
+      "confidence": 0.92,
+      "lift": 3.4897,
+      "interpretation": "When Drought_Low & Season_Kharif co-occur, Humidity_High & Rainfall_High appears in 92.0% of cases (Lift=3.49x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_High",
+        "Rainfall_High"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Season_Kharif"
+      ],
+      "support_count": 138,
+      "support": 0.2091,
+      "confidence": 0.7931,
+      "lift": 3.4897,
+      "interpretation": "When Humidity_High & Rainfall_High co-occur, Drought_Low & Season_Kharif appears in 79.3% of cases (Lift=3.49x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_High",
+        "Humidity_Low"
+      ],
+      "consequent": [
+        "Rainfall_Low",
+        "Soil_Moisture_Low"
+      ],
+      "support_count": 90,
+      "support": 0.1364,
+      "confidence": 0.72,
+      "lift": 3.4187,
+      "interpretation": "When Drought_High & Humidity_Low co-occur, Rainfall_Low & Soil_Moisture_Low appears in 72.0% of cases (Lift=3.42x baseline)."
+    },
+    {
+      "antecedent": [
+        "Rainfall_Low",
+        "Soil_Moisture_Low"
+      ],
+      "consequent": [
+        "Drought_High",
+        "Humidity_Low"
+      ],
+      "support_count": 90,
+      "support": 0.1364,
+      "confidence": 0.6475,
+      "lift": 3.4187,
+      "interpretation": "When Rainfall_Low & Soil_Moisture_Low co-occur, Drought_High & Humidity_Low appears in 64.7% of cases (Lift=3.42x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Humidity_High",
+        "Rainfall_High"
+      ],
+      "consequent": [
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.9203,
+      "lift": 3.3373,
+      "interpretation": "When Drought_Low & Humidity_High & Rainfall_High co-occur, Season_Kharif & Soil_Moisture_High appears in 92.0% of cases (Lift=3.34x baseline)."
+    },
+    {
+      "antecedent": [
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Humidity_High",
+        "Rainfall_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.6978,
+      "lift": 3.3373,
+      "interpretation": "When Season_Kharif & Soil_Moisture_High co-occur, Drought_Low & Humidity_High & Rainfall_High appears in 69.8% of cases (Lift=3.34x baseline)."
+    },
+    {
+      "antecedent": [
+        "Rainfall_Low",
+        "Solar_High"
+      ],
+      "consequent": [
+        "Humidity_Low",
+        "Soil_Moisture_Low"
+      ],
+      "support_count": 94,
+      "support": 0.1424,
+      "confidence": 0.8624,
+      "lift": 3.3285,
+      "interpretation": "When Rainfall_Low & Solar_High co-occur, Humidity_Low & Soil_Moisture_Low appears in 86.2% of cases (Lift=3.33x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Rainfall_High"
+      ],
+      "consequent": [
+        "Humidity_High",
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.8523,
+      "lift": 3.3091,
+      "interpretation": "When Drought_Low & Rainfall_High co-occur, Humidity_High & Season_Kharif & Soil_Moisture_High appears in 85.2% of cases (Lift=3.31x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_High",
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Rainfall_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.7471,
+      "lift": 3.3091,
+      "interpretation": "When Humidity_High & Season_Kharif & Soil_Moisture_High co-occur, Drought_Low & Rainfall_High appears in 74.7% of cases (Lift=3.31x baseline)."
+    },
+    {
+      "antecedent": [
+        "Rainfall_High",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Humidity_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.8194,
+      "lift": 3.2974,
+      "interpretation": "When Rainfall_High & Soil_Moisture_High co-occur, Drought_Low & Humidity_High appears in 81.9% of cases (Lift=3.30x baseline)."
+    },
+    {
+      "antecedent": [
+        "Rainfall_High",
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Humidity_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.8194,
+      "lift": 3.2974,
+      "interpretation": "When Rainfall_High & Season_Kharif & Soil_Moisture_High co-occur, Drought_Low & Humidity_High appears in 81.9% of cases (Lift=3.30x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Humidity_High"
+      ],
+      "consequent": [
+        "Rainfall_High",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.7744,
+      "lift": 3.2974,
+      "interpretation": "When Drought_Low & Humidity_High co-occur, Rainfall_High & Soil_Moisture_High appears in 77.4% of cases (Lift=3.30x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Humidity_High"
+      ],
+      "consequent": [
+        "Rainfall_High",
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.7744,
+      "lift": 3.2974,
+      "interpretation": "When Drought_Low & Humidity_High co-occur, Rainfall_High & Season_Kharif & Soil_Moisture_High appears in 77.4% of cases (Lift=3.30x baseline)."
+    },
+    {
+      "antecedent": [
+        "Season_Rabi",
+        "Solar_High"
+      ],
+      "consequent": [
+        "Humidity_Low",
+        "Soil_Moisture_Low"
+      ],
+      "support_count": 92,
+      "support": 0.1394,
+      "confidence": 0.8519,
+      "lift": 3.2878,
+      "interpretation": "When Season_Rabi & Solar_High co-occur, Humidity_Low & Soil_Moisture_Low appears in 85.2% of cases (Lift=3.29x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Rainfall_High",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Humidity_High",
+        "Season_Kharif"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.9845,
+      "lift": 3.2817,
+      "interpretation": "When Drought_Low & Rainfall_High & Soil_Moisture_High co-occur, Humidity_High & Season_Kharif appears in 98.4% of cases (Lift=3.28x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_High",
+        "Season_Kharif"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Rainfall_High",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.6414,
+      "lift": 3.2817,
+      "interpretation": "When Humidity_High & Season_Kharif co-occur, Drought_Low & Rainfall_High & Soil_Moisture_High appears in 64.1% of cases (Lift=3.28x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_High",
+        "Soil_Moisture_Low"
+      ],
+      "consequent": [
+        "Humidity_Low",
+        "Rainfall_Low"
+      ],
+      "support_count": 90,
+      "support": 0.1364,
+      "confidence": 0.6767,
+      "lift": 3.26,
+      "interpretation": "When Drought_High & Soil_Moisture_Low co-occur, Humidity_Low & Rainfall_Low appears in 67.7% of cases (Lift=3.26x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_Low",
+        "Rainfall_Low"
+      ],
+      "consequent": [
+        "Drought_High",
+        "Soil_Moisture_Low"
+      ],
+      "support_count": 90,
+      "support": 0.1364,
+      "confidence": 0.6569,
+      "lift": 3.26,
+      "interpretation": "When Humidity_Low & Rainfall_Low co-occur, Drought_High & Soil_Moisture_Low appears in 65.7% of cases (Lift=3.26x baseline)."
+    },
+    {
+      "antecedent": [
+        "Rainfall_High",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Humidity_High",
+        "Season_Kharif"
+      ],
+      "support_count": 150,
+      "support": 0.2273,
+      "confidence": 0.9677,
+      "lift": 3.2258,
+      "interpretation": "When Rainfall_High & Soil_Moisture_High co-occur, Humidity_High & Season_Kharif appears in 96.8% of cases (Lift=3.23x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_High",
+        "Season_Kharif"
+      ],
+      "consequent": [
+        "Rainfall_High",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 150,
+      "support": 0.2273,
+      "confidence": 0.7576,
+      "lift": 3.2258,
+      "interpretation": "When Humidity_High & Season_Kharif co-occur, Rainfall_High & Soil_Moisture_High appears in 75.8% of cases (Lift=3.23x baseline)."
+    },
+    {
+      "antecedent": [
+        "Season_Rabi",
+        "Soil_Moisture_Low"
+      ],
+      "consequent": [
+        "Humidity_Low",
+        "Rainfall_Low"
+      ],
+      "support_count": 91,
+      "support": 0.1379,
+      "confidence": 0.6642,
+      "lift": 3.2,
+      "interpretation": "When Season_Rabi & Soil_Moisture_Low co-occur, Humidity_Low & Rainfall_Low appears in 66.4% of cases (Lift=3.20x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_Low",
+        "Rainfall_Low"
+      ],
+      "consequent": [
+        "Season_Rabi",
+        "Soil_Moisture_Low"
+      ],
+      "support_count": 91,
+      "support": 0.1379,
+      "confidence": 0.6642,
+      "lift": 3.2,
+      "interpretation": "When Humidity_Low & Rainfall_Low co-occur, Season_Rabi & Soil_Moisture_Low appears in 66.4% of cases (Lift=3.20x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_High",
+        "Solar_High"
+      ],
+      "consequent": [
+        "Humidity_Low",
+        "Soil_Moisture_Low"
+      ],
+      "support_count": 94,
+      "support": 0.1424,
+      "confidence": 0.8246,
+      "lift": 3.1825,
+      "interpretation": "When Drought_High & Solar_High co-occur, Humidity_Low & Soil_Moisture_Low appears in 82.5% of cases (Lift=3.18x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Season_Kharif"
+      ],
+      "consequent": [
+        "Humidity_High",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 136,
+      "support": 0.2061,
+      "confidence": 0.9067,
+      "lift": 3.1661,
+      "interpretation": "When Drought_Low & Season_Kharif co-occur, Humidity_High & Soil_Moisture_High appears in 90.7% of cases (Lift=3.17x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_High",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Season_Kharif"
+      ],
+      "support_count": 136,
+      "support": 0.2061,
+      "confidence": 0.7196,
+      "lift": 3.1661,
+      "interpretation": "When Humidity_High & Soil_Moisture_High co-occur, Drought_Low & Season_Kharif appears in 72.0% of cases (Lift=3.17x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Rainfall_High",
+        "Season_Kharif"
+      ],
+      "consequent": [
+        "Humidity_High",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.9007,
+      "lift": 3.1453,
+      "interpretation": "When Drought_Low & Rainfall_High & Season_Kharif co-occur, Humidity_High & Soil_Moisture_High appears in 90.1% of cases (Lift=3.15x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_High",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Rainfall_High",
+        "Season_Kharif"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.672,
+      "lift": 3.1453,
+      "interpretation": "When Humidity_High & Soil_Moisture_High co-occur, Drought_Low & Rainfall_High & Season_Kharif appears in 67.2% of cases (Lift=3.15x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Rainfall_High"
+      ],
+      "consequent": [
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 129,
+      "support": 0.1955,
+      "confidence": 0.8658,
+      "lift": 3.1396,
+      "interpretation": "When Drought_Low & Rainfall_High co-occur, Season_Kharif & Soil_Moisture_High appears in 86.6% of cases (Lift=3.14x baseline)."
+    },
+    {
+      "antecedent": [
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Rainfall_High"
+      ],
+      "support_count": 129,
+      "support": 0.1955,
+      "confidence": 0.7088,
+      "lift": 3.1396,
+      "interpretation": "When Season_Kharif & Soil_Moisture_High co-occur, Drought_Low & Rainfall_High appears in 70.9% of cases (Lift=3.14x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_High",
+        "Rainfall_High"
+      ],
+      "consequent": [
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 150,
+      "support": 0.2273,
+      "confidence": 0.8621,
+      "lift": 3.1262,
+      "interpretation": "When Humidity_High & Rainfall_High co-occur, Season_Kharif & Soil_Moisture_High appears in 86.2% of cases (Lift=3.13x baseline)."
+    },
+    {
+      "antecedent": [
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Humidity_High",
+        "Rainfall_High"
+      ],
+      "support_count": 150,
+      "support": 0.2273,
+      "confidence": 0.8242,
+      "lift": 3.1262,
+      "interpretation": "When Season_Kharif & Soil_Moisture_High co-occur, Humidity_High & Rainfall_High appears in 82.4% of cases (Lift=3.13x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Rainfall_High"
+      ],
+      "consequent": [
+        "Humidity_High",
+        "Season_Kharif"
+      ],
+      "support_count": 138,
+      "support": 0.2091,
+      "confidence": 0.9262,
+      "lift": 3.0872,
+      "interpretation": "When Drought_Low & Rainfall_High co-occur, Humidity_High & Season_Kharif appears in 92.6% of cases (Lift=3.09x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_High",
+        "Season_Kharif"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Rainfall_High"
+      ],
+      "support_count": 138,
+      "support": 0.2091,
+      "confidence": 0.697,
+      "lift": 3.0872,
+      "interpretation": "When Humidity_High & Season_Kharif co-occur, Drought_Low & Rainfall_High appears in 69.7% of cases (Lift=3.09x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Humidity_High",
+        "Rainfall_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.7937,
+      "lift": 3.0108,
+      "interpretation": "When Drought_Low & Soil_Moisture_High co-occur, Humidity_High & Rainfall_High appears in 79.4% of cases (Lift=3.01x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Humidity_High",
+        "Rainfall_High",
+        "Season_Kharif"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.7937,
+      "lift": 3.0108,
+      "interpretation": "When Drought_Low & Soil_Moisture_High co-occur, Humidity_High & Rainfall_High & Season_Kharif appears in 79.4% of cases (Lift=3.01x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_High",
+        "Rainfall_High"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.7299,
+      "lift": 3.0108,
+      "interpretation": "When Humidity_High & Rainfall_High co-occur, Drought_Low & Soil_Moisture_High appears in 73.0% of cases (Lift=3.01x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_High",
+        "Rainfall_High",
+        "Season_Kharif"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 127,
+      "support": 0.1924,
+      "confidence": 0.7299,
+      "lift": 3.0108,
+      "interpretation": "When Humidity_High & Rainfall_High & Season_Kharif co-occur, Drought_Low & Soil_Moisture_High appears in 73.0% of cases (Lift=3.01x baseline)."
+    },
+    {
+      "antecedent": [
+        "Drought_Low",
+        "Humidity_High"
+      ],
+      "consequent": [
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "support_count": 136,
+      "support": 0.2061,
+      "confidence": 0.8293,
+      "lift": 3.0072,
+      "interpretation": "When Drought_Low & Humidity_High co-occur, Season_Kharif & Soil_Moisture_High appears in 82.9% of cases (Lift=3.01x baseline)."
+    },
+    {
+      "antecedent": [
+        "Season_Kharif",
+        "Soil_Moisture_High"
+      ],
+      "consequent": [
+        "Drought_Low",
+        "Humidity_High"
+      ],
+      "support_count": 136,
+      "support": 0.2061,
+      "confidence": 0.7473,
+      "lift": 3.0072,
+      "interpretation": "When Season_Kharif & Soil_Moisture_High co-occur, Drought_Low & Humidity_High appears in 74.7% of cases (Lift=3.01x baseline)."
+    },
+    {
+      "antecedent": [
+        "Rainfall_Low",
+        "Soil_Moisture_Low"
+      ],
+      "consequent": [
+        "Humidity_Low",
+        "Season_Rabi"
+      ],
+      "support_count": 91,
+      "support": 0.1379,
+      "confidence": 0.6547,
+      "lift": 3.0006,
+      "interpretation": "When Rainfall_Low & Soil_Moisture_Low co-occur, Humidity_Low & Season_Rabi appears in 65.5% of cases (Lift=3.00x baseline)."
+    },
+    {
+      "antecedent": [
+        "Humidity_Low",
+        "Season_Rabi"
+      ],
+      "consequent": [
+        "Rainfall_Low",
+        "Soil_Moisture_Low"
+      ],
+      "support_count": 91,
+      "support": 0.1379,
+      "confidence": 0.6319,
+      "lift": 3.0006,
+      "interpretation": "When Humidity_Low & Season_Rabi co-occur, Rainfall_Low & Soil_Moisture_Low appears in 63.2% of cases (Lift=3.00x baseline)."
+    }
+  ],
+  "sample_transactions": [
+    [
+      "Drought_Moderate",
+      "Humidity_Low",
+      "Rainfall_Moderate",
+      "Season_Rabi",
+      "Temperature_Low"
+    ],
+    [
+      "Drought_Moderate",
+      "Humidity_Low",
+      "Rainfall_Moderate",
+      "Season_Rabi",
+      "Soil_Moisture_Low",
+      "Solar_High"
+    ],
+    [
+      "Drought_Low",
+      "Humidity_Low",
+      "Rainfall_Moderate",
+      "Season_Rabi",
+      "Solar_High"
+    ],
+    [
+      "Drought_Moderate",
+      "Humidity_Low",
+      "Rainfall_Moderate",
+      "Season_Zaid",
+      "Solar_High",
+      "Temperature_High"
+    ],
+    [
+      "Drought_Moderate",
+      "Humidity_Low",
+      "Rainfall_Moderate",
+      "Season_Zaid",
+      "Solar_High",
+      "Temperature_High"
+    ],
+    [
+      "Drought_Moderate",
+      "Rainfall_High",
+      "Season_Kharif",
+      "Temperature_High"
+    ],
+    [
+      "Drought_High",
+      "Rainfall_Moderate",
+      "Season_Kharif",
+      "Temperature_High"
+    ],
+    [
+      "Drought_High",
+      "Rainfall_Moderate",
+      "Season_Kharif",
+      "Temperature_High"
+    ],
+    [
+      "Drought_High",
+      "Rainfall_High",
+      "Season_Kharif"
+    ],
+    [
+      "Drought_High",
+      "Rainfall_Moderate",
+      "Season_Kharif"
+    ]
+  ],
+  "fp_tree": {
+    "header_table": [
+      {
+        "item": "Season_Kharif",
+        "support_count": 275,
+        "support": 0.4167
+      },
+      {
+        "item": "Season_Rabi",
+        "support_count": 275,
+        "support": 0.4167
+      },
+      {
+        "item": "Drought_Moderate",
+        "support_count": 232,
+        "support": 0.3515
+      },
+      {
+        "item": "Soil_Moisture_Low",
+        "support_count": 228,
+        "support": 0.3455
+      },
+      {
+        "item": "Drought_Low",
+        "support_count": 223,
+        "support": 0.3379
+      },
+      {
+        "item": "Temperature_High",
+        "support_count": 222,
+        "support": 0.3364
+      },
+      {
+        "item": "Temperature_Low",
+        "support_count": 222,
+        "support": 0.3364
+      },
+      {
+        "item": "Rainfall_Low",
+        "support_count": 221,
+        "support": 0.3348
+      },
+      {
+        "item": "Soil_Moisture_High",
+        "support_count": 221,
+        "support": 0.3348
+      },
+      {
+        "item": "Humidity_High",
+        "support_count": 220,
+        "support": 0.3333
+      },
+      {
+        "item": "Humidity_Low",
+        "support_count": 220,
+        "support": 0.3333
+      },
+      {
+        "item": "Rainfall_High",
+        "support_count": 220,
+        "support": 0.3333
+      },
+      {
+        "item": "Solar_High",
+        "support_count": 220,
+        "support": 0.3333
+      },
+      {
+        "item": "Rainfall_Moderate",
+        "support_count": 219,
+        "support": 0.3318
+      },
+      {
+        "item": "Drought_High",
+        "support_count": 205,
+        "support": 0.3106
+      },
+      {
+        "item": "Season_Zaid",
+        "support_count": 110,
+        "support": 0.1667
+      }
+    ],
+    "tree_top_branches": {
+      "name": "Root",
+      "count": 660,
+      "children": {
+        "Season_Rabi": {
+          "name": "Season_Rabi",
+          "count": 275,
+          "children": {
+            "Drought_Moderate": {
+              "name": "Drought_Moderate",
+              "count": 116,
+              "children": {
+                "Soil_Moisture_Low": {
+                  "name": "Soil_Moisture_Low",
+                  "count": 40,
+                  "children": {
+                    "Temperature_High": {
+                      "name": "Temperature_High",
+                      "count": 8,
+                      "children": {}
+                    }
+                  }
+                },
+                "Temperature_High": {
+                  "name": "Temperature_High",
+                  "count": 2,
+                  "children": {}
+                }
+              }
+            },
+            "Drought_Low": {
+              "name": "Drought_Low",
+              "count": 46,
+              "children": {
+                "Temperature_High": {
+                  "name": "Temperature_High",
+                  "count": 1,
+                  "children": {}
+                }
+              }
+            },
+            "Soil_Moisture_Low": {
+              "name": "Soil_Moisture_Low",
+              "count": 97,
+              "children": {
+                "Temperature_High": {
+                  "name": "Temperature_High",
+                  "count": 37,
+                  "children": {}
+                },
+                "Drought_Low": {
+                  "name": "Drought_Low",
+                  "count": 11,
+                  "children": {
+                    "Temperature_High": {
+                      "name": "Temperature_High",
+                      "count": 2,
+                      "children": {}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "Drought_Moderate": {
+          "name": "Drought_Moderate",
+          "count": 44,
+          "children": {
+            "Temperature_High": {
+              "name": "Temperature_High",
+              "count": 12,
+              "children": {}
+            },
+            "Soil_Moisture_Low": {
+              "name": "Soil_Moisture_Low",
+              "count": 32,
+              "children": {
+                "Temperature_High": {
+                  "name": "Temperature_High",
+                  "count": 32,
+                  "children": {}
+                }
+              }
+            }
+          }
+        },
+        "Season_Kharif": {
+          "name": "Season_Kharif",
+          "count": 275,
+          "children": {
+            "Drought_Moderate": {
+              "name": "Drought_Moderate",
+              "count": 72,
+              "children": {
+                "Temperature_High": {
+                  "name": "Temperature_High",
+                  "count": 18,
+                  "children": {}
+                },
+                "Soil_Moisture_Low": {
+                  "name": "Soil_Moisture_Low",
+                  "count": 7,
+                  "children": {
+                    "Temperature_High": {
+                      "name": "Temperature_High",
+                      "count": 4,
+                      "children": {}
+                    }
+                  }
+                }
+              }
+            },
+            "Temperature_High": {
+              "name": "Temperature_High",
+              "count": 35,
+              "children": {}
+            },
+            "Drought_Low": {
+              "name": "Drought_Low",
+              "count": 150,
+              "children": {
+                "Temperature_High": {
+                  "name": "Temperature_High",
+                  "count": 5,
+                  "children": {}
+                }
+              }
+            }
+          }
+        },
+        "Soil_Moisture_Low": {
+          "name": "Soil_Moisture_Low",
+          "count": 52,
+          "children": {
+            "Temperature_High": {
+              "name": "Temperature_High",
+              "count": 47,
+              "children": {}
+            },
+            "Drought_Low": {
+              "name": "Drought_Low",
+              "count": 5,
+              "children": {
+                "Temperature_High": {
+                  "name": "Temperature_High",
+                  "count": 5,
+                  "children": {}
+                }
+              }
+            }
+          }
+        },
+        "Drought_Low": {
+          "name": "Drought_Low",
+          "count": 11,
+          "children": {
+            "Temperature_High": {
+              "name": "Temperature_High",
+              "count": 11,
+              "children": {}
+            }
+          }
+        },
+        "Temperature_High": {
+          "name": "Temperature_High",
+          "count": 3,
+          "children": {}
+        }
+      }
+    }
+  },
+  "educational_demos": {
+    "apriori_step_by_step": {
+      "transactions": [
+        {
+          "tid": "T1",
+          "items": [
+            "Drought_High",
+            "Humidity_Low",
+            "Rain_Low",
+            "Temp_High"
+          ]
+        },
+        {
+          "tid": "T2",
+          "items": [
+            "Drought_High",
+            "Rain_Low",
+            "Soil_Low"
+          ]
+        },
+        {
+          "tid": "T3",
+          "items": [
+            "Drought_Low",
+            "Humidity_High",
+            "Rain_High",
+            "Soil_High"
+          ]
+        },
+        {
+          "tid": "T4",
+          "items": [
+            "Drought_High",
+            "Rain_Low",
+            "Soil_Low",
+            "Temp_High"
+          ]
+        },
+        {
+          "tid": "T5",
+          "items": [
+            "Humidity_Low",
+            "Rain_Med",
+            "Temp_High"
+          ]
+        },
+        {
+          "tid": "T6",
+          "items": [
+            "Drought_High",
+            "Humidity_Low",
+            "Rain_Low",
+            "Soil_Low",
+            "Temp_High"
+          ]
+        }
+      ],
+      "min_support_count": 3,
+      "min_support_pct": 0.5,
+      "C1": [
+        {
+          "itemset": [
+            "Drought_High"
+          ],
+          "count": 4
+        },
+        {
+          "itemset": [
+            "Drought_Low"
+          ],
+          "count": 1
+        },
+        {
+          "itemset": [
+            "Humidity_High"
+          ],
+          "count": 1
+        },
+        {
+          "itemset": [
+            "Humidity_Low"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Rain_High"
+          ],
+          "count": 1
+        },
+        {
+          "itemset": [
+            "Rain_Low"
+          ],
+          "count": 4
+        },
+        {
+          "itemset": [
+            "Rain_Med"
+          ],
+          "count": 1
+        },
+        {
+          "itemset": [
+            "Soil_High"
+          ],
+          "count": 1
+        },
+        {
+          "itemset": [
+            "Soil_Low"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Temp_High"
+          ],
+          "count": 4
+        }
+      ],
+      "L1": [
+        {
+          "itemset": [
+            "Drought_High"
+          ],
+          "count": 4
+        },
+        {
+          "itemset": [
+            "Humidity_Low"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Rain_Low"
+          ],
+          "count": 4
+        },
+        {
+          "itemset": [
+            "Soil_Low"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Temp_High"
+          ],
+          "count": 4
+        }
+      ],
+      "C2": [
+        {
+          "itemset": [
+            "Drought_High",
+            "Humidity_Low"
+          ],
+          "count": 2
+        },
+        {
+          "itemset": [
+            "Drought_High",
+            "Rain_Low"
+          ],
+          "count": 4
+        },
+        {
+          "itemset": [
+            "Drought_High",
+            "Soil_Low"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Drought_High",
+            "Temp_High"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Humidity_Low",
+            "Rain_Low"
+          ],
+          "count": 2
+        },
+        {
+          "itemset": [
+            "Humidity_Low",
+            "Soil_Low"
+          ],
+          "count": 1
+        },
+        {
+          "itemset": [
+            "Humidity_Low",
+            "Temp_High"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Rain_Low",
+            "Soil_Low"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Rain_Low",
+            "Temp_High"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Soil_Low",
+            "Temp_High"
+          ],
+          "count": 2
+        }
+      ],
+      "L2": [
+        {
+          "itemset": [
+            "Drought_High",
+            "Rain_Low"
+          ],
+          "count": 4
+        },
+        {
+          "itemset": [
+            "Drought_High",
+            "Soil_Low"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Drought_High",
+            "Temp_High"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Humidity_Low",
+            "Temp_High"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Rain_Low",
+            "Soil_Low"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Rain_Low",
+            "Temp_High"
+          ],
+          "count": 3
+        }
+      ],
+      "C3_after_pruning": [
+        {
+          "itemset": [
+            "Drought_High",
+            "Rain_Low",
+            "Soil_Low"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Drought_High",
+            "Rain_Low",
+            "Temp_High"
+          ],
+          "count": 3
+        }
+      ],
+      "L3": [
+        {
+          "itemset": [
+            "Drought_High",
+            "Rain_Low",
+            "Soil_Low"
+          ],
+          "count": 3
+        },
+        {
+          "itemset": [
+            "Drought_High",
+            "Rain_Low",
+            "Temp_High"
+          ],
+          "count": 3
+        }
+      ],
+      "apriori_property": "Every non-empty subset of a frequent itemset must also be frequent."
+    },
+    "eclat_tidsets": {
+      "vertical_tid_sets_L1": {
+        "Drought_High": [
+          "T1",
+          "T2",
+          "T4",
+          "T6"
+        ],
+        "Humidity_Low": [
+          "T1",
+          "T5",
+          "T6"
+        ],
+        "Rain_Low": [
+          "T1",
+          "T2",
+          "T4",
+          "T6"
+        ],
+        "Soil_Low": [
+          "T2",
+          "T4",
+          "T6"
+        ],
+        "Temp_High": [
+          "T1",
+          "T4",
+          "T5",
+          "T6"
+        ]
+      },
+      "tid_intersections_L2": [
+        {
+          "pair": [
+            "Drought_High",
+            "Rain_Low"
+          ],
+          "tid_set": [
+            "T1",
+            "T2",
+            "T4",
+            "T6"
+          ],
+          "support_count": 4
+        },
+        {
+          "pair": [
+            "Drought_High",
+            "Soil_Low"
+          ],
+          "tid_set": [
+            "T2",
+            "T4",
+            "T6"
+          ],
+          "support_count": 3
+        },
+        {
+          "pair": [
+            "Drought_High",
+            "Temp_High"
+          ],
+          "tid_set": [
+            "T1",
+            "T4",
+            "T6"
+          ],
+          "support_count": 3
+        },
+        {
+          "pair": [
+            "Humidity_Low",
+            "Temp_High"
+          ],
+          "tid_set": [
+            "T1",
+            "T5",
+            "T6"
+          ],
+          "support_count": 3
+        },
+        {
+          "pair": [
+            "Rain_Low",
+            "Soil_Low"
+          ],
+          "tid_set": [
+            "T2",
+            "T4",
+            "T6"
+          ],
+          "support_count": 3
+        },
+        {
+          "pair": [
+            "Rain_Low",
+            "Temp_High"
+          ],
+          "tid_set": [
+            "T1",
+            "T4",
+            "T6"
+          ],
+          "support_count": 3
+        }
+      ]
+    },
+    "additional_techniques": {
+      "dynamic_itemset_counting_dic": {
+        "working_principle": "Divides the database into M-transaction intervals (checkpoints) and dynamically adds candidate itemsets as solid/dashed circles or squares mid-scan, reducing full database passes.",
+        "interval_size_demo": 2,
+        "checkpoints": [
+          "After T1-T2: Promote Rain_Low, Drought_High to dashed frequent",
+          "After T3-T4: Add {Rain_Low, Drought_High}",
+          "After T5-T6: Confirm solid frequent sets"
+        ],
+        "advantages": "Fewer total passes than Apriori.",
+        "limitations": "More bookkeeping overhead; sensitive to data skew across blocks."
+      },
+      "sampling_technique": {
+        "working_principle": "Mines a random sample S of transactions using a lowered support threshold to avoid missing candidates, then verifies against the full dataset.",
+        "sample_tids": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ],
+        "sample_frequent_items": {
+          "Drought_High": 3,
+          "Rain_Low": 3,
+          "Soil_Low": 2,
+          "Temp_High": 2
+        },
+        "advantages": "Very fast single-pass approximation on massive transaction logs.",
+        "limitations": "False negatives possible if sample is unrepresentative."
+      },
+      "partitioning_technique": {
+        "working_principle": "Splits database into k disjoint partitions; any globally frequent itemset MUST be locally frequent in at least one partition (2-scan guarantee).",
+        "partition_1_local_frequent": [
+          "Drought_High",
+          "Rain_Low"
+        ],
+        "partition_2_local_frequent": [
+          "Drought_High",
+          "Humidity_Low",
+          "Rain_Low",
+          "Soil_Low",
+          "Temp_High"
+        ],
+        "global_candidate_union": [
+          "Drought_High",
+          "Humidity_Low",
+          "Rain_Low",
+          "Soil_Low",
+          "Temp_High"
+        ],
+        "advantages": "Zero false negatives; each partition fits in RAM.",
+        "limitations": "Still requires a second full scan to filter false positives."
+      },
+      "hash_based_technique": {
+        "working_principle": "Hashes candidate 2-itemsets into buckets during pass 1; any bucket with count < min_support prunes all pairs inside it before C2 generation.",
+        "hash_function": "h(x, y) = (order(x)*10 + order(y)) mod 7",
+        "buckets": [
+          {
+            "bucket": 0,
+            "pair_count": 6,
+            "passes_min_cnt_3": true
+          },
+          {
+            "bucket": 1,
+            "pair_count": 1,
+            "passes_min_cnt_3": false
+          },
+          {
+            "bucket": 2,
+            "pair_count": 4,
+            "passes_min_cnt_3": true
+          },
+          {
+            "bucket": 3,
+            "pair_count": 5,
+            "passes_min_cnt_3": true
+          },
+          {
+            "bucket": 4,
+            "pair_count": 6,
+            "passes_min_cnt_3": true
+          },
+          {
+            "bucket": 5,
+            "pair_count": 9,
+            "passes_min_cnt_3": true
+          },
+          {
+            "bucket": 6,
+            "pair_count": 3,
+            "passes_min_cnt_3": true
+          }
+        ],
+        "advantages": "Dramatically shrinks C2 candidate set size.",
+        "limitations": "Hash collisions can reduce pruning efficiency."
+      },
+      "multilevel_association_rules": {
+        "working_principle": "Mines rules across concept hierarchies (Level 1: Broad Stress Category -> Level 2: Specific Meteorological Indicator).",
+        "concept_hierarchy": {
+          "Moisture_Deficit": [
+            "Rain_Low",
+            "Soil_Low",
+            "Humidity_Low"
+          ],
+          "Thermal_Stress": [
+            "Temp_High"
+          ]
+        },
+        "example_level_1_rule": "Moisture_Deficit & Thermal_Stress -> Drought_High (Support=0.50, Confidence=1.00)",
+        "example_level_2_rule": "Rain_Low & Soil_Low & Temp_High -> Drought_High (Support=0.33, Confidence=1.00)",
+        "advantages": "Reveals both high-level patterns and actionable specific triggers.",
+        "limitations": "Requires careful uniform vs reduced support tuning across hierarchy levels."
+      }
+    }
+  }
+}

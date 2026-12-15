@@ -1,0 +1,791 @@
+{
+  "climate_univariate": {
+    "Rainfall_mm": {
+      "count": 660,
+      "mean": 133.2505,
+      "median": 20.46,
+      "mode": 0.0,
+      "min": 0.0,
+      "max": 1292.7,
+      "range": 1292.7,
+      "variance": 47670.4566,
+      "std_dev": 218.3357,
+      "q1": 1.24,
+      "q3": 177.2025,
+      "iqr": 175.9625,
+      "skewness": 2.2007
+    },
+    "Temperature_C": {
+      "count": 660,
+      "mean": 25.1334,
+      "median": 24.58,
+      "mode": 21.22,
+      "min": 17.85,
+      "max": 34.46,
+      "range": 16.61,
+      "variance": 11.7442,
+      "std_dev": 3.427,
+      "q1": 22.9325,
+      "q3": 27.2425,
+      "iqr": 4.31,
+      "skewness": 0.4302
+    },
+    "Temp_Max_C": {
+      "count": 660,
+      "mean": 34.6631,
+      "median": 33.79,
+      "mode": 28.9,
+      "min": 26.75,
+      "max": 44.51,
+      "range": 17.76,
+      "variance": 24.0021,
+      "std_dev": 4.8992,
+      "q1": 30.295,
+      "q3": 39.575,
+      "iqr": 9.28,
+      "skewness": 0.2957
+    },
+    "Temp_Min_C": {
+      "count": 660,
+      "mean": 16.5852,
+      "median": 17.675,
+      "mode": 20.5,
+      "min": 5.58,
+      "max": 25.28,
+      "range": 19.7,
+      "variance": 20.5702,
+      "std_dev": 4.5354,
+      "q1": 12.545,
+      "q3": 20.775,
+      "iqr": 8.23,
+      "skewness": -0.3499
+    },
+    "Humidity_pct": {
+      "count": 660,
+      "mean": 62.366,
+      "median": 66.54,
+      "mode": 70.07,
+      "min": 20.69,
+      "max": 94.06,
+      "range": 73.37,
+      "variance": 468.6547,
+      "std_dev": 21.6484,
+      "q1": 41.725,
+      "q3": 80.3025,
+      "iqr": 38.5775,
+      "skewness": -0.2497
+    },
+    "Soil_Moisture_pct": {
+      "count": 660,
+      "mean": 68.7485,
+      "median": 64.0,
+      "mode": 59.0,
+      "min": 46.0,
+      "max": 99.0,
+      "range": 53.0,
+      "variance": 239.9306,
+      "std_dev": 15.4897,
+      "q1": 59.0,
+      "q3": 80.0,
+      "iqr": 21.0,
+      "skewness": 0.5708
+    },
+    "Solar_Radiation_MJ_m2_day": {
+      "count": 660,
+      "mean": 18.3224,
+      "median": 17.52,
+      "mode": 17.14,
+      "min": 9.26,
+      "max": 27.58,
+      "range": 18.32,
+      "variance": 15.8516,
+      "std_dev": 3.9814,
+      "q1": 15.6175,
+      "q3": 21.2725,
+      "iqr": 5.655,
+      "skewness": 0.2549
+    },
+    "Diurnal_Temp_Range_C": {
+      "count": 660,
+      "mean": 18.0779,
+      "median": 18.75,
+      "mode": 22.73,
+      "min": 5.68,
+      "max": 30.28,
+      "range": 24.6,
+      "variance": 33.8187,
+      "std_dev": 5.8154,
+      "q1": 13.5475,
+      "q3": 22.735,
+      "iqr": 9.1875,
+      "skewness": -0.3267
+    },
+    "Drought_Index": {
+      "count": 660,
+      "mean": 1.7802,
+      "median": 1.918,
+      "mode": 0.0,
+      "min": 0.0,
+      "max": 3.998,
+      "range": 3.998,
+      "variance": 0.5809,
+      "std_dev": 0.7622,
+      "q1": 1.1987,
+      "q3": 2.349,
+      "iqr": 1.1503,
+      "skewness": -0.4072
+    }
+  },
+  "seasonal_crop_univariate_synthetic": {
+    "Crop_Yield_ton_ha": {
+      "count": 385,
+      "mean": 1.4746,
+      "median": 1.369,
+      "mode": 1.031,
+      "min": 0.32,
+      "max": 2.778,
+      "range": 2.458,
+      "variance": 0.4056,
+      "std_dev": 0.6369,
+      "q1": 0.904,
+      "q3": 1.978,
+      "iqr": 1.074,
+      "skewness": 0.356
+    },
+    "Cultivated_Area_ha": {
+      "count": 385,
+      "mean": 88565.4156,
+      "median": 94619.0,
+      "mode": 22619.0,
+      "min": 17879.0,
+      "max": 163250.0,
+      "range": 145371.0,
+      "variance": 1319480373.03,
+      "std_dev": 36324.6524,
+      "q1": 64415.0,
+      "q3": 118097.0,
+      "iqr": 53682.0,
+      "skewness": -0.467
+    },
+    "Production_tonnes": {
+      "count": 385,
+      "mean": 139397.0552,
+      "median": 117228.09,
+      "mode": 11136.15,
+      "min": 11136.15,
+      "max": 333935.88,
+      "range": 322799.73,
+      "variance": 8899511391.068,
+      "std_dev": 94337.2217,
+      "q1": 59623.37,
+      "q3": 231437.29,
+      "iqr": 171813.92,
+      "skewness": 0.4914
+    },
+    "Synthetic_NDVI_Proxy": {
+      "count": 385,
+      "mean": 0.5261,
+      "median": 0.481,
+      "mode": 0.437,
+      "min": 0.258,
+      "max": 0.795,
+      "range": 0.537,
+      "variance": 0.018,
+      "std_dev": 0.1342,
+      "q1": 0.411,
+      "q3": 0.663,
+      "iqr": 0.252,
+      "skewness": 0.3329
+    }
+  },
+  "district_summary": [
+    {
+      "District": "Ahilyanagar",
+      "Mean_Monthly_Rainfall_mm": 59.14,
+      "Annual_Mean_Rainfall_mm": 709.64,
+      "Mean_Temperature_C": 25.71,
+      "Mean_Humidity_pct": 55.96,
+      "Mean_Soil_Moisture_pct": 65.68,
+      "Mean_Drought_Index": 2.11,
+      "High_Drought_Pct": 41.67
+    },
+    {
+      "District": "Nashik",
+      "Mean_Monthly_Rainfall_mm": 160.53,
+      "Annual_Mean_Rainfall_mm": 1926.4,
+      "Mean_Temperature_C": 24.43,
+      "Mean_Humidity_pct": 62.84,
+      "Mean_Soil_Moisture_pct": 72.32,
+      "Mean_Drought_Index": 1.56,
+      "High_Drought_Pct": 17.42
+    },
+    {
+      "District": "Pune",
+      "Mean_Monthly_Rainfall_mm": 183.85,
+      "Annual_Mean_Rainfall_mm": 2206.19,
+      "Mean_Temperature_C": 23.85,
+      "Mean_Humidity_pct": 68.71,
+      "Mean_Soil_Moisture_pct": 70.52,
+      "Mean_Drought_Index": 1.41,
+      "High_Drought_Pct": 18.18
+    },
+    {
+      "District": "Satara",
+      "Mean_Monthly_Rainfall_mm": 203.57,
+      "Annual_Mean_Rainfall_mm": 2442.87,
+      "Mean_Temperature_C": 24.87,
+      "Mean_Humidity_pct": 68.75,
+      "Mean_Soil_Moisture_pct": 68.98,
+      "Mean_Drought_Index": 1.61,
+      "High_Drought_Pct": 30.3
+    },
+    {
+      "District": "Solapur",
+      "Mean_Monthly_Rainfall_mm": 59.16,
+      "Annual_Mean_Rainfall_mm": 709.92,
+      "Mean_Temperature_C": 26.81,
+      "Mean_Humidity_pct": 55.57,
+      "Mean_Soil_Moisture_pct": 66.24,
+      "Mean_Drought_Index": 2.22,
+      "High_Drought_Pct": 47.73
+    }
+  ],
+  "seasonal_summary": [
+    {
+      "Season": "Kharif",
+      "Mean_Monthly_Rainfall_mm": 299.68,
+      "Mean_Temperature_C": 24.97,
+      "Mean_Humidity_pct": 81.92,
+      "Mean_Soil_Moisture_pct": 81.46,
+      "Mean_Drought_Index": 1.48
+    },
+    {
+      "Season": "Rabi",
+      "Mean_Monthly_Rainfall_mm": 6.38,
+      "Mean_Temperature_C": 23.15,
+      "Mean_Humidity_pct": 50.21,
+      "Mean_Soil_Moisture_pct": 61.61,
+      "Mean_Drought_Index": 2.0
+    },
+    {
+      "Season": "Zaid",
+      "Mean_Monthly_Rainfall_mm": 34.34,
+      "Mean_Temperature_C": 30.5,
+      "Mean_Humidity_pct": 43.89,
+      "Mean_Soil_Moisture_pct": 54.81,
+      "Mean_Drought_Index": 1.99
+    }
+  ],
+  "annual_trend": [
+    {
+      "Year": 2015,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 623.2,
+      "Mean_Temperature_C": 26.03,
+      "Mean_Soil_Moisture_pct": 62.25,
+      "Mean_Drought_Index": 2.13
+    },
+    {
+      "Year": 2015,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 1327.89,
+      "Mean_Temperature_C": 24.55,
+      "Mean_Soil_Moisture_pct": 69.25,
+      "Mean_Drought_Index": 1.62
+    },
+    {
+      "Year": 2015,
+      "District": "Pune",
+      "Total_Rainfall_mm": 1297.98,
+      "Mean_Temperature_C": 23.97,
+      "Mean_Soil_Moisture_pct": 64.33,
+      "Mean_Drought_Index": 1.52
+    },
+    {
+      "Year": 2015,
+      "District": "Satara",
+      "Total_Rainfall_mm": 1192.21,
+      "Mean_Temperature_C": 25.05,
+      "Mean_Soil_Moisture_pct": 62.67,
+      "Mean_Drought_Index": 1.91
+    },
+    {
+      "Year": 2015,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 400.84,
+      "Mean_Temperature_C": 27.42,
+      "Mean_Soil_Moisture_pct": 61.42,
+      "Mean_Drought_Index": 2.6
+    },
+    {
+      "Year": 2016,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 625.26,
+      "Mean_Temperature_C": 25.7,
+      "Mean_Soil_Moisture_pct": 64.58,
+      "Mean_Drought_Index": 2.26
+    },
+    {
+      "Year": 2016,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 2028.5,
+      "Mean_Temperature_C": 24.41,
+      "Mean_Soil_Moisture_pct": 70.75,
+      "Mean_Drought_Index": 1.73
+    },
+    {
+      "Year": 2016,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2255.78,
+      "Mean_Temperature_C": 23.74,
+      "Mean_Soil_Moisture_pct": 68.58,
+      "Mean_Drought_Index": 1.64
+    },
+    {
+      "Year": 2016,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2676.5,
+      "Mean_Temperature_C": 24.67,
+      "Mean_Soil_Moisture_pct": 67.17,
+      "Mean_Drought_Index": 1.78
+    },
+    {
+      "Year": 2016,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 633.02,
+      "Mean_Temperature_C": 26.87,
+      "Mean_Soil_Moisture_pct": 64.67,
+      "Mean_Drought_Index": 2.4
+    },
+    {
+      "Year": 2017,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 712.48,
+      "Mean_Temperature_C": 25.71,
+      "Mean_Soil_Moisture_pct": 65.17,
+      "Mean_Drought_Index": 2.27
+    },
+    {
+      "Year": 2017,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 1901.0,
+      "Mean_Temperature_C": 24.41,
+      "Mean_Soil_Moisture_pct": 72.58,
+      "Mean_Drought_Index": 1.64
+    },
+    {
+      "Year": 2017,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2269.67,
+      "Mean_Temperature_C": 23.84,
+      "Mean_Soil_Moisture_pct": 70.25,
+      "Mean_Drought_Index": 1.53
+    },
+    {
+      "Year": 2017,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2320.58,
+      "Mean_Temperature_C": 24.73,
+      "Mean_Soil_Moisture_pct": 68.92,
+      "Mean_Drought_Index": 1.7
+    },
+    {
+      "Year": 2017,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 681.54,
+      "Mean_Temperature_C": 26.81,
+      "Mean_Soil_Moisture_pct": 65.58,
+      "Mean_Drought_Index": 2.35
+    },
+    {
+      "Year": 2018,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 295.65,
+      "Mean_Temperature_C": 26.47,
+      "Mean_Soil_Moisture_pct": 60.58,
+      "Mean_Drought_Index": 2.73
+    },
+    {
+      "Year": 2018,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 1382.88,
+      "Mean_Temperature_C": 24.85,
+      "Mean_Soil_Moisture_pct": 67.25,
+      "Mean_Drought_Index": 2.09
+    },
+    {
+      "Year": 2018,
+      "District": "Pune",
+      "Total_Rainfall_mm": 1601.26,
+      "Mean_Temperature_C": 23.94,
+      "Mean_Soil_Moisture_pct": 66.5,
+      "Mean_Drought_Index": 1.8
+    },
+    {
+      "Year": 2018,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2041.85,
+      "Mean_Temperature_C": 24.88,
+      "Mean_Soil_Moisture_pct": 65.92,
+      "Mean_Drought_Index": 1.88
+    },
+    {
+      "Year": 2018,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 455.11,
+      "Mean_Temperature_C": 27.1,
+      "Mean_Soil_Moisture_pct": 61.92,
+      "Mean_Drought_Index": 2.59
+    },
+    {
+      "Year": 2019,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 614.63,
+      "Mean_Temperature_C": 25.95,
+      "Mean_Soil_Moisture_pct": 65.08,
+      "Mean_Drought_Index": 2.24
+    },
+    {
+      "Year": 2019,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 2415.42,
+      "Mean_Temperature_C": 24.34,
+      "Mean_Soil_Moisture_pct": 74.33,
+      "Mean_Drought_Index": 1.43
+    },
+    {
+      "Year": 2019,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2747.0,
+      "Mean_Temperature_C": 24.23,
+      "Mean_Soil_Moisture_pct": 71.25,
+      "Mean_Drought_Index": 1.47
+    },
+    {
+      "Year": 2019,
+      "District": "Satara",
+      "Total_Rainfall_mm": 3207.93,
+      "Mean_Temperature_C": 25.14,
+      "Mean_Soil_Moisture_pct": 70.0,
+      "Mean_Drought_Index": 1.64
+    },
+    {
+      "Year": 2019,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 700.54,
+      "Mean_Temperature_C": 27.23,
+      "Mean_Soil_Moisture_pct": 66.33,
+      "Mean_Drought_Index": 2.32
+    },
+    {
+      "Year": 2020,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 1053.08,
+      "Mean_Temperature_C": 25.37,
+      "Mean_Soil_Moisture_pct": 71.75,
+      "Mean_Drought_Index": 1.73
+    },
+    {
+      "Year": 2020,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 2112.5,
+      "Mean_Temperature_C": 24.27,
+      "Mean_Soil_Moisture_pct": 75.17,
+      "Mean_Drought_Index": 1.39
+    },
+    {
+      "Year": 2020,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2290.83,
+      "Mean_Temperature_C": 23.72,
+      "Mean_Soil_Moisture_pct": 74.08,
+      "Mean_Drought_Index": 1.22
+    },
+    {
+      "Year": 2020,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2627.21,
+      "Mean_Temperature_C": 24.82,
+      "Mean_Soil_Moisture_pct": 72.42,
+      "Mean_Drought_Index": 1.41
+    },
+    {
+      "Year": 2020,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 998.07,
+      "Mean_Temperature_C": 26.66,
+      "Mean_Soil_Moisture_pct": 70.67,
+      "Mean_Drought_Index": 1.91
+    },
+    {
+      "Year": 2021,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 753.8,
+      "Mean_Temperature_C": 25.38,
+      "Mean_Soil_Moisture_pct": 66.83,
+      "Mean_Drought_Index": 1.8
+    },
+    {
+      "Year": 2021,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 1876.22,
+      "Mean_Temperature_C": 24.41,
+      "Mean_Soil_Moisture_pct": 74.33,
+      "Mean_Drought_Index": 1.13
+    },
+    {
+      "Year": 2021,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2424.72,
+      "Mean_Temperature_C": 23.77,
+      "Mean_Soil_Moisture_pct": 74.08,
+      "Mean_Drought_Index": 0.86
+    },
+    {
+      "Year": 2021,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2828.23,
+      "Mean_Temperature_C": 24.81,
+      "Mean_Soil_Moisture_pct": 72.67,
+      "Mean_Drought_Index": 1.06
+    },
+    {
+      "Year": 2021,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 795.95,
+      "Mean_Temperature_C": 26.39,
+      "Mean_Soil_Moisture_pct": 67.42,
+      "Mean_Drought_Index": 1.85
+    },
+    {
+      "Year": 2022,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 838.55,
+      "Mean_Temperature_C": 25.24,
+      "Mean_Soil_Moisture_pct": 69.42,
+      "Mean_Drought_Index": 1.93
+    },
+    {
+      "Year": 2022,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 2330.27,
+      "Mean_Temperature_C": 24.11,
+      "Mean_Soil_Moisture_pct": 73.83,
+      "Mean_Drought_Index": 1.47
+    },
+    {
+      "Year": 2022,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2223.15,
+      "Mean_Temperature_C": 23.49,
+      "Mean_Soil_Moisture_pct": 72.42,
+      "Mean_Drought_Index": 1.34
+    },
+    {
+      "Year": 2022,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2328.7,
+      "Mean_Temperature_C": 24.47,
+      "Mean_Soil_Moisture_pct": 69.67,
+      "Mean_Drought_Index": 1.52
+    },
+    {
+      "Year": 2022,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 798.35,
+      "Mean_Temperature_C": 26.3,
+      "Mean_Soil_Moisture_pct": 68.5,
+      "Mean_Drought_Index": 1.98
+    },
+    {
+      "Year": 2023,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 520.35,
+      "Mean_Temperature_C": 25.73,
+      "Mean_Soil_Moisture_pct": 63.17,
+      "Mean_Drought_Index": 2.13
+    },
+    {
+      "Year": 2023,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 1495.75,
+      "Mean_Temperature_C": 24.39,
+      "Mean_Soil_Moisture_pct": 69.75,
+      "Mean_Drought_Index": 1.67
+    },
+    {
+      "Year": 2023,
+      "District": "Pune",
+      "Total_Rainfall_mm": 1940.14,
+      "Mean_Temperature_C": 23.82,
+      "Mean_Soil_Moisture_pct": 68.75,
+      "Mean_Drought_Index": 1.48
+    },
+    {
+      "Year": 2023,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2039.17,
+      "Mean_Temperature_C": 25.04,
+      "Mean_Soil_Moisture_pct": 66.42,
+      "Mean_Drought_Index": 1.79
+    },
+    {
+      "Year": 2023,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 560.0,
+      "Mean_Temperature_C": 26.95,
+      "Mean_Soil_Moisture_pct": 63.58,
+      "Mean_Drought_Index": 2.29
+    },
+    {
+      "Year": 2024,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 1003.38,
+      "Mean_Temperature_C": 26.02,
+      "Mean_Soil_Moisture_pct": 67.08,
+      "Mean_Drought_Index": 2.05
+    },
+    {
+      "Year": 2024,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 2138.71,
+      "Mean_Temperature_C": 24.81,
+      "Mean_Soil_Moisture_pct": 73.17,
+      "Mean_Drought_Index": 1.6
+    },
+    {
+      "Year": 2024,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2614.51,
+      "Mean_Temperature_C": 24.24,
+      "Mean_Soil_Moisture_pct": 71.25,
+      "Mean_Drought_Index": 1.46
+    },
+    {
+      "Year": 2024,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2896.96,
+      "Mean_Temperature_C": 25.32,
+      "Mean_Soil_Moisture_pct": 69.5,
+      "Mean_Drought_Index": 1.64
+    },
+    {
+      "Year": 2024,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 860.88,
+      "Mean_Temperature_C": 27.14,
+      "Mean_Soil_Moisture_pct": 68.92,
+      "Mean_Drought_Index": 2.13
+    },
+    {
+      "Year": 2025,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 765.66,
+      "Mean_Temperature_C": 25.2,
+      "Mean_Soil_Moisture_pct": 66.58,
+      "Mean_Drought_Index": 1.94
+    },
+    {
+      "Year": 2025,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 2181.26,
+      "Mean_Temperature_C": 24.19,
+      "Mean_Soil_Moisture_pct": 75.08,
+      "Mean_Drought_Index": 1.36
+    },
+    {
+      "Year": 2025,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2603.09,
+      "Mean_Temperature_C": 23.55,
+      "Mean_Soil_Moisture_pct": 74.25,
+      "Mean_Drought_Index": 1.18
+    },
+    {
+      "Year": 2025,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2712.27,
+      "Mean_Temperature_C": 24.61,
+      "Mean_Soil_Moisture_pct": 73.42,
+      "Mean_Drought_Index": 1.4
+    },
+    {
+      "Year": 2025,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 924.85,
+      "Mean_Temperature_C": 26.06,
+      "Mean_Soil_Moisture_pct": 69.67,
+      "Mean_Drought_Index": 1.94
+    }
+  ],
+  "crop_summary_synthetic": [
+    {
+      "Crop_Name": "Bajra",
+      "Season": "Kharif",
+      "Crop_Category": "Cereal",
+      "Mean_Yield_ton_ha": 1.822,
+      "Std_Yield_ton_ha": 0.344,
+      "Mean_Area_ha": 121876.145,
+      "Mean_NDVI_Proxy": 0.666
+    },
+    {
+      "Crop_Name": "Cotton",
+      "Season": "Kharif",
+      "Crop_Category": "Cash Crop",
+      "Mean_Yield_ton_ha": 2.089,
+      "Std_Yield_ton_ha": 0.407,
+      "Mean_Area_ha": 110287.891,
+      "Mean_NDVI_Proxy": 0.666
+    },
+    {
+      "Crop_Name": "Gram",
+      "Season": "Rabi",
+      "Crop_Category": "Pulse",
+      "Mean_Yield_ton_ha": 0.802,
+      "Std_Yield_ton_ha": 0.23,
+      "Mean_Area_ha": 75870.655,
+      "Mean_NDVI_Proxy": 0.433
+    },
+    {
+      "Crop_Name": "Groundnut",
+      "Season": "Zaid",
+      "Crop_Category": "Oilseed",
+      "Mean_Yield_ton_ha": 1.184,
+      "Std_Yield_ton_ha": 0.371,
+      "Mean_Area_ha": 22687.491,
+      "Mean_NDVI_Proxy": 0.4
+    },
+    {
+      "Crop_Name": "Jowar",
+      "Season": "Rabi",
+      "Crop_Category": "Cereal",
+      "Mean_Yield_ton_ha": 0.894,
+      "Std_Yield_ton_ha": 0.218,
+      "Mean_Area_ha": 127720.909,
+      "Mean_NDVI_Proxy": 0.428
+    },
+    {
+      "Crop_Name": "Soybean",
+      "Season": "Kharif",
+      "Crop_Category": "Oilseed",
+      "Mean_Yield_ton_ha": 2.233,
+      "Std_Yield_ton_ha": 0.432,
+      "Mean_Area_ha": 99771.745,
+      "Mean_NDVI_Proxy": 0.662
+    },
+    {
+      "Crop_Name": "Wheat",
+      "Season": "Rabi",
+      "Crop_Category": "Cereal",
+      "Mean_Yield_ton_ha": 1.3,
+      "Std_Yield_ton_ha": 0.403,
+      "Mean_Area_ha": 61743.073,
+      "Mean_NDVI_Proxy": 0.429
+    }
+  ],
+  "insights": [
+    "Ahilyanagar receives the lowest mean monthly rainfall (59.14 mm/month), whereas Satara receives the highest (203.57 mm/month) \u2014 a 3.44x contrast.",
+    "Solapur records the highest share of High-severity drought months (47.73%), consistent with Maharashtra's semi-arid Scarcity Zone.",
+    "Monthly Rainfall shows strong positive skewness (2.2007), reflecting intense June\u2013October Kharif monsoon concentration versus dry Rabi/Zaid months."
+  ]
+}

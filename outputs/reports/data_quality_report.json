@@ -1,0 +1,839 @@
+{
+  "climate_raw_audit": {
+    "dataset_name": "climate_monthly_raw",
+    "shape": {
+      "rows": 660,
+      "columns": 18
+    },
+    "dtypes": {
+      "District": "str",
+      "State": "str",
+      "Latitude": "float64",
+      "Longitude": "float64",
+      "Agro_Zone": "str",
+      "Year": "int64",
+      "Month": "int64",
+      "Quarter": "str",
+      "Season": "str",
+      "Rainfall_mm": "float64",
+      "Temperature_C": "float64",
+      "Temp_Max_C": "float64",
+      "Temp_Min_C": "float64",
+      "Humidity_pct": "float64",
+      "Soil_Moisture_pct": "float64",
+      "Solar_Radiation_MJ_m2_day": "float64",
+      "Data_Source": "str",
+      "Is_Synthetic": "bool"
+    },
+    "missing_counts": {
+      "District": 0,
+      "State": 0,
+      "Latitude": 0,
+      "Longitude": 0,
+      "Agro_Zone": 0,
+      "Year": 0,
+      "Month": 0,
+      "Quarter": 0,
+      "Season": 0,
+      "Rainfall_mm": 0,
+      "Temperature_C": 0,
+      "Temp_Max_C": 0,
+      "Temp_Min_C": 0,
+      "Humidity_pct": 0,
+      "Soil_Moisture_pct": 0,
+      "Solar_Radiation_MJ_m2_day": 0,
+      "Data_Source": 0,
+      "Is_Synthetic": 0
+    },
+    "missing_pct": {
+      "District": 0.0,
+      "State": 0.0,
+      "Latitude": 0.0,
+      "Longitude": 0.0,
+      "Agro_Zone": 0.0,
+      "Year": 0.0,
+      "Month": 0.0,
+      "Quarter": 0.0,
+      "Season": 0.0,
+      "Rainfall_mm": 0.0,
+      "Temperature_C": 0.0,
+      "Temp_Max_C": 0.0,
+      "Temp_Min_C": 0.0,
+      "Humidity_pct": 0.0,
+      "Soil_Moisture_pct": 0.0,
+      "Solar_Radiation_MJ_m2_day": 0.0,
+      "Data_Source": 0.0,
+      "Is_Synthetic": 0.0
+    },
+    "total_missing": 0,
+    "exact_duplicate_rows": 0,
+    "grain_key_columns": [
+      "District",
+      "Year",
+      "Month"
+    ],
+    "grain_duplicate_rows": 0,
+    "invalid_range_checks": {
+      "Rainfall_mm": {
+        "min_allowed": 0.0,
+        "max_allowed": 2000.0,
+        "invalid_count": 0
+      },
+      "Temperature_C": {
+        "min_allowed": 5.0,
+        "max_allowed": 50.0,
+        "invalid_count": 0
+      },
+      "Temp_Max_C": {
+        "min_allowed": 5.0,
+        "max_allowed": 55.0,
+        "invalid_count": 0
+      },
+      "Temp_Min_C": {
+        "min_allowed": -5.0,
+        "max_allowed": 45.0,
+        "invalid_count": 0
+      },
+      "Humidity_pct": {
+        "min_allowed": 0.0,
+        "max_allowed": 100.0,
+        "invalid_count": 0
+      },
+      "Soil_Moisture_pct": {
+        "min_allowed": 0.0,
+        "max_allowed": 100.0,
+        "invalid_count": 0
+      },
+      "Solar_Radiation_MJ_m2_day": {
+        "min_allowed": 0.0,
+        "max_allowed": 40.0,
+        "invalid_count": 0
+      }
+    },
+    "category_consistency": {
+      "District": {
+        "unexpected_values": [],
+        "valid": true
+      },
+      "Season": {
+        "unexpected_values": [],
+        "valid": true
+      }
+    },
+    "outlier_analysis": {
+      "Rainfall_mm": {
+        "count": 660,
+        "mean": 133.2505,
+        "median": 20.46,
+        "std": 218.3357,
+        "q1": 1.24,
+        "q3": 177.2025,
+        "iqr": 175.9625,
+        "lower_bound": -262.7038,
+        "upper_bound": 441.1463,
+        "iqr_outlier_count": 68,
+        "iqr_outlier_pct": 10.3,
+        "zscore_outlier_count": 17,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Temperature_C": {
+        "count": 660,
+        "mean": 25.1334,
+        "median": 24.58,
+        "std": 3.427,
+        "q1": 22.9325,
+        "q3": 27.2425,
+        "iqr": 4.31,
+        "lower_bound": 16.4675,
+        "upper_bound": 33.7075,
+        "iqr_outlier_count": 6,
+        "iqr_outlier_pct": 0.91,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Temp_Max_C": {
+        "count": 660,
+        "mean": 34.6631,
+        "median": 33.79,
+        "std": 4.8992,
+        "q1": 30.295,
+        "q3": 39.575,
+        "iqr": 9.28,
+        "lower_bound": 16.375,
+        "upper_bound": 53.495,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Temp_Min_C": {
+        "count": 660,
+        "mean": 16.5852,
+        "median": 17.675,
+        "std": 4.5354,
+        "q1": 12.545,
+        "q3": 20.775,
+        "iqr": 8.23,
+        "lower_bound": 0.2,
+        "upper_bound": 33.12,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Humidity_pct": {
+        "count": 660,
+        "mean": 62.366,
+        "median": 66.54,
+        "std": 21.6484,
+        "q1": 41.725,
+        "q3": 80.3025,
+        "iqr": 38.5775,
+        "lower_bound": -16.1413,
+        "upper_bound": 138.1688,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Soil_Moisture_pct": {
+        "count": 660,
+        "mean": 68.7485,
+        "median": 64.0,
+        "std": 15.4897,
+        "q1": 59.0,
+        "q3": 80.0,
+        "iqr": 21.0,
+        "lower_bound": 27.5,
+        "upper_bound": 111.5,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Solar_Radiation_MJ_m2_day": {
+        "count": 660,
+        "mean": 18.3224,
+        "median": 17.52,
+        "std": 3.9814,
+        "q1": 15.6175,
+        "q3": 21.2725,
+        "iqr": 5.655,
+        "lower_bound": 7.135,
+        "upper_bound": 29.755,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      }
+    }
+  },
+  "climate_processed_audit": {
+    "dataset_name": "climate_monthly_processed",
+    "shape": {
+      "rows": 660,
+      "columns": 24
+    },
+    "dtypes": {
+      "District": "str",
+      "State": "str",
+      "Latitude": "float64",
+      "Longitude": "float64",
+      "Agro_Zone": "str",
+      "Year": "int64",
+      "Month": "int64",
+      "Quarter": "str",
+      "Season": "str",
+      "Rainfall_mm": "float64",
+      "Temperature_C": "float64",
+      "Temp_Max_C": "float64",
+      "Temp_Min_C": "float64",
+      "Humidity_pct": "float64",
+      "Soil_Moisture_pct": "float64",
+      "Solar_Radiation_MJ_m2_day": "float64",
+      "Data_Source": "str",
+      "Is_Synthetic": "bool",
+      "Observation_Date": "str",
+      "Diurnal_Temp_Range_C": "float64",
+      "Rainfall_Anomaly_pct": "float64",
+      "Drought_Index": "float64",
+      "Drought_Severity_Label": "str",
+      "Drought_Severity_Code": "int64"
+    },
+    "missing_counts": {
+      "District": 0,
+      "State": 0,
+      "Latitude": 0,
+      "Longitude": 0,
+      "Agro_Zone": 0,
+      "Year": 0,
+      "Month": 0,
+      "Quarter": 0,
+      "Season": 0,
+      "Rainfall_mm": 0,
+      "Temperature_C": 0,
+      "Temp_Max_C": 0,
+      "Temp_Min_C": 0,
+      "Humidity_pct": 0,
+      "Soil_Moisture_pct": 0,
+      "Solar_Radiation_MJ_m2_day": 0,
+      "Data_Source": 0,
+      "Is_Synthetic": 0,
+      "Observation_Date": 0,
+      "Diurnal_Temp_Range_C": 0,
+      "Rainfall_Anomaly_pct": 0,
+      "Drought_Index": 0,
+      "Drought_Severity_Label": 0,
+      "Drought_Severity_Code": 0
+    },
+    "missing_pct": {
+      "District": 0.0,
+      "State": 0.0,
+      "Latitude": 0.0,
+      "Longitude": 0.0,
+      "Agro_Zone": 0.0,
+      "Year": 0.0,
+      "Month": 0.0,
+      "Quarter": 0.0,
+      "Season": 0.0,
+      "Rainfall_mm": 0.0,
+      "Temperature_C": 0.0,
+      "Temp_Max_C": 0.0,
+      "Temp_Min_C": 0.0,
+      "Humidity_pct": 0.0,
+      "Soil_Moisture_pct": 0.0,
+      "Solar_Radiation_MJ_m2_day": 0.0,
+      "Data_Source": 0.0,
+      "Is_Synthetic": 0.0,
+      "Observation_Date": 0.0,
+      "Diurnal_Temp_Range_C": 0.0,
+      "Rainfall_Anomaly_pct": 0.0,
+      "Drought_Index": 0.0,
+      "Drought_Severity_Label": 0.0,
+      "Drought_Severity_Code": 0.0
+    },
+    "total_missing": 0,
+    "exact_duplicate_rows": 0,
+    "grain_key_columns": [
+      "District",
+      "Year",
+      "Month"
+    ],
+    "grain_duplicate_rows": 0,
+    "invalid_range_checks": {
+      "Rainfall_mm": {
+        "min_allowed": 0.0,
+        "max_allowed": 2000.0,
+        "invalid_count": 0
+      },
+      "Temperature_C": {
+        "min_allowed": 5.0,
+        "max_allowed": 50.0,
+        "invalid_count": 0
+      },
+      "Temp_Max_C": {
+        "min_allowed": 5.0,
+        "max_allowed": 55.0,
+        "invalid_count": 0
+      },
+      "Temp_Min_C": {
+        "min_allowed": -5.0,
+        "max_allowed": 45.0,
+        "invalid_count": 0
+      },
+      "Humidity_pct": {
+        "min_allowed": 0.0,
+        "max_allowed": 100.0,
+        "invalid_count": 0
+      },
+      "Soil_Moisture_pct": {
+        "min_allowed": 0.0,
+        "max_allowed": 100.0,
+        "invalid_count": 0
+      },
+      "Solar_Radiation_MJ_m2_day": {
+        "min_allowed": 0.0,
+        "max_allowed": 40.0,
+        "invalid_count": 0
+      }
+    },
+    "category_consistency": {
+      "District": {
+        "unexpected_values": [],
+        "valid": true
+      },
+      "Season": {
+        "unexpected_values": [],
+        "valid": true
+      }
+    },
+    "outlier_analysis": {
+      "Rainfall_mm": {
+        "count": 660,
+        "mean": 133.2505,
+        "median": 20.46,
+        "std": 218.3357,
+        "q1": 1.24,
+        "q3": 177.2025,
+        "iqr": 175.9625,
+        "lower_bound": -262.7038,
+        "upper_bound": 441.1463,
+        "iqr_outlier_count": 68,
+        "iqr_outlier_pct": 10.3,
+        "zscore_outlier_count": 17,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Temperature_C": {
+        "count": 660,
+        "mean": 25.1334,
+        "median": 24.58,
+        "std": 3.427,
+        "q1": 22.9325,
+        "q3": 27.2425,
+        "iqr": 4.31,
+        "lower_bound": 16.4675,
+        "upper_bound": 33.7075,
+        "iqr_outlier_count": 6,
+        "iqr_outlier_pct": 0.91,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Temp_Max_C": {
+        "count": 660,
+        "mean": 34.6631,
+        "median": 33.79,
+        "std": 4.8992,
+        "q1": 30.295,
+        "q3": 39.575,
+        "iqr": 9.28,
+        "lower_bound": 16.375,
+        "upper_bound": 53.495,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Temp_Min_C": {
+        "count": 660,
+        "mean": 16.5852,
+        "median": 17.675,
+        "std": 4.5354,
+        "q1": 12.545,
+        "q3": 20.775,
+        "iqr": 8.23,
+        "lower_bound": 0.2,
+        "upper_bound": 33.12,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Humidity_pct": {
+        "count": 660,
+        "mean": 62.366,
+        "median": 66.54,
+        "std": 21.6484,
+        "q1": 41.725,
+        "q3": 80.3025,
+        "iqr": 38.5775,
+        "lower_bound": -16.1413,
+        "upper_bound": 138.1688,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Soil_Moisture_pct": {
+        "count": 660,
+        "mean": 68.7485,
+        "median": 64.0,
+        "std": 15.4897,
+        "q1": 59.0,
+        "q3": 80.0,
+        "iqr": 21.0,
+        "lower_bound": 27.5,
+        "upper_bound": 111.5,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Solar_Radiation_MJ_m2_day": {
+        "count": 660,
+        "mean": 18.3224,
+        "median": 17.52,
+        "std": 3.9814,
+        "q1": 15.6175,
+        "q3": 21.2725,
+        "iqr": 5.655,
+        "lower_bound": 7.135,
+        "upper_bound": 29.755,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Drought_Index": {
+        "count": 660,
+        "mean": 1.7802,
+        "median": 1.918,
+        "std": 0.7622,
+        "q1": 1.1987,
+        "q3": 2.349,
+        "iqr": 1.1503,
+        "lower_bound": -0.5266,
+        "upper_bound": 4.0744,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      }
+    }
+  },
+  "crop_raw_audit": {
+    "dataset_name": "crop_yield_seasonal_raw",
+    "shape": {
+      "rows": 385,
+      "columns": 12
+    },
+    "dtypes": {
+      "District": "str",
+      "State": "str",
+      "Year": "int64",
+      "Season": "str",
+      "Crop_Name": "str",
+      "Crop_Category": "str",
+      "Cultivated_Area_ha": "float64",
+      "Production_tonnes": "float64",
+      "Crop_Yield_ton_ha": "float64",
+      "Synthetic_NDVI_Proxy": "float64",
+      "Data_Source": "str",
+      "Is_Synthetic": "bool"
+    },
+    "missing_counts": {
+      "District": 0,
+      "State": 0,
+      "Year": 0,
+      "Season": 0,
+      "Crop_Name": 0,
+      "Crop_Category": 0,
+      "Cultivated_Area_ha": 0,
+      "Production_tonnes": 0,
+      "Crop_Yield_ton_ha": 0,
+      "Synthetic_NDVI_Proxy": 0,
+      "Data_Source": 0,
+      "Is_Synthetic": 0
+    },
+    "missing_pct": {
+      "District": 0.0,
+      "State": 0.0,
+      "Year": 0.0,
+      "Season": 0.0,
+      "Crop_Name": 0.0,
+      "Crop_Category": 0.0,
+      "Cultivated_Area_ha": 0.0,
+      "Production_tonnes": 0.0,
+      "Crop_Yield_ton_ha": 0.0,
+      "Synthetic_NDVI_Proxy": 0.0,
+      "Data_Source": 0.0,
+      "Is_Synthetic": 0.0
+    },
+    "total_missing": 0,
+    "exact_duplicate_rows": 0,
+    "grain_key_columns": [
+      "District",
+      "Year",
+      "Season",
+      "Crop_Name"
+    ],
+    "grain_duplicate_rows": 0,
+    "invalid_range_checks": {
+      "Cultivated_Area_ha": {
+        "min_allowed": 1.0,
+        "max_allowed": 5000000.0,
+        "invalid_count": 0
+      },
+      "Production_tonnes": {
+        "min_allowed": 0.0,
+        "max_allowed": 20000000.0,
+        "invalid_count": 0
+      },
+      "Crop_Yield_ton_ha": {
+        "min_allowed": 0.01,
+        "max_allowed": 25.0,
+        "invalid_count": 0
+      },
+      "Synthetic_NDVI_Proxy": {
+        "min_allowed": 0.0,
+        "max_allowed": 1.0,
+        "invalid_count": 0
+      }
+    },
+    "category_consistency": {
+      "District": {
+        "unexpected_values": [],
+        "valid": true
+      },
+      "Season": {
+        "unexpected_values": [],
+        "valid": true
+      }
+    },
+    "outlier_analysis": {
+      "Cultivated_Area_ha": {
+        "count": 385,
+        "mean": 88565.4156,
+        "median": 94619.0,
+        "std": 36324.6524,
+        "q1": 64415.0,
+        "q3": 118097.0,
+        "iqr": 53682.0,
+        "lower_bound": -16108.0,
+        "upper_bound": 198620.0,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Production_tonnes": {
+        "count": 385,
+        "mean": 139397.0552,
+        "median": 117228.09,
+        "std": 94337.2217,
+        "q1": 59623.37,
+        "q3": 231437.29,
+        "iqr": 171813.92,
+        "lower_bound": -198097.51,
+        "upper_bound": 489158.17,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Crop_Yield_ton_ha": {
+        "count": 385,
+        "mean": 1.4746,
+        "median": 1.369,
+        "std": 0.6369,
+        "q1": 0.904,
+        "q3": 1.978,
+        "iqr": 1.074,
+        "lower_bound": -0.707,
+        "upper_bound": 3.589,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Synthetic_NDVI_Proxy": {
+        "count": 385,
+        "mean": 0.5261,
+        "median": 0.481,
+        "std": 0.1342,
+        "q1": 0.411,
+        "q3": 0.663,
+        "iqr": 0.252,
+        "lower_bound": 0.033,
+        "upper_bound": 1.041,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      }
+    }
+  },
+  "crop_processed_audit": {
+    "dataset_name": "crop_yield_seasonal_processed",
+    "shape": {
+      "rows": 385,
+      "columns": 12
+    },
+    "dtypes": {
+      "District": "str",
+      "State": "str",
+      "Year": "int64",
+      "Season": "str",
+      "Crop_Name": "str",
+      "Crop_Category": "str",
+      "Cultivated_Area_ha": "float64",
+      "Production_tonnes": "float64",
+      "Crop_Yield_ton_ha": "float64",
+      "Synthetic_NDVI_Proxy": "float64",
+      "Data_Source": "str",
+      "Is_Synthetic": "bool"
+    },
+    "missing_counts": {
+      "District": 0,
+      "State": 0,
+      "Year": 0,
+      "Season": 0,
+      "Crop_Name": 0,
+      "Crop_Category": 0,
+      "Cultivated_Area_ha": 0,
+      "Production_tonnes": 0,
+      "Crop_Yield_ton_ha": 0,
+      "Synthetic_NDVI_Proxy": 0,
+      "Data_Source": 0,
+      "Is_Synthetic": 0
+    },
+    "missing_pct": {
+      "District": 0.0,
+      "State": 0.0,
+      "Year": 0.0,
+      "Season": 0.0,
+      "Crop_Name": 0.0,
+      "Crop_Category": 0.0,
+      "Cultivated_Area_ha": 0.0,
+      "Production_tonnes": 0.0,
+      "Crop_Yield_ton_ha": 0.0,
+      "Synthetic_NDVI_Proxy": 0.0,
+      "Data_Source": 0.0,
+      "Is_Synthetic": 0.0
+    },
+    "total_missing": 0,
+    "exact_duplicate_rows": 0,
+    "grain_key_columns": [
+      "District",
+      "Year",
+      "Season",
+      "Crop_Name"
+    ],
+    "grain_duplicate_rows": 0,
+    "invalid_range_checks": {
+      "Cultivated_Area_ha": {
+        "min_allowed": 1.0,
+        "max_allowed": 5000000.0,
+        "invalid_count": 0
+      },
+      "Production_tonnes": {
+        "min_allowed": 0.0,
+        "max_allowed": 20000000.0,
+        "invalid_count": 0
+      },
+      "Crop_Yield_ton_ha": {
+        "min_allowed": 0.01,
+        "max_allowed": 25.0,
+        "invalid_count": 0
+      },
+      "Synthetic_NDVI_Proxy": {
+        "min_allowed": 0.0,
+        "max_allowed": 1.0,
+        "invalid_count": 0
+      }
+    },
+    "category_consistency": {
+      "District": {
+        "unexpected_values": [],
+        "valid": true
+      },
+      "Season": {
+        "unexpected_values": [],
+        "valid": true
+      }
+    },
+    "outlier_analysis": {
+      "Cultivated_Area_ha": {
+        "count": 385,
+        "mean": 88565.4156,
+        "median": 94619.0,
+        "std": 36324.6524,
+        "q1": 64415.0,
+        "q3": 118097.0,
+        "iqr": 53682.0,
+        "lower_bound": -16108.0,
+        "upper_bound": 198620.0,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Production_tonnes": {
+        "count": 385,
+        "mean": 139397.0552,
+        "median": 117228.09,
+        "std": 94337.2217,
+        "q1": 59623.37,
+        "q3": 231437.29,
+        "iqr": 171813.92,
+        "lower_bound": -198097.51,
+        "upper_bound": 489158.17,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Crop_Yield_ton_ha": {
+        "count": 385,
+        "mean": 1.4746,
+        "median": 1.369,
+        "std": 0.6369,
+        "q1": 0.904,
+        "q3": 1.978,
+        "iqr": 1.074,
+        "lower_bound": -0.707,
+        "upper_bound": 3.589,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      },
+      "Synthetic_NDVI_Proxy": {
+        "count": 385,
+        "mean": 0.5261,
+        "median": 0.481,
+        "std": 0.1342,
+        "q1": 0.411,
+        "q3": 0.663,
+        "iqr": 0.252,
+        "lower_bound": 0.033,
+        "upper_bound": 1.041,
+        "iqr_outlier_count": 0,
+        "iqr_outlier_pct": 0.0,
+        "zscore_outlier_count": 0,
+        "retained_reason": "Valid meteorological/agronomic extremes (monsoon peaks & dry spells) retained."
+      }
+    }
+  },
+  "educational_demonstrations": {
+    "imputation_demo": {
+      "sample_with_missing": [
+        42.5,
+        58.0,
+        null,
+        110.2,
+        58.0,
+        14.3
+      ],
+      "mean_imputed": 56.6,
+      "median_imputed": 58.0,
+      "mode_imputed": 58.0
+    },
+    "scaling_demo": {
+      "original_values": [
+        42.5,
+        58.0,
+        110.2,
+        58.0,
+        14.3
+      ],
+      "min": 14.3,
+      "max": 110.2,
+      "minmax_normalized": [
+        0.2941,
+        0.4557,
+        1.0,
+        0.4557,
+        0.0
+      ],
+      "population_mean": 56.6,
+      "population_std": 31.1929,
+      "zscore_standardized": [
+        -0.452,
+        0.0449,
+        1.7183,
+        0.0449,
+        -1.3561
+      ]
+    }
+  }
+}

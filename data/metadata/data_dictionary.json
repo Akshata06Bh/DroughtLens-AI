@@ -1,0 +1,169 @@
+{
+  "project": "DroughtLens AI",
+  "generated_utc": "2026-12-15T19:04:39.837356+00:00",
+  "datasets": {
+    "climate_monthly_raw.csv": {
+      "grain": "District x Year x Month",
+      "rows": 660,
+      "source": "NASA POWER Agroclimatology (AG) Monthly API (MERRA-2 / GEOS-5)",
+      "url": "https://power.larc.nasa.gov/api/temporal/monthly/point",
+      "is_synthetic": false,
+      "columns": {
+        "District": {
+          "type": "string",
+          "unit": "categorical",
+          "desc": "Maharashtra district name"
+        },
+        "State": {
+          "type": "string",
+          "unit": "categorical",
+          "desc": "State name (Maharashtra)"
+        },
+        "Latitude": {
+          "type": "float",
+          "unit": "degrees_north",
+          "desc": "District headquarters latitude (WGS84)"
+        },
+        "Longitude": {
+          "type": "float",
+          "unit": "degrees_east",
+          "desc": "District headquarters longitude (WGS84)"
+        },
+        "Agro_Zone": {
+          "type": "string",
+          "unit": "categorical",
+          "desc": "Maharashtra agro-climatic zone label"
+        },
+        "Year": {
+          "type": "int",
+          "unit": "year",
+          "desc": "Calendar year (2015-2025)"
+        },
+        "Month": {
+          "type": "int",
+          "unit": "month_1_12",
+          "desc": "Calendar month (1-12)"
+        },
+        "Quarter": {
+          "type": "string",
+          "unit": "Q1-Q4",
+          "desc": "Calendar quarter"
+        },
+        "Season": {
+          "type": "string",
+          "unit": "Kharif/Rabi/Zaid",
+          "desc": "Maharashtra agricultural season"
+        },
+        "Rainfall_mm": {
+          "type": "float",
+          "unit": "mm",
+          "desc": "Monthly total precipitation converted from NASA POWER PRECTOTCORR (mm/day * days_in_month)"
+        },
+        "Temperature_C": {
+          "type": "float",
+          "unit": "deg_C",
+          "desc": "Monthly mean 2-meter air temperature (T2M)"
+        },
+        "Temp_Max_C": {
+          "type": "float",
+          "unit": "deg_C",
+          "desc": "Monthly mean daily max 2-meter temperature (T2M_MAX)"
+        },
+        "Temp_Min_C": {
+          "type": "float",
+          "unit": "deg_C",
+          "desc": "Monthly mean daily min 2-meter temperature (T2M_MIN)"
+        },
+        "Humidity_pct": {
+          "type": "float",
+          "unit": "%",
+          "desc": "Monthly mean 2-meter relative humidity (RH2M)"
+        },
+        "Soil_Moisture_pct": {
+          "type": "float",
+          "unit": "%",
+          "desc": "Root-zone soil wetness percentage (GWETROOT * 100, 0-100 cm)"
+        },
+        "Solar_Radiation_MJ_m2_day": {
+          "type": "float",
+          "unit": "MJ/m^2/day",
+          "desc": "All-sky surface shortwave downward irradiance"
+        },
+        "Data_Source": {
+          "type": "string",
+          "unit": "categorical",
+          "desc": "Data provenance tag"
+        },
+        "Is_Synthetic": {
+          "type": "bool",
+          "unit": "boolean",
+          "desc": "False for NASA POWER observations"
+        }
+      }
+    },
+    "crop_yield_seasonal_raw.csv": {
+      "grain": "District x Year x Season x Crop_Name",
+      "rows": 385,
+      "source": "Synthetic Agronomic Demonstration Dataset conditioned on real NASA POWER seasonal climate",
+      "is_synthetic": true,
+      "disclaimer": "Created for academic demonstration of Fact Constellation, yield regression, and RAVI because unified 2015-2025 official district-season-crop yield surveys were not directly downloadable via open API.",
+      "columns": {
+        "District": {
+          "type": "string",
+          "unit": "categorical",
+          "desc": "Maharashtra district name"
+        },
+        "Year": {
+          "type": "int",
+          "unit": "year",
+          "desc": "Year (2015-2025)"
+        },
+        "Season": {
+          "type": "string",
+          "unit": "Kharif/Rabi/Zaid",
+          "desc": "Cropping season"
+        },
+        "Crop_Name": {
+          "type": "string",
+          "unit": "categorical",
+          "desc": "Crop name"
+        },
+        "Crop_Category": {
+          "type": "string",
+          "unit": "categorical",
+          "desc": "Cereal / Oilseed / Pulse / Cash Crop"
+        },
+        "Cultivated_Area_ha": {
+          "type": "float",
+          "unit": "hectares",
+          "desc": "Simulated cultivated area"
+        },
+        "Production_tonnes": {
+          "type": "float",
+          "unit": "metric_tonnes",
+          "desc": "Simulated crop production"
+        },
+        "Crop_Yield_ton_ha": {
+          "type": "float",
+          "unit": "tonnes/hectare",
+          "desc": "Simulated crop yield (Production / Area)"
+        },
+        "Synthetic_NDVI_Proxy": {
+          "type": "float",
+          "unit": "index_0_to_1",
+          "desc": "Synthetic vegetation vigor proxy conditioned on real soil moisture & humidity"
+        },
+        "Data_Source": {
+          "type": "string",
+          "unit": "categorical",
+          "desc": "Provenance tag"
+        },
+        "Is_Synthetic": {
+          "type": "bool",
+          "unit": "boolean",
+          "desc": "True \u2014 synthetic demonstration data"
+        }
+      }
+    }
+  }
+}

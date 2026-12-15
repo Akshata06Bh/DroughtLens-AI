@@ -1,0 +1,834 @@
+{
+  "disclaimer": "Correlation measures linear (Pearson) or monotonic (Spearman) statistical association and does NOT imply causation.",
+  "features": [
+    "Rainfall_mm",
+    "Temperature_C",
+    "Temp_Max_C",
+    "Temp_Min_C",
+    "Humidity_pct",
+    "Soil_Moisture_pct",
+    "Solar_Radiation_MJ_m2_day",
+    "Drought_Index"
+  ],
+  "pearson_matrix": {
+    "Rainfall_mm": {
+      "Rainfall_mm": 1.0,
+      "Temperature_C": -0.0834,
+      "Temp_Max_C": -0.4261,
+      "Temp_Min_C": 0.5034,
+      "Humidity_pct": 0.6545,
+      "Soil_Moisture_pct": 0.6727,
+      "Solar_Radiation_MJ_m2_day": -0.5802,
+      "Drought_Index": -0.6543
+    },
+    "Temperature_C": {
+      "Rainfall_mm": -0.0834,
+      "Temperature_C": 1.0,
+      "Temp_Max_C": 0.8338,
+      "Temp_Min_C": 0.6624,
+      "Humidity_pct": -0.4025,
+      "Soil_Moisture_pct": -0.3746,
+      "Solar_Radiation_MJ_m2_day": 0.6489,
+      "Drought_Index": 0.3187
+    },
+    "Temp_Max_C": {
+      "Rainfall_mm": -0.4261,
+      "Temperature_C": 0.8338,
+      "Temp_Max_C": 1.0,
+      "Temp_Min_C": 0.242,
+      "Humidity_pct": -0.7356,
+      "Soil_Moisture_pct": -0.7691,
+      "Solar_Radiation_MJ_m2_day": 0.8513,
+      "Drought_Index": 0.5373
+    },
+    "Temp_Min_C": {
+      "Rainfall_mm": 0.5034,
+      "Temperature_C": 0.6624,
+      "Temp_Max_C": 0.242,
+      "Temp_Min_C": 1.0,
+      "Humidity_pct": 0.3351,
+      "Soil_Moisture_pct": 0.2552,
+      "Solar_Radiation_MJ_m2_day": -0.0306,
+      "Drought_Index": -0.1454
+    },
+    "Humidity_pct": {
+      "Rainfall_mm": 0.6545,
+      "Temperature_C": -0.4025,
+      "Temp_Max_C": -0.7356,
+      "Temp_Min_C": 0.3351,
+      "Humidity_pct": 1.0,
+      "Soil_Moisture_pct": 0.8171,
+      "Solar_Radiation_MJ_m2_day": -0.7791,
+      "Drought_Index": -0.6419
+    },
+    "Soil_Moisture_pct": {
+      "Rainfall_mm": 0.6727,
+      "Temperature_C": -0.3746,
+      "Temp_Max_C": -0.7691,
+      "Temp_Min_C": 0.2552,
+      "Humidity_pct": 0.8171,
+      "Soil_Moisture_pct": 1.0,
+      "Solar_Radiation_MJ_m2_day": -0.7239,
+      "Drought_Index": -0.6851
+    },
+    "Solar_Radiation_MJ_m2_day": {
+      "Rainfall_mm": -0.5802,
+      "Temperature_C": 0.6489,
+      "Temp_Max_C": 0.8513,
+      "Temp_Min_C": -0.0306,
+      "Humidity_pct": -0.7791,
+      "Soil_Moisture_pct": -0.7239,
+      "Solar_Radiation_MJ_m2_day": 1.0,
+      "Drought_Index": 0.4913
+    },
+    "Drought_Index": {
+      "Rainfall_mm": -0.6543,
+      "Temperature_C": 0.3187,
+      "Temp_Max_C": 0.5373,
+      "Temp_Min_C": -0.1454,
+      "Humidity_pct": -0.6419,
+      "Soil_Moisture_pct": -0.6851,
+      "Solar_Radiation_MJ_m2_day": 0.4913,
+      "Drought_Index": 1.0
+    }
+  },
+  "pearson_pvalues": {
+    "Rainfall_mm": {
+      "Rainfall_mm": 0.0,
+      "Temperature_C": 0.032083532146688874,
+      "Temp_Max_C": 1.7256228529290444e-30,
+      "Temp_Min_C": 1.0735193514928002e-43,
+      "Humidity_pct": 5.717252323966397e-82,
+      "Soil_Moisture_pct": 3.7111253435987646e-88,
+      "Solar_Radiation_MJ_m2_day": 1.197610379995938e-60,
+      "Drought_Index": 6.687823240789506e-82
+    },
+    "Temperature_C": {
+      "Rainfall_mm": 0.032083532146688874,
+      "Temperature_C": 0.0,
+      "Temp_Max_C": 6.786065310635571e-172,
+      "Temp_Min_C": 1.3357359168848417e-84,
+      "Humidity_pct": 4.334820909998057e-27,
+      "Soil_Moisture_pct": 2.0745496782968334e-23,
+      "Solar_Radiation_MJ_m2_day": 3.8362905242128516e-80,
+      "Drought_Index": 4.8399492208024787e-17
+    },
+    "Temp_Max_C": {
+      "Rainfall_mm": 1.7256228529290444e-30,
+      "Temperature_C": 6.786065310635571e-172,
+      "Temp_Max_C": 0.0,
+      "Temp_Min_C": 3.0028376423729635e-10,
+      "Humidity_pct": 2.2274667047363007e-113,
+      "Soil_Moisture_pct": 4.691053357871163e-130,
+      "Solar_Radiation_MJ_m2_day": 1.6481379494318476e-186,
+      "Drought_Index": 1.2500868076514757e-50
+    },
+    "Temp_Min_C": {
+      "Rainfall_mm": 1.0735193514928002e-43,
+      "Temperature_C": 1.3357359168848417e-84,
+      "Temp_Max_C": 3.0028376423729635e-10,
+      "Temp_Min_C": 0.0,
+      "Humidity_pct": 8.76350088676341e-19,
+      "Soil_Moisture_pct": 2.8319860550836435e-11,
+      "Solar_Radiation_MJ_m2_day": 0.4324677712996076,
+      "Drought_Index": 0.00017790332991300111
+    },
+    "Humidity_pct": {
+      "Rainfall_mm": 5.717252323966397e-82,
+      "Temperature_C": 4.334820909998057e-27,
+      "Temp_Max_C": 2.2274667047363007e-113,
+      "Temp_Min_C": 8.76350088676341e-19,
+      "Humidity_pct": 0.0,
+      "Soil_Moisture_pct": 1.608323284750635e-159,
+      "Solar_Radiation_MJ_m2_day": 1.5171176330579586e-135,
+      "Drought_Index": 6.377002548071149e-78
+    },
+    "Soil_Moisture_pct": {
+      "Rainfall_mm": 3.7111253435987646e-88,
+      "Temperature_C": 2.0745496782968334e-23,
+      "Temp_Max_C": 4.691053357871163e-130,
+      "Temp_Min_C": 2.8319860550836435e-11,
+      "Humidity_pct": 1.608323284750635e-159,
+      "Soil_Moisture_pct": 0.0,
+      "Solar_Radiation_MJ_m2_day": 3.5392284382628676e-108,
+      "Drought_Index": 1.2579899408264978e-92
+    },
+    "Solar_Radiation_MJ_m2_day": {
+      "Rainfall_mm": 1.197610379995938e-60,
+      "Temperature_C": 3.8362905242128516e-80,
+      "Temp_Max_C": 1.6481379494318476e-186,
+      "Temp_Min_C": 0.4324677712996076,
+      "Humidity_pct": 1.5171176330579586e-135,
+      "Soil_Moisture_pct": 3.5392284382628676e-108,
+      "Solar_Radiation_MJ_m2_day": 0.0,
+      "Drought_Index": 2.1541770741460044e-41
+    },
+    "Drought_Index": {
+      "Rainfall_mm": 6.687823240789506e-82,
+      "Temperature_C": 4.8399492208024787e-17,
+      "Temp_Max_C": 1.2500868076514757e-50,
+      "Temp_Min_C": 0.00017790332991300111,
+      "Humidity_pct": 6.377002548071149e-78,
+      "Soil_Moisture_pct": 1.2579899408264978e-92,
+      "Solar_Radiation_MJ_m2_day": 2.1541770741460044e-41,
+      "Drought_Index": 0.0
+    }
+  },
+  "spearman_matrix": {
+    "Rainfall_mm": {
+      "Rainfall_mm": 1.0,
+      "Temperature_C": 0.1312,
+      "Temp_Max_C": -0.3633,
+      "Temp_Min_C": 0.6928,
+      "Humidity_pct": 0.7949,
+      "Soil_Moisture_pct": 0.6688,
+      "Solar_Radiation_MJ_m2_day": -0.5508,
+      "Drought_Index": -0.6078
+    },
+    "Temperature_C": {
+      "Rainfall_mm": 0.1312,
+      "Temperature_C": 1.0,
+      "Temp_Max_C": 0.7987,
+      "Temp_Min_C": 0.6572,
+      "Humidity_pct": -0.3428,
+      "Soil_Moisture_pct": -0.4051,
+      "Solar_Radiation_MJ_m2_day": 0.5751,
+      "Drought_Index": 0.3637
+    },
+    "Temp_Max_C": {
+      "Rainfall_mm": -0.3633,
+      "Temperature_C": 0.7987,
+      "Temp_Max_C": 1.0,
+      "Temp_Min_C": 0.2084,
+      "Humidity_pct": -0.7522,
+      "Soil_Moisture_pct": -0.7974,
+      "Solar_Radiation_MJ_m2_day": 0.82,
+      "Drought_Index": 0.6114
+    },
+    "Temp_Min_C": {
+      "Rainfall_mm": 0.6928,
+      "Temperature_C": 0.6572,
+      "Temp_Max_C": 0.2084,
+      "Temp_Min_C": 1.0,
+      "Humidity_pct": 0.3567,
+      "Soil_Moisture_pct": 0.2286,
+      "Solar_Radiation_MJ_m2_day": -0.0849,
+      "Drought_Index": -0.0997
+    },
+    "Humidity_pct": {
+      "Rainfall_mm": 0.7949,
+      "Temperature_C": -0.3428,
+      "Temp_Max_C": -0.7522,
+      "Temp_Min_C": 0.3567,
+      "Humidity_pct": 1.0,
+      "Soil_Moisture_pct": 0.8536,
+      "Solar_Radiation_MJ_m2_day": -0.7891,
+      "Drought_Index": -0.6859
+    },
+    "Soil_Moisture_pct": {
+      "Rainfall_mm": 0.6688,
+      "Temperature_C": -0.4051,
+      "Temp_Max_C": -0.7974,
+      "Temp_Min_C": 0.2286,
+      "Humidity_pct": 0.8536,
+      "Soil_Moisture_pct": 1.0,
+      "Solar_Radiation_MJ_m2_day": -0.7683,
+      "Drought_Index": -0.6489
+    },
+    "Solar_Radiation_MJ_m2_day": {
+      "Rainfall_mm": -0.5508,
+      "Temperature_C": 0.5751,
+      "Temp_Max_C": 0.82,
+      "Temp_Min_C": -0.0849,
+      "Humidity_pct": -0.7891,
+      "Soil_Moisture_pct": -0.7683,
+      "Solar_Radiation_MJ_m2_day": 1.0,
+      "Drought_Index": 0.5059
+    },
+    "Drought_Index": {
+      "Rainfall_mm": -0.6078,
+      "Temperature_C": 0.3637,
+      "Temp_Max_C": 0.6114,
+      "Temp_Min_C": -0.0997,
+      "Humidity_pct": -0.6859,
+      "Soil_Moisture_pct": -0.6489,
+      "Solar_Radiation_MJ_m2_day": 0.5059,
+      "Drought_Index": 1.0
+    }
+  },
+  "spearman_pvalues": {
+    "Rainfall_mm": {
+      "Rainfall_mm": 0.0,
+      "Temperature_C": 0.0007314058709840705,
+      "Temp_Max_C": 5.084386253988664e-22,
+      "Temp_Min_C": 1.654950400847506e-95,
+      "Humidity_pct": 6.2503758325744874e-145,
+      "Soil_Moisture_pct": 8.7295858480857e-87,
+      "Solar_Radiation_MJ_m2_day": 1.2329827889045361e-53,
+      "Drought_Index": 6.473857780637519e-68
+    },
+    "Temperature_C": {
+      "Rainfall_mm": 0.0007314058709840705,
+      "Temperature_C": 0.0,
+      "Temp_Max_C": 2.590319492886458e-147,
+      "Temp_Min_C": 7.41089119159446e-83,
+      "Humidity_pct": 1.2279126664147483e-19,
+      "Soil_Moisture_pct": 1.8420706380787096e-27,
+      "Solar_Radiation_MJ_m2_day": 2.2189320485619403e-59,
+      "Drought_Index": 4.478856207786447e-22
+    },
+    "Temp_Max_C": {
+      "Rainfall_mm": 5.084386253988664e-22,
+      "Temperature_C": 2.590319492886458e-147,
+      "Temp_Max_C": 0.0,
+      "Temp_Min_C": 6.553760415055328e-08,
+      "Humidity_pct": 2.56898666668875e-121,
+      "Soil_Moisture_pct": 1.7628192566129174e-146,
+      "Solar_Radiation_MJ_m2_day": 1.291652327530694e-161,
+      "Drought_Index": 6.503334960620923e-69
+    },
+    "Temp_Min_C": {
+      "Rainfall_mm": 1.6549504008477388e-95,
+      "Temperature_C": 7.41089119159446e-83,
+      "Temp_Max_C": 6.553760415055327e-08,
+      "Temp_Min_C": 0.0,
+      "Humidity_pct": 3.084584008447519e-21,
+      "Soil_Moisture_pct": 2.8608980933809745e-09,
+      "Solar_Radiation_MJ_m2_day": 0.02911455288649679,
+      "Drought_Index": 0.010379436380698865
+    },
+    "Humidity_pct": {
+      "Rainfall_mm": 6.250375832575417e-145,
+      "Temperature_C": 1.2279126664147483e-19,
+      "Temp_Max_C": 2.568986666688426e-121,
+      "Temp_Min_C": 3.0845840084475557e-21,
+      "Humidity_pct": 0.0,
+      "Soil_Moisture_pct": 1.4459440553904593e-188,
+      "Solar_Radiation_MJ_m2_day": 2.088977491955702e-141,
+      "Drought_Index": 6.467827644136823e-93
+    },
+    "Soil_Moisture_pct": {
+      "Rainfall_mm": 8.7295858480857e-87,
+      "Temperature_C": 1.8420706380787096e-27,
+      "Temp_Max_C": 1.762819256613094e-146,
+      "Temp_Min_C": 2.8608980933809745e-09,
+      "Humidity_pct": 1.4459440553904593e-188,
+      "Soil_Moisture_pct": 0.0,
+      "Solar_Radiation_MJ_m2_day": 1.3734968743464722e-129,
+      "Drought_Index": 3.802161404203648e-80
+    },
+    "Solar_Radiation_MJ_m2_day": {
+      "Rainfall_mm": 1.2329827889045361e-53,
+      "Temperature_C": 2.2189320485619403e-59,
+      "Temp_Max_C": 1.291652327530694e-161,
+      "Temp_Min_C": 0.02911455288649679,
+      "Humidity_pct": 2.088977491955702e-141,
+      "Soil_Moisture_pct": 1.3734968743464722e-129,
+      "Solar_Radiation_MJ_m2_day": 0.0,
+      "Drought_Index": 3.5649015857742734e-44
+    },
+    "Drought_Index": {
+      "Rainfall_mm": 6.473857780637519e-68,
+      "Temperature_C": 4.4788562077865005e-22,
+      "Temp_Max_C": 6.503334960620923e-69,
+      "Temp_Min_C": 0.010379436380698853,
+      "Humidity_pct": 6.467827644136823e-93,
+      "Soil_Moisture_pct": 3.802161404203648e-80,
+      "Solar_Radiation_MJ_m2_day": 3.5649015857742734e-44,
+      "Drought_Index": 0.0
+    }
+  },
+  "comparison_table": [
+    {
+      "feature_1": "Temp_Max_C",
+      "feature_2": "Solar_Radiation_MJ_m2_day",
+      "pearson_r": 0.8513,
+      "spearman_rho": 0.82,
+      "diff_abs": 0.0313,
+      "pearson_p_value": 1.6481379494318476e-186,
+      "strength": "Very Strong"
+    },
+    {
+      "feature_1": "Temperature_C",
+      "feature_2": "Temp_Max_C",
+      "pearson_r": 0.8338,
+      "spearman_rho": 0.7987,
+      "diff_abs": 0.0351,
+      "pearson_p_value": 6.786065310635571e-172,
+      "strength": "Very Strong"
+    },
+    {
+      "feature_1": "Humidity_pct",
+      "feature_2": "Soil_Moisture_pct",
+      "pearson_r": 0.8171,
+      "spearman_rho": 0.8536,
+      "diff_abs": 0.0365,
+      "pearson_p_value": 1.608323284750635e-159,
+      "strength": "Very Strong"
+    },
+    {
+      "feature_1": "Humidity_pct",
+      "feature_2": "Solar_Radiation_MJ_m2_day",
+      "pearson_r": -0.7791,
+      "spearman_rho": -0.7891,
+      "diff_abs": 0.01,
+      "pearson_p_value": 1.5171176330579586e-135,
+      "strength": "Strong"
+    },
+    {
+      "feature_1": "Temp_Max_C",
+      "feature_2": "Soil_Moisture_pct",
+      "pearson_r": -0.7691,
+      "spearman_rho": -0.7974,
+      "diff_abs": 0.0283,
+      "pearson_p_value": 4.691053357871163e-130,
+      "strength": "Strong"
+    },
+    {
+      "feature_1": "Temp_Max_C",
+      "feature_2": "Humidity_pct",
+      "pearson_r": -0.7356,
+      "spearman_rho": -0.7522,
+      "diff_abs": 0.0166,
+      "pearson_p_value": 2.2274667047363007e-113,
+      "strength": "Strong"
+    },
+    {
+      "feature_1": "Soil_Moisture_pct",
+      "feature_2": "Solar_Radiation_MJ_m2_day",
+      "pearson_r": -0.7239,
+      "spearman_rho": -0.7683,
+      "diff_abs": 0.0444,
+      "pearson_p_value": 3.5392284382628676e-108,
+      "strength": "Strong"
+    },
+    {
+      "feature_1": "Soil_Moisture_pct",
+      "feature_2": "Drought_Index",
+      "pearson_r": -0.6851,
+      "spearman_rho": -0.6489,
+      "diff_abs": 0.0362,
+      "pearson_p_value": 1.2579899408264978e-92,
+      "strength": "Strong"
+    },
+    {
+      "feature_1": "Rainfall_mm",
+      "feature_2": "Soil_Moisture_pct",
+      "pearson_r": 0.6727,
+      "spearman_rho": 0.6688,
+      "diff_abs": 0.0039,
+      "pearson_p_value": 3.7111253435987646e-88,
+      "strength": "Strong"
+    },
+    {
+      "feature_1": "Temperature_C",
+      "feature_2": "Temp_Min_C",
+      "pearson_r": 0.6624,
+      "spearman_rho": 0.6572,
+      "diff_abs": 0.0052,
+      "pearson_p_value": 1.3357359168848417e-84,
+      "strength": "Strong"
+    },
+    {
+      "feature_1": "Rainfall_mm",
+      "feature_2": "Humidity_pct",
+      "pearson_r": 0.6545,
+      "spearman_rho": 0.7949,
+      "diff_abs": 0.1404,
+      "pearson_p_value": 5.717252323966397e-82,
+      "strength": "Strong"
+    },
+    {
+      "feature_1": "Rainfall_mm",
+      "feature_2": "Drought_Index",
+      "pearson_r": -0.6543,
+      "spearman_rho": -0.6078,
+      "diff_abs": 0.0465,
+      "pearson_p_value": 6.687823240789506e-82,
+      "strength": "Strong"
+    },
+    {
+      "feature_1": "Temperature_C",
+      "feature_2": "Solar_Radiation_MJ_m2_day",
+      "pearson_r": 0.6489,
+      "spearman_rho": 0.5751,
+      "diff_abs": 0.0738,
+      "pearson_p_value": 3.8362905242128516e-80,
+      "strength": "Strong"
+    },
+    {
+      "feature_1": "Humidity_pct",
+      "feature_2": "Drought_Index",
+      "pearson_r": -0.6419,
+      "spearman_rho": -0.6859,
+      "diff_abs": 0.044,
+      "pearson_p_value": 6.377002548071149e-78,
+      "strength": "Strong"
+    },
+    {
+      "feature_1": "Rainfall_mm",
+      "feature_2": "Solar_Radiation_MJ_m2_day",
+      "pearson_r": -0.5802,
+      "spearman_rho": -0.5508,
+      "diff_abs": 0.0294,
+      "pearson_p_value": 1.197610379995938e-60,
+      "strength": "Moderate"
+    },
+    {
+      "feature_1": "Temp_Max_C",
+      "feature_2": "Drought_Index",
+      "pearson_r": 0.5373,
+      "spearman_rho": 0.6114,
+      "diff_abs": 0.0741,
+      "pearson_p_value": 1.2500868076514757e-50,
+      "strength": "Moderate"
+    },
+    {
+      "feature_1": "Rainfall_mm",
+      "feature_2": "Temp_Min_C",
+      "pearson_r": 0.5034,
+      "spearman_rho": 0.6928,
+      "diff_abs": 0.1894,
+      "pearson_p_value": 1.0735193514928002e-43,
+      "strength": "Moderate"
+    },
+    {
+      "feature_1": "Solar_Radiation_MJ_m2_day",
+      "feature_2": "Drought_Index",
+      "pearson_r": 0.4913,
+      "spearman_rho": 0.5059,
+      "diff_abs": 0.0146,
+      "pearson_p_value": 2.1541770741460044e-41,
+      "strength": "Moderate"
+    },
+    {
+      "feature_1": "Rainfall_mm",
+      "feature_2": "Temp_Max_C",
+      "pearson_r": -0.4261,
+      "spearman_rho": -0.3633,
+      "diff_abs": 0.0628,
+      "pearson_p_value": 1.7256228529290444e-30,
+      "strength": "Moderate"
+    },
+    {
+      "feature_1": "Temperature_C",
+      "feature_2": "Humidity_pct",
+      "pearson_r": -0.4025,
+      "spearman_rho": -0.3428,
+      "diff_abs": 0.0597,
+      "pearson_p_value": 4.334820909998057e-27,
+      "strength": "Moderate"
+    },
+    {
+      "feature_1": "Temperature_C",
+      "feature_2": "Soil_Moisture_pct",
+      "pearson_r": -0.3746,
+      "spearman_rho": -0.4051,
+      "diff_abs": 0.0305,
+      "pearson_p_value": 2.0745496782968334e-23,
+      "strength": "Weak"
+    },
+    {
+      "feature_1": "Temp_Min_C",
+      "feature_2": "Humidity_pct",
+      "pearson_r": 0.3351,
+      "spearman_rho": 0.3567,
+      "diff_abs": 0.0216,
+      "pearson_p_value": 8.76350088676341e-19,
+      "strength": "Weak"
+    },
+    {
+      "feature_1": "Temperature_C",
+      "feature_2": "Drought_Index",
+      "pearson_r": 0.3187,
+      "spearman_rho": 0.3637,
+      "diff_abs": 0.045,
+      "pearson_p_value": 4.8399492208024787e-17,
+      "strength": "Weak"
+    },
+    {
+      "feature_1": "Temp_Min_C",
+      "feature_2": "Soil_Moisture_pct",
+      "pearson_r": 0.2552,
+      "spearman_rho": 0.2286,
+      "diff_abs": 0.0266,
+      "pearson_p_value": 2.8319860550836435e-11,
+      "strength": "Weak"
+    },
+    {
+      "feature_1": "Temp_Max_C",
+      "feature_2": "Temp_Min_C",
+      "pearson_r": 0.242,
+      "spearman_rho": 0.2084,
+      "diff_abs": 0.0336,
+      "pearson_p_value": 3.0028376423729635e-10,
+      "strength": "Weak"
+    },
+    {
+      "feature_1": "Temp_Min_C",
+      "feature_2": "Drought_Index",
+      "pearson_r": -0.1454,
+      "spearman_rho": -0.0997,
+      "diff_abs": 0.0457,
+      "pearson_p_value": 0.00017790332991300111,
+      "strength": "Weak"
+    },
+    {
+      "feature_1": "Rainfall_mm",
+      "feature_2": "Temperature_C",
+      "pearson_r": -0.0834,
+      "spearman_rho": 0.1312,
+      "diff_abs": 0.2146,
+      "pearson_p_value": 0.032083532146688874,
+      "strength": "Weak"
+    },
+    {
+      "feature_1": "Temp_Min_C",
+      "feature_2": "Solar_Radiation_MJ_m2_day",
+      "pearson_r": -0.0306,
+      "spearman_rho": -0.0849,
+      "diff_abs": 0.0543,
+      "pearson_p_value": 0.4324677712996076,
+      "strength": "Weak"
+    }
+  ],
+  "seasonal_yield_correlations_synthetic": [
+    {
+      "feature_1": "Synthetic_NDVI_Proxy",
+      "feature_2": "Crop_Yield_ton_ha",
+      "coefficient": 0.8816,
+      "p_value": 6.010610786017792e-127,
+      "significant_at_0_05": true,
+      "strength": "Very Strong"
+    },
+    {
+      "feature_1": "Mean_Humidity_pct",
+      "feature_2": "Crop_Yield_ton_ha",
+      "coefficient": 0.8641,
+      "p_value": 2.920508986060093e-116,
+      "significant_at_0_05": true,
+      "strength": "Very Strong"
+    },
+    {
+      "feature_1": "Seasonal_Rainfall_mm",
+      "feature_2": "Crop_Yield_ton_ha",
+      "coefficient": 0.8589,
+      "p_value": 2.285470928941007e-113,
+      "significant_at_0_05": true,
+      "strength": "Very Strong"
+    },
+    {
+      "feature_1": "Mean_Soil_Moisture_pct",
+      "feature_2": "Crop_Yield_ton_ha",
+      "coefficient": 0.8099,
+      "p_value": 9.662666286237398e-91,
+      "significant_at_0_05": true,
+      "strength": "Very Strong"
+    },
+    {
+      "feature_1": "Mean_Drought_Index",
+      "feature_2": "Crop_Yield_ton_ha",
+      "coefficient": -0.7638,
+      "p_value": 7.85927319995389e-75,
+      "significant_at_0_05": true,
+      "strength": "Strong"
+    },
+    {
+      "feature_1": "Mean_Temperature_C",
+      "feature_2": "Crop_Yield_ton_ha",
+      "coefficient": -0.0765,
+      "p_value": 0.13388664712016649,
+      "significant_at_0_05": false,
+      "strength": "Weak"
+    }
+  ],
+  "vif_full_features": [
+    {
+      "feature": "Temperature_C",
+      "vif": 20.989,
+      "multicollinearity_flag": "High (VIF >= 10)"
+    },
+    {
+      "feature": "Temp_Max_C",
+      "vif": 20.045,
+      "multicollinearity_flag": "High (VIF >= 10)"
+    },
+    {
+      "feature": "Temp_Min_C",
+      "vif": 11.261,
+      "multicollinearity_flag": "High (VIF >= 10)"
+    },
+    {
+      "feature": "Soil_Moisture_pct",
+      "vif": 6.882,
+      "multicollinearity_flag": "Moderate (5 <= VIF < 10)"
+    },
+    {
+      "feature": "Humidity_pct",
+      "vif": 6.661,
+      "multicollinearity_flag": "Moderate (5 <= VIF < 10)"
+    },
+    {
+      "feature": "Solar_Radiation_MJ_m2_day",
+      "vif": 5.853,
+      "multicollinearity_flag": "Moderate (5 <= VIF < 10)"
+    },
+    {
+      "feature": "Rainfall_mm",
+      "vif": 2.714,
+      "multicollinearity_flag": "Low (VIF < 5)"
+    }
+  ],
+  "vif_reduced_noncollinear": [
+    {
+      "feature": "Solar_Radiation_MJ_m2_day",
+      "vif": 4.591,
+      "multicollinearity_flag": "Low (VIF < 5)"
+    },
+    {
+      "feature": "Humidity_pct",
+      "vif": 4.021,
+      "multicollinearity_flag": "Low (VIF < 5)"
+    },
+    {
+      "feature": "Soil_Moisture_pct",
+      "vif": 3.509,
+      "multicollinearity_flag": "Low (VIF < 5)"
+    },
+    {
+      "feature": "Rainfall_mm",
+      "vif": 2.404,
+      "multicollinearity_flag": "Low (VIF < 5)"
+    },
+    {
+      "feature": "Temperature_C",
+      "vif": 2.237,
+      "multicollinearity_flag": "Low (VIF < 5)"
+    }
+  ],
+  "educational_examples": {
+    "pearson_manual_demo": {
+      "x": [
+        10.0,
+        20.0,
+        30.0,
+        40.0,
+        50.0
+      ],
+      "y": [
+        4.2,
+        3.5,
+        2.8,
+        2.1,
+        1.4
+      ],
+      "x_mean": 30.0,
+      "y_mean": 2.8,
+      "dx": [
+        -20.0,
+        -10.0,
+        0.0,
+        10.0,
+        20.0
+      ],
+      "dy": [
+        1.4000000000000004,
+        0.7000000000000002,
+        0.0,
+        -0.6999999999999997,
+        -1.4
+      ],
+      "dx_dy_product": [
+        -28.000000000000007,
+        -7.000000000000002,
+        0.0,
+        -6.999999999999997,
+        -28.0
+      ],
+      "sum_dx2": 1000.0,
+      "sum_dy2": 4.900000000000001,
+      "r_manual": -1.0,
+      "r_scipy": -1.0,
+      "p_value": 0.0
+    },
+    "spearman_manual_demo": {
+      "x": [
+        12,
+        25,
+        18,
+        40,
+        30
+      ],
+      "y": [
+        3.8,
+        2.5,
+        3.1,
+        1.4,
+        2.0
+      ],
+      "rank_x": [
+        1.0,
+        3.0,
+        2.0,
+        5.0,
+        4.0
+      ],
+      "rank_y": [
+        5.0,
+        3.0,
+        4.0,
+        1.0,
+        2.0
+      ],
+      "d": [
+        -4.0,
+        0.0,
+        -2.0,
+        4.0,
+        2.0
+      ],
+      "d_squared": [
+        16.0,
+        0.0,
+        4.0,
+        16.0,
+        4.0
+      ],
+      "sum_d_squared": 40.0,
+      "rho_manual_untied": -1.0,
+      "rho_scipy": -1.0,
+      "p_value": 0.0
+    },
+    "spearman_tied_ranks_demo": {
+      "x": [
+        10,
+        20,
+        20,
+        35,
+        50
+      ],
+      "y": [
+        4.5,
+        3.2,
+        3.8,
+        2.1,
+        1.5
+      ],
+      "average_rank_x": [
+        1.0,
+        2.5,
+        2.5,
+        4.0,
+        5.0
+      ],
+      "average_rank_y": [
+        5.0,
+        3.0,
+        4.0,
+        2.0,
+        1.0
+      ],
+      "rho_scipy_tie_corrected": -0.974679
+    }
+  }
+}

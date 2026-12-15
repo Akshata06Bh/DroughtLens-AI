@@ -1,0 +1,460 @@
+{
+  "alpha": 0.05,
+  "z_tests": {
+    "educational_one_sample_z": {
+      "test_name": "One-Sample Z-Test (Educational Demonstration)",
+      "formula": "Z = (x_bar - mu_0) / (sigma / sqrt(n))",
+      "research_question": "Does a sample of 36 months (mean=52.0 mm) differ from historical mean 60.0 mm given known population sigma=18.0 mm?",
+      "H0": "mu = 60.0 mm",
+      "H1": "mu != 60.0 mm",
+      "inputs": {
+        "n": 36,
+        "x_bar": 52.0,
+        "mu_0": 60.0,
+        "known_sigma": 18.0
+      },
+      "intermediate": {
+        "standard_error": 3.0,
+        "z_critical_two_tailed": 1.96
+      },
+      "test_statistic": -2.6667,
+      "p_value": 0.007661,
+      "decision": "Reject H0 (statistically significant at alpha = 0.05)",
+      "interpretation": "With |Z| = 2.6667 > 1.96, we reject H0; sample mean rainfall is significantly below 60.0 mm."
+    },
+    "project_asymptotic_two_sample_z": {
+      "test_name": "Asymptotic Two-Sample Z-Test (Solapur vs Pune Mean Temperature)",
+      "formula": "Z = (x_bar_1 - x_bar_2) / sqrt(s_1^2/n_1 + s_2^2/n_2)",
+      "research_question": "Does mean monthly air temperature differ significantly between Solapur and Pune (2015-2025)?",
+      "H0": "mu_Solapur - mu_Pune = 0",
+      "H1": "mu_Solapur - mu_Pune != 0",
+      "sample_sizes": {
+        "Solapur": 132,
+        "Pune": 132
+      },
+      "means": {
+        "Solapur_C": 26.812,
+        "Pune_C": 23.847
+      },
+      "test_statistic": 7.1663,
+      "z_critical_two_tailed": 1.96,
+      "p_value": 7.707168236947837e-13,
+      "decision": "Reject H0 (statistically significant at alpha = 0.05)",
+      "assumption_note": "Large-sample CLT approximation (n=132/group); monthly temperature series contain seasonal periodicity so p-values treat monthly observations as conditionally independent.",
+      "practical_interpretation": "Solapur is significantly warmer on average than Pune across the 11-year NASA POWER record."
+    }
+  },
+  "t_tests": {
+    "educational_one_sample_t": {
+      "test_name": "One-Sample T-Test (Educational Manual Example)",
+      "formula": "t = (x_bar - mu_0) / (s / sqrt(n))",
+      "sample": [
+        3.2,
+        3.8,
+        4.1,
+        3.5,
+        3.9
+      ],
+      "mu_0": 3.0,
+      "mean": 3.7,
+      "std_dev": 0.3536,
+      "df": 4,
+      "test_statistic": 4.4272,
+      "p_value": 0.011447,
+      "decision": "Reject H0 (statistically significant at alpha = 0.05)"
+    },
+    "one_sample_solapur_kharif_rain": {
+      "test_name": "One-Sample T-Test (Solapur Kharif Monthly Rainfall vs 150 mm)",
+      "formula": "t = (x_bar - mu_0) / (s / sqrt(n))",
+      "research_question": "Does Solapur's mean Kharif monthly rainfall differ significantly from a 150 mm/month benchmark?",
+      "H0": "mu_Solapur_Kharif_Rainfall = 150 mm",
+      "H1": "mu_Solapur_Kharif_Rainfall != 150 mm",
+      "n": 55,
+      "df": 54,
+      "sample_mean": 123.893,
+      "sample_std": 66.121,
+      "ci_95": [
+        106.018,
+        141.768
+      ],
+      "test_statistic": -2.9282,
+      "p_value": 0.004982,
+      "decision": "Reject H0 (statistically significant at alpha = 0.05)",
+      "practical_interpretation": "Evaluates whether Solapur Kharif rainfall meets or deviates from 150 mm/month."
+    },
+    "welch_two_sample_soil_moisture": {
+      "test_name": "Welch's Two-Sample T-Test (Low vs High Drought Soil Moisture)",
+      "formula": "t = (x_bar_1 - x_bar_2) / sqrt(s_1^2/n_1 + s_2^2/n_2)",
+      "research_question": "Does root-zone soil wetness differ significantly between Low and High drought severity months?",
+      "H0": "mu_Low_SM = mu_High_SM",
+      "H1": "mu_Low_SM != mu_High_SM",
+      "sample_sizes": {
+        "Low": 223,
+        "High": 205
+      },
+      "means": {
+        "Low": 83.17,
+        "High": 57.512
+      },
+      "levene_equal_var_p": 0.0,
+      "test_statistic": 23.2755,
+      "p_value": 1.457238359457313e-71,
+      "effect_size_cohens_d": 2.195,
+      "decision": "Reject H0 (statistically significant at alpha = 0.05)",
+      "practical_interpretation": "Root-zone soil wetness is substantially higher in Low-drought months than High-drought months."
+    },
+    "welch_two_sample_yield_demo": {
+      "test_name": "Welch's T-Test (Seasonal Crop Yield: Low vs Elevated Drought Stress \u2014 Synthetic Demo)",
+      "research_question": "Does seasonal crop yield (synthetic agronomic demo) differ between low-stress (<1.8) and high-stress (>=2.5) seasons?",
+      "H0": "mu_Yield_LowStress = mu_Yield_HighStress",
+      "H1": "mu_Yield_LowStress != mu_Yield_HighStress",
+      "sample_sizes": {
+        "LowStress": 168,
+        "HighStress": 43
+      },
+      "means": {
+        "LowStress": 1.949,
+        "HighStress": 1.015
+      },
+      "test_statistic": 13.2948,
+      "p_value": 0.0,
+      "effect_size_cohens_d": 1.759,
+      "decision": "Reject H0 (statistically significant at alpha = 0.05)",
+      "is_synthetic_target": true
+    },
+    "paired_t_kharif_vs_rabi_soil_moisture": {
+      "test_name": "Paired T-Test (Kharif vs Rabi Soil Moisture Paired by District x Year)",
+      "formula": "t = d_bar / (s_d / sqrt(n))",
+      "research_question": "Within the same district and year, does root-zone soil wetness differ significantly between Kharif and Rabi seasons?",
+      "H0": "mu_diff(Kharif - Rabi) = 0",
+      "H1": "mu_diff(Kharif - Rabi) != 0",
+      "paired_observations": 55,
+      "df": 54,
+      "mean_kharif": 81.462,
+      "mean_rabi": 61.611,
+      "mean_difference": 19.851,
+      "test_statistic": 13.9825,
+      "p_value": 1.3735975917907564e-19,
+      "effect_size_cohens_dz": 1.885,
+      "decision": "Reject H0 (statistically significant at alpha = 0.05)"
+    }
+  },
+  "chi_square_tests": {
+    "educational_chi_square": {
+      "test_name": "Chi-Square 2x2 Independence (Educational Manual Example)",
+      "formula": "chi2 = sum((O - E)^2 / E)",
+      "observed": [
+        [
+          28,
+          12
+        ],
+        [
+          10,
+          30
+        ]
+      ],
+      "expected": [
+        [
+          19.0,
+          21.0
+        ],
+        [
+          19.0,
+          21.0
+        ]
+      ],
+      "df": 1,
+      "test_statistic": 16.2406,
+      "p_value": 5.6e-05,
+      "decision": "Reject H0 (statistically significant at alpha = 0.05)"
+    },
+    "independence_district_vs_severity": {
+      "test_name": "Chi-Square Test of Independence (District vs Drought Severity)",
+      "formula": "chi2 = sum((O - E)^2 / E), E = (RowTotal * ColTotal) / GrandTotal",
+      "research_question": "Is relative drought severity class independent of Maharashtra district?",
+      "H0": "Drought severity class is independent of district.",
+      "H1": "Drought severity class is associated with district.",
+      "districts": [
+        "Ahilyanagar",
+        "Nashik",
+        "Pune",
+        "Satara",
+        "Solapur"
+      ],
+      "severity_levels": [
+        "Low",
+        "Moderate",
+        "High"
+      ],
+      "observed_table": [
+        [
+          14,
+          63,
+          55
+        ],
+        [
+          61,
+          48,
+          23
+        ],
+        [
+          78,
+          30,
+          24
+        ],
+        [
+          59,
+          33,
+          40
+        ],
+        [
+          11,
+          58,
+          63
+        ]
+      ],
+      "expected_table": [
+        [
+          44.6,
+          46.4,
+          41.0
+        ],
+        [
+          44.6,
+          46.4,
+          41.0
+        ],
+        [
+          44.6,
+          46.4,
+          41.0
+        ],
+        [
+          44.6,
+          46.4,
+          41.0
+        ],
+        [
+          44.6,
+          46.4,
+          41.0
+        ]
+      ],
+      "cell_contributions": [
+        [
+          20.99,
+          5.94,
+          4.78
+        ],
+        [
+          6.03,
+          0.06,
+          7.9
+        ],
+        [
+          25.01,
+          5.8,
+          7.05
+        ],
+        [
+          4.65,
+          3.87,
+          0.02
+        ],
+        [
+          25.31,
+          2.9,
+          11.8
+        ]
+      ],
+      "min_expected_cell": 41.0,
+      "assumption_expected_ge_5": true,
+      "df": 8,
+      "test_statistic": 132.1213,
+      "p_value": 1.0274590362396079e-24,
+      "effect_size_cramers_v": 0.3164,
+      "decision": "Reject H0 (statistically significant at alpha = 0.05)",
+      "practical_interpretation": "Drought severity frequency differs significantly across districts."
+    },
+    "goodness_of_fit_high_drought_uniformity": {
+      "test_name": "Chi-Square Goodness-of-Fit (Uniformity of High-Drought Months Across Districts)",
+      "H0": "High-drought months are equally distributed across all 5 districts (20% each).",
+      "H1": "High-drought months are unevenly distributed across districts.",
+      "districts": [
+        "Ahilyanagar",
+        "Nashik",
+        "Pune",
+        "Satara",
+        "Solapur"
+      ],
+      "observed_high_counts": [
+        55,
+        23,
+        24,
+        40,
+        63
+      ],
+      "expected_uniform_counts": [
+        41.0,
+        41.0,
+        41.0,
+        41.0,
+        41.0
+      ],
+      "df": 4,
+      "test_statistic": 31.561,
+      "p_value": 2.3519376593701223e-06,
+      "decision": "Reject H0 (statistically significant at alpha = 0.05)"
+    }
+  },
+  "f_and_anova_tests": {
+    "educational_anova": {
+      "test_name": "One-Way ANOVA (Educational Manual Example)",
+      "formula": "F = MS_between / MS_within",
+      "groups": {
+        "G1": [
+          4.0,
+          5.0,
+          6.0
+        ],
+        "G2": [
+          7.0,
+          8.0,
+          9.0
+        ],
+        "G3": [
+          10.0,
+          11.0,
+          12.0
+        ]
+      },
+      "df_between": 2,
+      "df_within": 6,
+      "test_statistic": 27.0,
+      "p_value": 0.001,
+      "decision": "Reject H0 (statistically significant at alpha = 0.05)"
+    },
+    "f_test_rainfall_variance": {
+      "test_name": "Two-Sample Variance F-Test (Pune vs Solapur Monthly Rainfall Variance)",
+      "formula": "F = s_1^2 / s_2^2",
+      "research_question": "Does monthly rainfall variability (variance) differ between Pune and Solapur?",
+      "H0": "sigma_Pune^2 = sigma_Solapur^2",
+      "H1": "sigma_Pune^2 != sigma_Solapur^2",
+      "variances": {
+        "Pune_mm2": 66506.14,
+        "Solapur_mm2": 5249.5
+      },
+      "df1": 131,
+      "df2": 131,
+      "test_statistic": 12.6691,
+      "p_value": 0.0,
+      "levene_robust_stat": 32.1247,
+      "levene_robust_p": 3.806651187277051e-08,
+      "assumption_note": "Because monthly rainfall is strongly right-skewed, Levene's robust variance test is reported alongside the classical F-test.",
+      "decision": "Reject H0 (statistically significant at alpha = 0.05)"
+    },
+    "anova_drought_index_by_district": {
+      "test_name": "One-Way ANOVA (Analytical Drought Index Across 5 Districts)",
+      "formula": "F = MS_between / MS_within",
+      "research_question": "Does mean Drought Index differ significantly across Pune, Solapur, Ahilyanagar, Nashik, and Satara?",
+      "H0": "All 5 district population mean Drought Indices are equal.",
+      "H1": "At least one district has a different mean Drought Index.",
+      "districts": [
+        "Ahilyanagar",
+        "Nashik",
+        "Pune",
+        "Satara",
+        "Solapur"
+      ],
+      "district_means": {
+        "Ahilyanagar": 2.1089,
+        "Nashik": 1.5565,
+        "Pune": 1.4089,
+        "Satara": 1.6106,
+        "Solapur": 2.216
+      },
+      "anova_table": {
+        "SS_between": 67.9327,
+        "SS_within": 314.8857,
+        "df_between": 4,
+        "df_within": 655,
+        "MS_between": 16.9832,
+        "MS_within": 0.4807
+      },
+      "test_statistic": 35.327,
+      "p_value": 9.697230135171566e-27,
+      "effect_size_eta_squared": 0.1775,
+      "assumption_checks": {
+        "shapiro_residual_p": 0.004219,
+        "levene_homogeneity_p": 0.0,
+        "nonparametric_kruskal_H": 111.5539,
+        "nonparametric_kruskal_p": 3.392672824739934e-23
+      },
+      "decision": "Reject H0 (statistically significant at alpha = 0.05)",
+      "practical_interpretation": "Both ANOVA (p=9.697e-27) and Kruskal-Wallis (p=3.393e-23) indicate significant differences in mean Drought Index across districts, highest in Solapur."
+    },
+    "anova_crop_yield_by_district_demo": {
+      "test_name": "One-Way ANOVA (Crop Yield Across Districts \u2014 Synthetic Demo)",
+      "research_question": "Does mean seasonal crop yield (synthetic demo) differ across the 5 districts?",
+      "H0": "All 5 district mean crop yields are equal.",
+      "H1": "At least one district has a different mean crop yield.",
+      "test_statistic": 14.1152,
+      "p_value": 9.487359097663218e-11,
+      "kruskal_H": 44.0723,
+      "kruskal_p": 6.197687050490327e-09,
+      "decision": "Reject H0 (statistically significant at alpha = 0.05)",
+      "is_synthetic_target": true
+    }
+  },
+  "multiple_testing_summary": [
+    {
+      "test_name": "Asymptotic Two-Sample Z-Test (Solapur vs Pune Temp)",
+      "statistic": 7.1663,
+      "p_value": 7.707168236947837e-13,
+      "holm_adjusted_p": 0.0,
+      "significant_at_0_05": true
+    },
+    {
+      "test_name": "One-Sample T-Test (Solapur Kharif Rain vs 150mm)",
+      "statistic": -2.9282,
+      "p_value": 0.004982,
+      "holm_adjusted_p": 0.004982,
+      "significant_at_0_05": true
+    },
+    {
+      "test_name": "Welch T-Test (Low vs High Drought Soil Moisture)",
+      "statistic": 23.2755,
+      "p_value": 1.457238359457313e-71,
+      "holm_adjusted_p": 0.0,
+      "significant_at_0_05": true
+    },
+    {
+      "test_name": "Paired T-Test (Kharif vs Rabi Soil Moisture)",
+      "statistic": 13.9825,
+      "p_value": 1.3735975917907564e-19,
+      "holm_adjusted_p": 0.0,
+      "significant_at_0_05": true
+    },
+    {
+      "test_name": "Chi-Square Independence (District vs Severity)",
+      "statistic": 132.1213,
+      "p_value": 1.0274590362396079e-24,
+      "holm_adjusted_p": 0.0,
+      "significant_at_0_05": true
+    },
+    {
+      "test_name": "One-Way ANOVA (Drought Index across Districts)",
+      "statistic": 35.327,
+      "p_value": 9.697230135171566e-27,
+      "holm_adjusted_p": 0.0,
+      "significant_at_0_05": true
+    },
+    {
+      "test_name": "One-Way ANOVA (Crop Yield Demo across Districts)",
+      "statistic": 14.1152,
+      "p_value": 9.487359097663218e-11,
+      "holm_adjusted_p": 0.0,
+      "significant_at_0_05": true
+    }
+  ]
+}

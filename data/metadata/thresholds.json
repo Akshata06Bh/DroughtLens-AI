@@ -1,0 +1,7 @@
+{
+  "method": "Analytical composite anomaly + moisture aridity index; tertile thresholds fitted on 2015-2022 training years",
+  "disclaimer": "Relative dataset-based severity categories, NOT official government/IMD drought declarations.",
+  "train_years": "2015-2022",
+  "p33_low_cutoff": 1.5529,
+  "p67_high_cutoff": 2.246
+}

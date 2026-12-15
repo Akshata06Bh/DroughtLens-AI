@@ -1,0 +1,907 @@
+{
+  "roll_up": {
+    "definition": "Aggregates finer monthly observations up to higher-level District x Year summaries.",
+    "result": {
+      "operation": "roll_up",
+      "fact_table": "Fact_Climate (NASA POWER)",
+      "dimensions": [
+        "District",
+        "Year"
+      ],
+      "measure": "Rainfall_mm",
+      "unit": "mm",
+      "aggregation": "SUM",
+      "aggregation_note": null,
+      "filters": {
+        "district": null,
+        "year_start": null,
+        "year_end": null,
+        "season": null,
+        "crop": null
+      },
+      "sql_query": "SELECT r.District_Name AS District, t.Year AS Year, ROUND(SUM(f.Rainfall_mm), 3) AS Value, COUNT(*) AS Record_Count FROM Fact_Climate f JOIN Dim_Region r ON f.Region_ID = r.Region_ID JOIN Dim_Time t ON f.Time_ID = t.Time_ID JOIN Dim_Drought d ON f.Drought_ID = d.Drought_ID GROUP BY r.District_Name, t.Year ORDER BY r.District_Name, t.Year",
+      "sql_params": [],
+      "row_count": 55,
+      "records": [
+        {
+          "District": "Ahilyanagar",
+          "Year": 2015,
+          "Value": 623.2,
+          "Record_Count": 12
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2016,
+          "Value": 625.26,
+          "Record_Count": 12
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2017,
+          "Value": 712.48,
+          "Record_Count": 12
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2018,
+          "Value": 295.65,
+          "Record_Count": 12
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2019,
+          "Value": 614.63,
+          "Record_Count": 12
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2020,
+          "Value": 1053.08,
+          "Record_Count": 12
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2021,
+          "Value": 753.8,
+          "Record_Count": 12
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2022,
+          "Value": 838.55,
+          "Record_Count": 12
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2023,
+          "Value": 520.35,
+          "Record_Count": 12
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2024,
+          "Value": 1003.38,
+          "Record_Count": 12
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2025,
+          "Value": 765.66,
+          "Record_Count": 12
+        },
+        {
+          "District": "Nashik",
+          "Year": 2015,
+          "Value": 1327.89,
+          "Record_Count": 12
+        },
+        {
+          "District": "Nashik",
+          "Year": 2016,
+          "Value": 2028.5,
+          "Record_Count": 12
+        },
+        {
+          "District": "Nashik",
+          "Year": 2017,
+          "Value": 1901.0,
+          "Record_Count": 12
+        },
+        {
+          "District": "Nashik",
+          "Year": 2018,
+          "Value": 1382.88,
+          "Record_Count": 12
+        },
+        {
+          "District": "Nashik",
+          "Year": 2019,
+          "Value": 2415.42,
+          "Record_Count": 12
+        },
+        {
+          "District": "Nashik",
+          "Year": 2020,
+          "Value": 2112.5,
+          "Record_Count": 12
+        },
+        {
+          "District": "Nashik",
+          "Year": 2021,
+          "Value": 1876.22,
+          "Record_Count": 12
+        },
+        {
+          "District": "Nashik",
+          "Year": 2022,
+          "Value": 2330.27,
+          "Record_Count": 12
+        },
+        {
+          "District": "Nashik",
+          "Year": 2023,
+          "Value": 1495.75,
+          "Record_Count": 12
+        },
+        {
+          "District": "Nashik",
+          "Year": 2024,
+          "Value": 2138.71,
+          "Record_Count": 12
+        },
+        {
+          "District": "Nashik",
+          "Year": 2025,
+          "Value": 2181.26,
+          "Record_Count": 12
+        },
+        {
+          "District": "Pune",
+          "Year": 2015,
+          "Value": 1297.98,
+          "Record_Count": 12
+        },
+        {
+          "District": "Pune",
+          "Year": 2016,
+          "Value": 2255.78,
+          "Record_Count": 12
+        },
+        {
+          "District": "Pune",
+          "Year": 2017,
+          "Value": 2269.67,
+          "Record_Count": 12
+        },
+        {
+          "District": "Pune",
+          "Year": 2018,
+          "Value": 1601.26,
+          "Record_Count": 12
+        },
+        {
+          "District": "Pune",
+          "Year": 2019,
+          "Value": 2747.0,
+          "Record_Count": 12
+        },
+        {
+          "District": "Pune",
+          "Year": 2020,
+          "Value": 2290.83,
+          "Record_Count": 12
+        },
+        {
+          "District": "Pune",
+          "Year": 2021,
+          "Value": 2424.72,
+          "Record_Count": 12
+        },
+        {
+          "District": "Pune",
+          "Year": 2022,
+          "Value": 2223.15,
+          "Record_Count": 12
+        },
+        {
+          "District": "Pune",
+          "Year": 2023,
+          "Value": 1940.14,
+          "Record_Count": 12
+        },
+        {
+          "District": "Pune",
+          "Year": 2024,
+          "Value": 2614.51,
+          "Record_Count": 12
+        },
+        {
+          "District": "Pune",
+          "Year": 2025,
+          "Value": 2603.09,
+          "Record_Count": 12
+        },
+        {
+          "District": "Satara",
+          "Year": 2015,
+          "Value": 1192.21,
+          "Record_Count": 12
+        },
+        {
+          "District": "Satara",
+          "Year": 2016,
+          "Value": 2676.5,
+          "Record_Count": 12
+        },
+        {
+          "District": "Satara",
+          "Year": 2017,
+          "Value": 2320.58,
+          "Record_Count": 12
+        },
+        {
+          "District": "Satara",
+          "Year": 2018,
+          "Value": 2041.85,
+          "Record_Count": 12
+        },
+        {
+          "District": "Satara",
+          "Year": 2019,
+          "Value": 3207.93,
+          "Record_Count": 12
+        },
+        {
+          "District": "Satara",
+          "Year": 2020,
+          "Value": 2627.21,
+          "Record_Count": 12
+        },
+        {
+          "District": "Satara",
+          "Year": 2021,
+          "Value": 2828.23,
+          "Record_Count": 12
+        },
+        {
+          "District": "Satara",
+          "Year": 2022,
+          "Value": 2328.7,
+          "Record_Count": 12
+        },
+        {
+          "District": "Satara",
+          "Year": 2023,
+          "Value": 2039.17,
+          "Record_Count": 12
+        },
+        {
+          "District": "Satara",
+          "Year": 2024,
+          "Value": 2896.96,
+          "Record_Count": 12
+        },
+        {
+          "District": "Satara",
+          "Year": 2025,
+          "Value": 2712.27,
+          "Record_Count": 12
+        },
+        {
+          "District": "Solapur",
+          "Year": 2015,
+          "Value": 400.84,
+          "Record_Count": 12
+        },
+        {
+          "District": "Solapur",
+          "Year": 2016,
+          "Value": 633.02,
+          "Record_Count": 12
+        },
+        {
+          "District": "Solapur",
+          "Year": 2017,
+          "Value": 681.54,
+          "Record_Count": 12
+        },
+        {
+          "District": "Solapur",
+          "Year": 2018,
+          "Value": 455.11,
+          "Record_Count": 12
+        },
+        {
+          "District": "Solapur",
+          "Year": 2019,
+          "Value": 700.54,
+          "Record_Count": 12
+        },
+        {
+          "District": "Solapur",
+          "Year": 2020,
+          "Value": 998.07,
+          "Record_Count": 12
+        },
+        {
+          "District": "Solapur",
+          "Year": 2021,
+          "Value": 795.95,
+          "Record_Count": 12
+        },
+        {
+          "District": "Solapur",
+          "Year": 2022,
+          "Value": 798.35,
+          "Record_Count": 12
+        },
+        {
+          "District": "Solapur",
+          "Year": 2023,
+          "Value": 560.0,
+          "Record_Count": 12
+        },
+        {
+          "District": "Solapur",
+          "Year": 2024,
+          "Value": 860.88,
+          "Record_Count": 12
+        },
+        {
+          "District": "Solapur",
+          "Year": 2025,
+          "Value": 924.85,
+          "Record_Count": 12
+        }
+      ],
+      "pivot_table": null,
+      "interpretation": "Across 55 grouped warehouse cells for SUM(Rainfall_mm), values range from 295.65 mm to 3207.93 mm."
+    }
+  },
+  "drill_down": {
+    "definition": "Navigates from annual/seasonal level down to Quarter x Month granularity for Pune (2023).",
+    "result": {
+      "operation": "drill_down",
+      "fact_table": "Fact_Climate (NASA POWER)",
+      "dimensions": [
+        "Year",
+        "Quarter",
+        "Month"
+      ],
+      "measure": "Rainfall_mm",
+      "unit": "mm",
+      "aggregation": "AVG",
+      "aggregation_note": null,
+      "filters": {
+        "district": "Pune",
+        "year_start": 2023,
+        "year_end": 2023,
+        "season": null,
+        "crop": null
+      },
+      "sql_query": "SELECT t.Year AS Year, t.Quarter AS Quarter, t.Month AS Month, ROUND(AVG(f.Rainfall_mm), 3) AS Value, COUNT(*) AS Record_Count FROM Fact_Climate f JOIN Dim_Region r ON f.Region_ID = r.Region_ID JOIN Dim_Time t ON f.Time_ID = t.Time_ID JOIN Dim_Drought d ON f.Drought_ID = d.Drought_ID WHERE r.District_Name = ? AND t.Year >= ? AND t.Year <= ? GROUP BY t.Year, t.Quarter, t.Month ORDER BY t.Year, t.Quarter, t.Month",
+      "sql_params": [
+        "Pune",
+        2023,
+        2023
+      ],
+      "row_count": 12,
+      "records": [
+        {
+          "Year": 2023,
+          "Quarter": "Q1",
+          "Month": 1,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Quarter": "Q1",
+          "Month": 2,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Quarter": "Q1",
+          "Month": 3,
+          "Value": 11.78,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Quarter": "Q2",
+          "Month": 4,
+          "Value": 21.3,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Quarter": "Q2",
+          "Month": 5,
+          "Value": 17.67,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Quarter": "Q2",
+          "Month": 6,
+          "Value": 302.4,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Quarter": "Q3",
+          "Month": 7,
+          "Value": 941.16,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Quarter": "Q3",
+          "Month": 8,
+          "Value": 193.75,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Quarter": "Q3",
+          "Month": 9,
+          "Value": 380.4,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Quarter": "Q4",
+          "Month": 10,
+          "Value": 35.65,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Quarter": "Q4",
+          "Month": 11,
+          "Value": 35.1,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Quarter": "Q4",
+          "Month": 12,
+          "Value": 0.93,
+          "Record_Count": 1
+        }
+      ],
+      "pivot_table": null,
+      "interpretation": "Across 12 grouped warehouse cells for AVG(Rainfall_mm), values range from 0.0 mm to 941.16 mm."
+    }
+  },
+  "slice": {
+    "definition": "Fixes a single dimension value (Season = 'Kharif') across all districts and years.",
+    "result": {
+      "operation": "slice",
+      "fact_table": "Fact_Climate (NASA POWER)",
+      "dimensions": [
+        "District"
+      ],
+      "measure": "Drought_Index",
+      "unit": "index (0-5)",
+      "aggregation": "AVG",
+      "aggregation_note": null,
+      "filters": {
+        "district": null,
+        "year_start": null,
+        "year_end": null,
+        "season": "Kharif",
+        "crop": null
+      },
+      "sql_query": "SELECT r.District_Name AS District, ROUND(AVG(f.Drought_Index), 3) AS Value, COUNT(*) AS Record_Count FROM Fact_Climate f JOIN Dim_Region r ON f.Region_ID = r.Region_ID JOIN Dim_Time t ON f.Time_ID = t.Time_ID JOIN Dim_Drought d ON f.Drought_ID = d.Drought_ID WHERE t.Season = ? GROUP BY r.District_Name ORDER BY r.District_Name",
+      "sql_params": [
+        "Kharif"
+      ],
+      "row_count": 5,
+      "records": [
+        {
+          "District": "Ahilyanagar",
+          "Value": 2.185,
+          "Record_Count": 55
+        },
+        {
+          "District": "Nashik",
+          "Value": 1.068,
+          "Record_Count": 55
+        },
+        {
+          "District": "Pune",
+          "Value": 0.939,
+          "Record_Count": 55
+        },
+        {
+          "District": "Satara",
+          "Value": 0.856,
+          "Record_Count": 55
+        },
+        {
+          "District": "Solapur",
+          "Value": 2.335,
+          "Record_Count": 55
+        }
+      ],
+      "pivot_table": null,
+      "interpretation": "Across 5 grouped warehouse cells for AVG(Drought_Index), values range from 0.856 index (0-5) to 2.335 index (0-5)."
+    }
+  },
+  "dice": {
+    "definition": "Selects a sub-cube across multiple dimension conditions (Solapur & Ahilyanagar via Kharif 2018-2023).",
+    "result": {
+      "operation": "dice",
+      "fact_table": "Fact_Climate (NASA POWER)",
+      "dimensions": [
+        "District",
+        "Year"
+      ],
+      "measure": "Soil_Moisture_pct",
+      "unit": "%",
+      "aggregation": "AVG",
+      "aggregation_note": null,
+      "filters": {
+        "district": null,
+        "year_start": 2018,
+        "year_end": 2023,
+        "season": "Kharif",
+        "crop": null
+      },
+      "sql_query": "SELECT r.District_Name AS District, t.Year AS Year, ROUND(AVG(f.Soil_Moisture_pct), 3) AS Value, COUNT(*) AS Record_Count FROM Fact_Climate f JOIN Dim_Region r ON f.Region_ID = r.Region_ID JOIN Dim_Time t ON f.Time_ID = t.Time_ID JOIN Dim_Drought d ON f.Drought_ID = d.Drought_ID WHERE t.Year >= ? AND t.Year <= ? AND t.Season = ? GROUP BY r.District_Name, t.Year ORDER BY r.District_Name, t.Year",
+      "sql_params": [
+        2018,
+        2023,
+        "Kharif"
+      ],
+      "row_count": 30,
+      "records": [
+        {
+          "District": "Ahilyanagar",
+          "Year": 2018,
+          "Value": 62.6,
+          "Record_Count": 5
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2019,
+          "Value": 68.2,
+          "Record_Count": 5
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2020,
+          "Value": 81.2,
+          "Record_Count": 5
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2021,
+          "Value": 71.8,
+          "Record_Count": 5
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2022,
+          "Value": 77.6,
+          "Record_Count": 5
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2023,
+          "Value": 66.2,
+          "Record_Count": 5
+        },
+        {
+          "District": "Nashik",
+          "Year": 2018,
+          "Value": 81.4,
+          "Record_Count": 5
+        },
+        {
+          "District": "Nashik",
+          "Year": 2019,
+          "Value": 90.2,
+          "Record_Count": 5
+        },
+        {
+          "District": "Nashik",
+          "Year": 2020,
+          "Value": 93.2,
+          "Record_Count": 5
+        },
+        {
+          "District": "Nashik",
+          "Year": 2021,
+          "Value": 89.8,
+          "Record_Count": 5
+        },
+        {
+          "District": "Nashik",
+          "Year": 2022,
+          "Value": 90.2,
+          "Record_Count": 5
+        },
+        {
+          "District": "Nashik",
+          "Year": 2023,
+          "Value": 84.0,
+          "Record_Count": 5
+        },
+        {
+          "District": "Pune",
+          "Year": 2018,
+          "Value": 82.8,
+          "Record_Count": 5
+        },
+        {
+          "District": "Pune",
+          "Year": 2019,
+          "Value": 88.0,
+          "Record_Count": 5
+        },
+        {
+          "District": "Pune",
+          "Year": 2020,
+          "Value": 89.8,
+          "Record_Count": 5
+        },
+        {
+          "District": "Pune",
+          "Year": 2021,
+          "Value": 90.6,
+          "Record_Count": 5
+        },
+        {
+          "District": "Pune",
+          "Year": 2022,
+          "Value": 87.6,
+          "Record_Count": 5
+        },
+        {
+          "District": "Pune",
+          "Year": 2023,
+          "Value": 83.8,
+          "Record_Count": 5
+        },
+        {
+          "District": "Satara",
+          "Year": 2018,
+          "Value": 87.4,
+          "Record_Count": 5
+        },
+        {
+          "District": "Satara",
+          "Year": 2019,
+          "Value": 89.6,
+          "Record_Count": 5
+        },
+        {
+          "District": "Satara",
+          "Year": 2020,
+          "Value": 93.6,
+          "Record_Count": 5
+        },
+        {
+          "District": "Satara",
+          "Year": 2021,
+          "Value": 93.6,
+          "Record_Count": 5
+        },
+        {
+          "District": "Satara",
+          "Year": 2022,
+          "Value": 88.6,
+          "Record_Count": 5
+        },
+        {
+          "District": "Satara",
+          "Year": 2023,
+          "Value": 85.4,
+          "Record_Count": 5
+        },
+        {
+          "District": "Solapur",
+          "Year": 2018,
+          "Value": 65.0,
+          "Record_Count": 5
+        },
+        {
+          "District": "Solapur",
+          "Year": 2019,
+          "Value": 69.0,
+          "Record_Count": 5
+        },
+        {
+          "District": "Solapur",
+          "Year": 2020,
+          "Value": 78.2,
+          "Record_Count": 5
+        },
+        {
+          "District": "Solapur",
+          "Year": 2021,
+          "Value": 72.2,
+          "Record_Count": 5
+        },
+        {
+          "District": "Solapur",
+          "Year": 2022,
+          "Value": 75.4,
+          "Record_Count": 5
+        },
+        {
+          "District": "Solapur",
+          "Year": 2023,
+          "Value": 67.2,
+          "Record_Count": 5
+        }
+      ],
+      "pivot_table": null,
+      "interpretation": "Across 30 grouped warehouse cells for AVG(Soil_Moisture_pct), values range from 62.6 % to 93.6 %."
+    }
+  },
+  "pivot": {
+    "definition": "Cross-tabulates District (rows) against Season (columns) for average monthly Rainfall_mm.",
+    "result": {
+      "operation": "pivot",
+      "fact_table": "Fact_Climate (NASA POWER)",
+      "dimensions": [
+        "District",
+        "Season"
+      ],
+      "measure": "Rainfall_mm",
+      "unit": "mm",
+      "aggregation": "AVG",
+      "aggregation_note": null,
+      "filters": {
+        "district": null,
+        "year_start": null,
+        "year_end": null,
+        "season": null,
+        "crop": null
+      },
+      "sql_query": "SELECT r.District_Name AS District, t.Season AS Season, ROUND(AVG(f.Rainfall_mm), 3) AS Value, COUNT(*) AS Record_Count FROM Fact_Climate f JOIN Dim_Region r ON f.Region_ID = r.Region_ID JOIN Dim_Time t ON f.Time_ID = t.Time_ID JOIN Dim_Drought d ON f.Drought_ID = d.Drought_ID GROUP BY r.District_Name, t.Season ORDER BY r.District_Name, t.Season",
+      "sql_params": [],
+      "row_count": 15,
+      "records": [
+        {
+          "District": "Ahilyanagar",
+          "Season": "Kharif",
+          "Value": 127.63,
+          "Record_Count": 55
+        },
+        {
+          "District": "Ahilyanagar",
+          "Season": "Rabi",
+          "Value": 5.525,
+          "Record_Count": 55
+        },
+        {
+          "District": "Ahilyanagar",
+          "Season": "Zaid",
+          "Value": 21.934,
+          "Record_Count": 22
+        },
+        {
+          "District": "Nashik",
+          "Season": "Kharif",
+          "Value": 368.731,
+          "Record_Count": 55
+        },
+        {
+          "District": "Nashik",
+          "Season": "Rabi",
+          "Value": 7.16,
+          "Record_Count": 55
+        },
+        {
+          "District": "Nashik",
+          "Season": "Zaid",
+          "Value": 23.473,
+          "Record_Count": 22
+        },
+        {
+          "District": "Pune",
+          "Season": "Kharif",
+          "Value": 416.109,
+          "Record_Count": 55
+        },
+        {
+          "District": "Pune",
+          "Season": "Rabi",
+          "Value": 8.037,
+          "Record_Count": 55
+        },
+        {
+          "District": "Pune",
+          "Season": "Zaid",
+          "Value": 42.73,
+          "Record_Count": 22
+        },
+        {
+          "District": "Satara",
+          "Season": "Kharif",
+          "Value": 462.043,
+          "Record_Count": 55
+        },
+        {
+          "District": "Satara",
+          "Season": "Rabi",
+          "Value": 6.846,
+          "Record_Count": 55
+        },
+        {
+          "District": "Satara",
+          "Season": "Zaid",
+          "Value": 49.215,
+          "Record_Count": 22
+        },
+        {
+          "District": "Solapur",
+          "Season": "Kharif",
+          "Value": 123.893,
+          "Record_Count": 55
+        },
+        {
+          "District": "Solapur",
+          "Season": "Rabi",
+          "Value": 4.355,
+          "Record_Count": 55
+        },
+        {
+          "District": "Solapur",
+          "Season": "Zaid",
+          "Value": 34.344,
+          "Record_Count": 22
+        }
+      ],
+      "pivot_table": {
+        "row_dimension": "District",
+        "col_dimension": "Season",
+        "columns": [
+          "District",
+          "Kharif",
+          "Rabi",
+          "Zaid"
+        ],
+        "rows": [
+          {
+            "District": "Ahilyanagar",
+            "Kharif": 127.63,
+            "Rabi": 5.525,
+            "Zaid": 21.934
+          },
+          {
+            "District": "Nashik",
+            "Kharif": 368.731,
+            "Rabi": 7.16,
+            "Zaid": 23.473
+          },
+          {
+            "District": "Pune",
+            "Kharif": 416.109,
+            "Rabi": 8.037,
+            "Zaid": 42.73
+          },
+          {
+            "District": "Satara",
+            "Kharif": 462.043,
+            "Rabi": 6.846,
+            "Zaid": 49.215
+          },
+          {
+            "District": "Solapur",
+            "Kharif": 123.893,
+            "Rabi": 4.355,
+            "Zaid": 34.344
+          }
+        ]
+      },
+      "interpretation": "Across 15 grouped warehouse cells for AVG(Rainfall_mm), values range from 4.355 mm to 462.043 mm."
+    }
+  }
+}

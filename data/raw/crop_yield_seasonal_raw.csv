@@ -1,0 +1,386 @@
+District,State,Year,Season,Crop_Name,Crop_Category,Cultivated_Area_ha,Production_tonnes,Crop_Yield_ton_ha,Synthetic_NDVI_Proxy,Data_Source,Is_Synthetic
+Ahilyanagar,Maharashtra,2015,Kharif,Bajra,Cereal,105041.0,134529.27,1.281,0.586,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2015,Kharif,Cotton,Cash Crop,97293.0,149907.57,1.541,0.545,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2015,Kharif,Soybean,Oilseed,90071.0,138968.92,1.543,0.545,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2015,Rabi,Gram,Pulse,72101.0,74358.45,1.031,0.423,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2015,Rabi,Jowar,Cereal,130584.0,151231.41,1.158,0.416,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2015,Rabi,Wheat,Cereal,61553.0,100493.02,1.633,0.43,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2015,Zaid,Groundnut,Oilseed,21431.0,28616.94,1.335,0.439,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2016,Kharif,Bajra,Cereal,116607.0,173733.8,1.49,0.596,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2016,Kharif,Cotton,Cash Crop,101705.0,181821.79,1.788,0.602,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2016,Kharif,Soybean,Oilseed,89128.0,175801.35,1.972,0.571,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2016,Rabi,Gram,Pulse,65793.0,35561.68,0.541,0.382,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2016,Rabi,Jowar,Cereal,113720.0,73168.91,0.643,0.437,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2016,Rabi,Wheat,Cereal,59222.0,57697.5,0.974,0.362,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2016,Zaid,Groundnut,Oilseed,20661.0,17409.35,0.843,0.362,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2017,Kharif,Bajra,Cereal,115286.0,184722.61,1.602,0.613,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2017,Kharif,Cotton,Cash Crop,103681.0,180991.56,1.746,0.624,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2017,Kharif,Soybean,Oilseed,92227.0,174705.43,1.894,0.586,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2017,Rabi,Gram,Pulse,70318.0,35757.39,0.509,0.428,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2017,Rabi,Jowar,Cereal,113297.0,58199.74,0.514,0.406,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2017,Rabi,Wheat,Cereal,55107.0,46777.89,0.849,0.378,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2017,Zaid,Groundnut,Oilseed,19958.0,12299.02,0.616,0.285,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2018,Kharif,Bajra,Cereal,107379.0,129998.92,1.211,0.498,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2018,Kharif,Cotton,Cash Crop,88149.0,101515.3,1.152,0.49,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2018,Kharif,Soybean,Oilseed,86175.0,118329.19,1.373,0.507,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2018,Rabi,Gram,Pulse,69152.0,33728.74,0.488,0.377,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2018,Rabi,Jowar,Cereal,116299.0,72897.74,0.627,0.338,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2018,Rabi,Wheat,Cereal,56440.0,38392.82,0.68,0.377,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2018,Zaid,Groundnut,Oilseed,19550.0,11890.06,0.608,0.307,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2019,Kharif,Bajra,Cereal,116240.0,177823.7,1.53,0.596,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2019,Kharif,Cotton,Cash Crop,98326.0,167119.1,1.7,0.599,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2019,Kharif,Soybean,Oilseed,87979.0,163556.48,1.859,0.547,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2019,Rabi,Gram,Pulse,72580.0,49821.27,0.686,0.401,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2019,Rabi,Jowar,Cereal,109317.0,69292.26,0.634,0.42,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2019,Rabi,Wheat,Cereal,57561.0,59944.24,1.041,0.387,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2019,Zaid,Groundnut,Oilseed,18896.0,12504.95,0.662,0.311,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2020,Kharif,Bajra,Cereal,116188.0,179481.25,1.545,0.689,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2020,Kharif,Cotton,Cash Crop,98740.0,184603.85,1.87,0.674,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2020,Kharif,Soybean,Oilseed,93248.0,184130.46,1.975,0.663,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2020,Rabi,Gram,Pulse,69905.0,59849.38,0.856,0.442,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2020,Rabi,Jowar,Cereal,118997.0,102972.64,0.865,0.468,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2020,Rabi,Wheat,Cereal,56312.0,86719.98,1.54,0.464,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2020,Zaid,Groundnut,Oilseed,20507.0,16789.22,0.819,0.37,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2021,Kharif,Bajra,Cereal,108440.0,164558.31,1.518,0.596,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2021,Kharif,Cotton,Cash Crop,94826.0,167631.14,1.768,0.625,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2021,Kharif,Soybean,Oilseed,87877.0,158558.51,1.804,0.64,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2021,Rabi,Gram,Pulse,73597.0,59623.37,0.81,0.453,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2021,Rabi,Jowar,Cereal,127507.0,141253.35,1.108,0.447,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2021,Rabi,Wheat,Cereal,60080.0,110718.31,1.843,0.515,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2021,Zaid,Groundnut,Oilseed,21729.0,31969.67,1.471,0.421,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2022,Kharif,Bajra,Cereal,107165.0,165409.98,1.544,0.642,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2022,Kharif,Cotton,Cash Crop,111293.0,205006.06,1.842,0.633,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2022,Kharif,Soybean,Oilseed,94619.0,196748.91,2.079,0.642,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2022,Rabi,Gram,Pulse,70818.0,46674.06,0.659,0.493,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2022,Rabi,Jowar,Cereal,113714.0,101086.39,0.889,0.442,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2022,Rabi,Wheat,Cereal,54503.0,60875.73,1.117,0.407,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2022,Zaid,Groundnut,Oilseed,20291.0,16211.47,0.799,0.317,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2023,Kharif,Bajra,Cereal,102710.0,145694.23,1.419,0.568,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2023,Kharif,Cotton,Cash Crop,101684.0,155469.19,1.529,0.507,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2023,Kharif,Soybean,Oilseed,83546.0,131326.23,1.572,0.531,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2023,Rabi,Gram,Pulse,77859.0,77622.98,0.997,0.476,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2023,Rabi,Jowar,Cereal,125225.0,127168.46,1.016,0.447,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2023,Rabi,Wheat,Cereal,58227.0,87733.46,1.507,0.468,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2023,Zaid,Groundnut,Oilseed,20200.0,24129.43,1.195,0.417,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2024,Kharif,Bajra,Cereal,109594.0,189776.5,1.732,0.626,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2024,Kharif,Cotton,Cash Crop,102847.0,191382.02,1.861,0.613,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2024,Kharif,Soybean,Oilseed,93812.0,195422.11,2.083,0.676,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2024,Rabi,Gram,Pulse,65704.0,43010.58,0.655,0.361,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2024,Rabi,Jowar,Cereal,118097.0,84970.14,0.719,0.412,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2024,Rabi,Wheat,Cereal,57976.0,58560.52,1.01,0.445,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2024,Zaid,Groundnut,Oilseed,21141.0,22296.29,1.055,0.349,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2025,Kharif,Bajra,Cereal,117168.0,182401.88,1.557,0.614,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2025,Kharif,Cotton,Cash Crop,98324.0,188475.18,1.917,0.619,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2025,Kharif,Soybean,Oilseed,88856.0,157747.4,1.775,0.624,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2025,Rabi,Gram,Pulse,73335.0,62309.46,0.85,0.409,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2025,Rabi,Jowar,Cereal,116596.0,77309.58,0.663,0.385,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2025,Rabi,Wheat,Cereal,56179.0,49191.8,0.876,0.406,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2025,Zaid,Groundnut,Oilseed,22554.0,34767.98,1.542,0.46,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2015,Kharif,Bajra,Cereal,117580.0,221129.75,1.881,0.661,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2015,Kharif,Cotton,Cash Crop,114422.0,240377.77,2.101,0.676,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2015,Kharif,Soybean,Oilseed,110383.0,263008.23,2.383,0.665,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2015,Rabi,Gram,Pulse,90994.0,106908.11,1.175,0.405,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2015,Rabi,Jowar,Cereal,127010.0,135747.88,1.069,0.406,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2015,Rabi,Wheat,Cereal,62191.0,110462.96,1.776,0.384,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2015,Zaid,Groundnut,Oilseed,22797.0,24157.11,1.06,0.373,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2016,Kharif,Bajra,Cereal,126053.0,258137.3,2.048,0.72,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2016,Kharif,Cotton,Cash Crop,115694.0,249399.41,2.156,0.697,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2016,Kharif,Soybean,Oilseed,104648.0,246631.39,2.357,0.744,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2016,Rabi,Gram,Pulse,75594.0,49182.2,0.651,0.39,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2016,Rabi,Jowar,Cereal,125720.0,91404.11,0.727,0.374,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2016,Rabi,Wheat,Cereal,62999.0,69436.84,1.102,0.392,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2016,Zaid,Groundnut,Oilseed,22619.0,26840.07,1.187,0.384,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2017,Kharif,Bajra,Cereal,133551.0,261086.08,1.955,0.694,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2017,Kharif,Cotton,Cash Crop,109114.0,259501.28,2.378,0.72,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2017,Kharif,Soybean,Oilseed,107142.0,283752.29,2.648,0.766,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2017,Rabi,Gram,Pulse,77597.0,66833.11,0.861,0.409,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2017,Rabi,Jowar,Cereal,126812.0,123906.14,0.977,0.437,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2017,Rabi,Wheat,Cereal,64415.0,91304.8,1.417,0.398,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2017,Zaid,Groundnut,Oilseed,19593.0,20958.23,1.07,0.38,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2018,Kharif,Bajra,Cereal,129422.0,225739.28,1.744,0.658,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2018,Kharif,Cotton,Cash Crop,120508.0,242665.96,2.014,0.711,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2018,Kharif,Soybean,Oilseed,106787.0,247855.11,2.321,0.662,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2018,Rabi,Gram,Pulse,77140.0,53322.89,0.691,0.403,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2018,Rabi,Jowar,Cereal,122896.0,79185.19,0.644,0.351,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2018,Rabi,Wheat,Cereal,64237.0,61727.67,0.961,0.35,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2018,Zaid,Groundnut,Oilseed,22791.0,20176.79,0.885,0.411,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2019,Kharif,Bajra,Cereal,131595.0,258385.5,1.963,0.744,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2019,Kharif,Cotton,Cash Crop,120015.0,294974.95,2.458,0.714,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2019,Kharif,Soybean,Oilseed,102861.0,260429.52,2.532,0.712,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2019,Rabi,Gram,Pulse,77273.0,83427.23,1.08,0.495,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2019,Rabi,Jowar,Cereal,125936.0,146682.72,1.165,0.499,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2019,Rabi,Wheat,Cereal,63516.0,100665.58,1.585,0.447,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2019,Zaid,Groundnut,Oilseed,20997.0,19776.54,0.942,0.347,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2020,Kharif,Bajra,Cereal,129308.0,247861.39,1.917,0.75,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2020,Kharif,Cotton,Cash Crop,123794.0,303773.74,2.454,0.737,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2020,Kharif,Soybean,Oilseed,110183.0,289184.21,2.625,0.718,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2020,Rabi,Gram,Pulse,80615.0,70679.74,0.877,0.479,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2020,Rabi,Jowar,Cereal,135787.0,129275.03,0.952,0.404,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2020,Rabi,Wheat,Cereal,64940.0,109637.63,1.688,0.413,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2020,Zaid,Groundnut,Oilseed,22619.0,22277.83,0.985,0.4,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2021,Kharif,Bajra,Cereal,132636.0,278838.73,2.102,0.716,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2021,Kharif,Cotton,Cash Crop,123206.0,288184.4,2.339,0.693,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2021,Kharif,Soybean,Oilseed,105034.0,256897.25,2.446,0.726,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2021,Rabi,Gram,Pulse,89807.0,126284.63,1.406,0.54,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2021,Rabi,Jowar,Cereal,148745.0,207831.98,1.397,0.49,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2021,Rabi,Wheat,Cereal,73664.0,167021.21,2.267,0.515,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2021,Zaid,Groundnut,Oilseed,24682.0,44238.22,1.792,0.556,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2022,Kharif,Bajra,Cereal,121865.0,234567.49,1.925,0.752,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2022,Kharif,Cotton,Cash Crop,118655.0,270570.05,2.28,0.679,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2022,Kharif,Soybean,Oilseed,106044.0,263412.27,2.484,0.759,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2022,Rabi,Gram,Pulse,77063.0,68938.3,0.895,0.452,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2022,Rabi,Jowar,Cereal,122233.0,113808.09,0.931,0.453,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2022,Rabi,Wheat,Cereal,61820.0,86919.84,1.406,0.38,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2022,Zaid,Groundnut,Oilseed,22953.0,23666.26,1.031,0.402,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2023,Kharif,Bajra,Cereal,130346.0,250295.82,1.92,0.705,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2023,Kharif,Cotton,Cash Crop,120358.0,265412.89,2.205,0.678,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2023,Kharif,Soybean,Oilseed,106395.0,251029.48,2.359,0.667,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2023,Rabi,Gram,Pulse,84689.0,88178.84,1.041,0.434,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2023,Rabi,Jowar,Cereal,128447.0,125448.03,0.977,0.387,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2023,Rabi,Wheat,Cereal,67886.0,106993.8,1.576,0.372,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2023,Zaid,Groundnut,Oilseed,24066.0,27584.75,1.146,0.431,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2024,Kharif,Bajra,Cereal,126140.0,250126.63,1.983,0.681,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2024,Kharif,Cotton,Cash Crop,110697.0,276660.83,2.499,0.738,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2024,Kharif,Soybean,Oilseed,103268.0,252148.49,2.442,0.72,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2024,Rabi,Gram,Pulse,73228.0,56504.52,0.772,0.414,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2024,Rabi,Jowar,Cereal,133657.0,106535.34,0.797,0.437,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2024,Rabi,Wheat,Cereal,65951.0,77770.9,1.179,0.422,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2024,Zaid,Groundnut,Oilseed,22563.0,24512.56,1.086,0.359,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2025,Kharif,Bajra,Cereal,132958.0,264409.9,1.989,0.727,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2025,Kharif,Cotton,Cash Crop,118409.0,297820.05,2.515,0.727,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2025,Kharif,Soybean,Oilseed,110836.0,291182.93,2.627,0.744,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2025,Rabi,Gram,Pulse,76899.0,49860.69,0.648,0.438,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2025,Rabi,Jowar,Cereal,140573.0,115898.72,0.824,0.407,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2025,Rabi,Wheat,Cereal,63114.0,74702.97,1.184,0.461,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Nashik,Maharashtra,2025,Zaid,Groundnut,Oilseed,25850.0,48385.18,1.872,0.506,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2015,Kharif,Bajra,Cereal,139757.0,257642.83,1.844,0.64,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2015,Kharif,Cotton,Cash Crop,120528.0,243915.33,2.024,0.679,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2015,Kharif,Soybean,Oilseed,103147.0,213701.01,2.072,0.612,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2015,Rabi,Gram,Pulse,95623.0,117228.09,1.226,0.448,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2015,Rabi,Jowar,Cereal,146950.0,189042.55,1.286,0.458,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2015,Rabi,Wheat,Cereal,72519.0,143993.77,1.986,0.473,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2015,Zaid,Groundnut,Oilseed,25194.0,43837.62,1.74,0.437,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2016,Kharif,Bajra,Cereal,126159.0,264165.35,2.094,0.685,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2016,Kharif,Cotton,Cash Crop,120611.0,293124.9,2.43,0.721,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2016,Kharif,Soybean,Oilseed,106962.0,267174.86,2.498,0.719,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2016,Rabi,Gram,Pulse,81940.0,46277.17,0.565,0.355,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2016,Rabi,Jowar,Cereal,129830.0,104568.32,0.805,0.397,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2016,Rabi,Wheat,Cereal,62885.0,62433.62,0.993,0.427,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2016,Zaid,Groundnut,Oilseed,21232.0,17692.79,0.833,0.385,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2017,Kharif,Bajra,Cereal,132579.0,267840.32,2.02,0.72,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2017,Kharif,Cotton,Cash Crop,119423.0,277585.98,2.324,0.67,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2017,Kharif,Soybean,Oilseed,117398.0,290488.28,2.474,0.635,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2017,Rabi,Gram,Pulse,75720.0,58458.54,0.772,0.476,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2017,Rabi,Jowar,Cereal,136136.0,136457.68,1.002,0.431,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2017,Rabi,Wheat,Cereal,67400.0,91938.35,1.364,0.447,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2017,Zaid,Groundnut,Oilseed,24712.0,25464.11,1.03,0.4,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2018,Kharif,Bajra,Cereal,128547.0,272439.71,2.119,0.688,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2018,Kharif,Cotton,Cash Crop,120993.0,266224.96,2.2,0.658,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2018,Kharif,Soybean,Oilseed,108178.0,273989.44,2.533,0.671,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2018,Rabi,Gram,Pulse,80025.0,59371.98,0.742,0.371,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2018,Rabi,Jowar,Cereal,131432.0,123210.86,0.937,0.372,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2018,Rabi,Wheat,Cereal,62756.0,69639.24,1.11,0.437,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2018,Zaid,Groundnut,Oilseed,22536.0,18645.22,0.827,0.347,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2019,Kharif,Bajra,Cereal,133025.0,281027.63,2.113,0.728,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2019,Kharif,Cotton,Cash Crop,118592.0,301594.12,2.543,0.719,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2019,Kharif,Soybean,Oilseed,110495.0,269854.37,2.442,0.717,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2019,Rabi,Gram,Pulse,78654.0,82865.64,1.054,0.473,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2019,Rabi,Jowar,Cereal,131754.0,139585.09,1.059,0.453,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2019,Rabi,Wheat,Cereal,66103.0,108659.77,1.644,0.424,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2019,Zaid,Groundnut,Oilseed,22338.0,18786.16,0.841,0.367,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2020,Kharif,Bajra,Cereal,131589.0,277488.48,2.109,0.687,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2020,Kharif,Cotton,Cash Crop,112503.0,272411.32,2.421,0.7,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2020,Kharif,Soybean,Oilseed,108405.0,285225.09,2.631,0.707,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2020,Rabi,Gram,Pulse,80773.0,71340.09,0.883,0.488,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2020,Rabi,Jowar,Cereal,131812.0,155911.55,1.183,0.528,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2020,Rabi,Wheat,Cereal,61169.0,90157.56,1.474,0.501,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2020,Zaid,Groundnut,Oilseed,22633.0,23328.35,1.031,0.428,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2021,Kharif,Bajra,Cereal,122257.0,280029.6,2.29,0.732,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2021,Kharif,Cotton,Cash Crop,116662.0,277680.59,2.38,0.694,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2021,Kharif,Soybean,Oilseed,102725.0,281693.47,2.742,0.732,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2021,Rabi,Gram,Pulse,94394.0,126389.21,1.339,0.546,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2021,Rabi,Jowar,Cereal,144255.0,231437.29,1.604,0.579,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2021,Rabi,Wheat,Cereal,76655.0,198631.46,2.591,0.554,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2021,Zaid,Groundnut,Oilseed,25480.0,45558.77,1.788,0.502,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2022,Kharif,Bajra,Cereal,126378.0,266733.84,2.111,0.674,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2022,Kharif,Cotton,Cash Crop,120056.0,289959.86,2.415,0.677,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2022,Kharif,Soybean,Oilseed,108596.0,263888.9,2.43,0.723,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2022,Rabi,Gram,Pulse,75385.0,59684.38,0.792,0.481,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2022,Rabi,Jowar,Cereal,128470.0,135708.87,1.056,0.454,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2022,Rabi,Wheat,Cereal,61839.0,91793.57,1.484,0.47,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2022,Zaid,Groundnut,Oilseed,20646.0,19392.92,0.939,0.41,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2023,Kharif,Bajra,Cereal,128915.0,253996.38,1.97,0.639,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2023,Kharif,Cotton,Cash Crop,121560.0,263065.84,2.164,0.683,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2023,Kharif,Soybean,Oilseed,106016.0,281704.81,2.657,0.728,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2023,Rabi,Gram,Pulse,75531.0,83561.34,1.106,0.463,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2023,Rabi,Jowar,Cereal,142383.0,141484.57,0.994,0.476,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2023,Rabi,Wheat,Cereal,65473.0,114538.76,1.749,0.509,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2023,Zaid,Groundnut,Oilseed,25900.0,33017.82,1.275,0.4,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2024,Kharif,Bajra,Cereal,126074.0,268709.34,2.131,0.734,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2024,Kharif,Cotton,Cash Crop,117538.0,293692.89,2.499,0.724,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2024,Kharif,Soybean,Oilseed,103202.0,280263.92,2.716,0.715,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2024,Rabi,Gram,Pulse,75772.0,64752.87,0.855,0.403,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2024,Rabi,Jowar,Cereal,126896.0,112346.44,0.885,0.4,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2024,Rabi,Wheat,Cereal,59168.0,80726.42,1.364,0.432,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2024,Zaid,Groundnut,Oilseed,25501.0,41553.78,1.629,0.353,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2025,Kharif,Bajra,Cereal,132360.0,316423.1,2.391,0.749,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2025,Kharif,Cotton,Cash Crop,122616.0,301984.23,2.463,0.75,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2025,Kharif,Soybean,Oilseed,111015.0,282441.8,2.544,0.722,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2025,Rabi,Gram,Pulse,76854.0,62866.19,0.818,0.481,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2025,Rabi,Jowar,Cereal,130278.0,136468.01,1.048,0.457,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2025,Rabi,Wheat,Cereal,66808.0,93505.92,1.4,0.429,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Pune,Maharashtra,2025,Zaid,Groundnut,Oilseed,28164.0,49228.37,1.748,0.496,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2015,Kharif,Bajra,Cereal,130598.0,251117.69,1.923,0.613,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2015,Kharif,Cotton,Cash Crop,122337.0,290310.02,2.373,0.666,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2015,Kharif,Soybean,Oilseed,108440.0,255963.05,2.36,0.615,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2015,Rabi,Gram,Pulse,85640.0,86394.93,1.009,0.409,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2015,Rabi,Jowar,Cereal,151517.0,155453.5,1.026,0.384,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2015,Rabi,Wheat,Cereal,71258.0,92435.63,1.297,0.379,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2015,Zaid,Groundnut,Oilseed,24860.0,30698.05,1.235,0.415,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2016,Kharif,Bajra,Cereal,130056.0,279990.97,2.153,0.737,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2016,Kharif,Cotton,Cash Crop,112932.0,291843.81,2.584,0.717,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2016,Kharif,Soybean,Oilseed,105175.0,268850.86,2.556,0.714,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2016,Rabi,Gram,Pulse,80863.0,56741.7,0.702,0.353,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2016,Rabi,Jowar,Cereal,146450.0,95605.63,0.653,0.343,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2016,Rabi,Wheat,Cereal,63174.0,64273.35,1.017,0.386,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2016,Zaid,Groundnut,Oilseed,23993.0,22086.39,0.921,0.378,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2017,Kharif,Bajra,Cereal,140297.0,280276.2,1.998,0.683,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2017,Kharif,Cotton,Cash Crop,114877.0,276799.66,2.41,0.753,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2017,Kharif,Soybean,Oilseed,115084.0,317192.74,2.756,0.727,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2017,Rabi,Gram,Pulse,76526.0,51598.1,0.674,0.399,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2017,Rabi,Jowar,Cereal,147820.0,126423.36,0.855,0.401,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2017,Rabi,Wheat,Cereal,63636.0,65332.77,1.027,0.411,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2017,Zaid,Groundnut,Oilseed,26668.0,43374.44,1.626,0.454,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2018,Kharif,Bajra,Cereal,138443.0,312092.31,2.254,0.718,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2018,Kharif,Cotton,Cash Crop,125044.0,311224.51,2.489,0.725,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2018,Kharif,Soybean,Oilseed,114384.0,307277.74,2.686,0.684,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2018,Rabi,Gram,Pulse,87224.0,67385.49,0.773,0.422,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2018,Rabi,Jowar,Cereal,136587.0,113673.68,0.832,0.341,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2018,Rabi,Wheat,Cereal,72770.0,88385.49,1.215,0.351,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2018,Zaid,Groundnut,Oilseed,23462.0,29136.68,1.242,0.381,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2019,Kharif,Bajra,Cereal,144324.0,314683.23,2.18,0.719,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2019,Kharif,Cotton,Cash Crop,124619.0,309991.52,2.488,0.743,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2019,Kharif,Soybean,Oilseed,106265.0,284283.01,2.675,0.73,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2019,Rabi,Gram,Pulse,75013.0,64879.01,0.865,0.442,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2019,Rabi,Jowar,Cereal,131998.0,119089.72,0.902,0.429,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2019,Rabi,Wheat,Cereal,63325.0,75536.77,1.193,0.421,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2019,Zaid,Groundnut,Oilseed,24572.0,22155.69,0.902,0.345,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2020,Kharif,Bajra,Cereal,137148.0,315132.01,2.298,0.716,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2020,Kharif,Cotton,Cash Crop,122859.0,329321.41,2.68,0.775,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2020,Kharif,Soybean,Oilseed,108178.0,300496.31,2.778,0.769,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2020,Rabi,Gram,Pulse,81520.0,64161.62,0.787,0.439,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2020,Rabi,Jowar,Cereal,138399.0,124064.53,0.896,0.419,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2020,Rabi,Wheat,Cereal,67189.0,87251.2,1.299,0.444,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2020,Zaid,Groundnut,Oilseed,25320.0,33437.64,1.321,0.375,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2021,Kharif,Bajra,Cereal,125808.0,260576.31,2.071,0.712,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2021,Kharif,Cotton,Cash Crop,122926.0,316933.68,2.578,0.742,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2021,Kharif,Soybean,Oilseed,117720.0,320711.66,2.724,0.712,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2021,Rabi,Gram,Pulse,94945.0,117901.81,1.242,0.514,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2021,Rabi,Jowar,Cereal,163250.0,209569.84,1.284,0.561,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2021,Rabi,Wheat,Cereal,74669.0,170676.5,2.286,0.552,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2021,Zaid,Groundnut,Oilseed,27867.0,55125.24,1.978,0.522,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2022,Kharif,Bajra,Cereal,137078.0,298933.29,2.181,0.713,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2022,Kharif,Cotton,Cash Crop,120202.0,305405.07,2.541,0.795,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2022,Kharif,Soybean,Oilseed,119041.0,315271.33,2.648,0.763,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2022,Rabi,Gram,Pulse,81621.0,67246.33,0.824,0.438,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2022,Rabi,Jowar,Cereal,133578.0,111851.3,0.837,0.462,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2022,Rabi,Wheat,Cereal,67082.0,85308.77,1.272,0.459,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2022,Zaid,Groundnut,Oilseed,24440.0,38036.44,1.556,0.363,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2023,Kharif,Bajra,Cereal,128437.0,280024.5,2.18,0.68,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2023,Kharif,Cotton,Cash Crop,123254.0,287835.97,2.335,0.687,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2023,Kharif,Soybean,Oilseed,112062.0,286446.56,2.556,0.661,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2023,Rabi,Gram,Pulse,83968.0,76593.64,0.912,0.423,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2023,Rabi,Jowar,Cereal,147481.0,136520.35,0.926,0.427,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2023,Rabi,Wheat,Cereal,62924.0,75926.1,1.207,0.416,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2023,Zaid,Groundnut,Oilseed,26209.0,37350.17,1.425,0.397,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2024,Kharif,Bajra,Cereal,133046.0,309875.34,2.329,0.736,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2024,Kharif,Cotton,Cash Crop,119621.0,283320.84,2.368,0.667,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2024,Kharif,Soybean,Oilseed,107140.0,278908.35,2.603,0.701,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2024,Rabi,Gram,Pulse,75804.0,62320.78,0.822,0.397,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2024,Rabi,Jowar,Cereal,138731.0,115045.59,0.829,0.403,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2024,Rabi,Wheat,Cereal,64975.0,81330.82,1.252,0.407,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2024,Zaid,Groundnut,Oilseed,26754.0,45299.76,1.693,0.441,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2025,Kharif,Bajra,Cereal,135582.0,297604.32,2.195,0.749,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2025,Kharif,Cotton,Cash Crop,125304.0,321489.46,2.566,0.727,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2025,Kharif,Soybean,Oilseed,120323.0,333935.88,2.775,0.794,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2025,Rabi,Gram,Pulse,80701.0,52733.85,0.653,0.452,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2025,Rabi,Jowar,Cereal,145336.0,123960.55,0.853,0.43,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2025,Rabi,Wheat,Cereal,68881.0,93854.95,1.363,0.442,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Satara,Maharashtra,2025,Zaid,Groundnut,Oilseed,27618.0,51500.59,1.865,0.473,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2015,Kharif,Bajra,Cereal,98155.0,116325.66,1.185,0.521,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2015,Kharif,Cotton,Cash Crop,91440.0,114545.6,1.253,0.497,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2015,Kharif,Soybean,Oilseed,77921.0,106545.91,1.367,0.49,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2015,Rabi,Gram,Pulse,67945.0,42191.82,0.621,0.422,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2015,Rabi,Jowar,Cereal,114039.0,79460.88,0.697,0.439,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2015,Rabi,Wheat,Cereal,55857.0,45850.86,0.821,0.366,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2015,Zaid,Groundnut,Oilseed,20761.0,28416.78,1.369,0.426,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2016,Kharif,Bajra,Cereal,99912.0,108326.96,1.084,0.611,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2016,Kharif,Cotton,Cash Crop,89139.0,148469.36,1.666,0.598,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2016,Kharif,Soybean,Oilseed,74045.0,129709.99,1.752,0.572,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2016,Rabi,Gram,Pulse,61198.0,33889.74,0.554,0.433,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2016,Rabi,Jowar,Cereal,106758.0,78331.26,0.734,0.374,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2016,Rabi,Wheat,Cereal,53789.0,40732.37,0.757,0.446,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2016,Zaid,Groundnut,Oilseed,18225.0,13045.19,0.716,0.33,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2017,Kharif,Bajra,Cereal,106529.0,147083.09,1.381,0.599,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2017,Kharif,Cotton,Cash Crop,91062.0,152292.84,1.672,0.597,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2017,Kharif,Soybean,Oilseed,87914.0,145315.18,1.653,0.58,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2017,Rabi,Gram,Pulse,65927.0,39963.44,0.606,0.367,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2017,Rabi,Jowar,Cereal,106760.0,80845.22,0.757,0.378,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2017,Rabi,Wheat,Cereal,53783.0,48622.82,0.904,0.368,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2017,Zaid,Groundnut,Oilseed,17879.0,13166.39,0.736,0.337,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2018,Kharif,Bajra,Cereal,107270.0,155320.66,1.448,0.561,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2018,Kharif,Cotton,Cash Crop,90020.0,120677.07,1.341,0.555,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2018,Kharif,Soybean,Oilseed,78198.0,107030.52,1.369,0.527,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2018,Rabi,Gram,Pulse,64526.0,38255.48,0.593,0.372,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2018,Rabi,Jowar,Cereal,110446.0,67539.64,0.612,0.4,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2018,Rabi,Wheat,Cereal,51371.0,37016.43,0.721,0.399,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2018,Zaid,Groundnut,Oilseed,20012.0,22688.88,1.134,0.383,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2019,Kharif,Bajra,Cereal,100330.0,135301.01,1.349,0.631,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2019,Kharif,Cotton,Cash Crop,95371.0,143885.49,1.509,0.565,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2019,Kharif,Soybean,Oilseed,81170.0,140218.3,1.727,0.604,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2019,Rabi,Gram,Pulse,62851.0,26890.94,0.428,0.446,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2019,Rabi,Jowar,Cereal,111882.0,74511.83,0.666,0.423,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2019,Rabi,Wheat,Cereal,53693.0,50901.52,0.948,0.437,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2019,Zaid,Groundnut,Oilseed,18952.0,11136.15,0.588,0.258,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2020,Kharif,Bajra,Cereal,104841.0,165589.23,1.579,0.634,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2020,Kharif,Cotton,Cash Crop,95615.0,174215.62,1.822,0.646,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2020,Kharif,Soybean,Oilseed,89023.0,174648.9,1.962,0.672,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2020,Rabi,Gram,Pulse,62988.0,41416.04,0.658,0.448,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2020,Rabi,Jowar,Cereal,105165.0,92628.06,0.881,0.485,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2020,Rabi,Wheat,Cereal,53341.0,64435.45,1.208,0.487,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2020,Zaid,Groundnut,Oilseed,19834.0,13709.95,0.691,0.354,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2021,Kharif,Bajra,Cereal,112844.0,149219.91,1.322,0.676,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2021,Kharif,Cotton,Cash Crop,94614.0,161043.66,1.702,0.609,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2021,Kharif,Soybean,Oilseed,84769.0,149326.82,1.762,0.568,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2021,Rabi,Gram,Pulse,69420.0,55380.64,0.798,0.479,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2021,Rabi,Jowar,Cereal,122336.0,118154.76,0.966,0.487,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2021,Rabi,Wheat,Cereal,53720.0,78605.76,1.463,0.458,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2021,Zaid,Groundnut,Oilseed,21954.0,31529.76,1.436,0.514,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2022,Kharif,Bajra,Cereal,112232.0,169246.57,1.508,0.605,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2022,Kharif,Cotton,Cash Crop,101285.0,166855.57,1.647,0.698,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2022,Kharif,Soybean,Oilseed,80714.0,146398.64,1.814,0.596,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2022,Rabi,Gram,Pulse,65019.0,29682.94,0.457,0.398,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2022,Rabi,Jowar,Cereal,109860.0,72606.73,0.661,0.438,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2022,Rabi,Wheat,Cereal,51319.0,47265.26,0.921,0.433,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2022,Zaid,Groundnut,Oilseed,21276.0,27592.85,1.297,0.425,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2023,Kharif,Bajra,Cereal,104015.0,158507.3,1.524,0.59,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2023,Kharif,Cotton,Cash Crop,94209.0,147129.98,1.562,0.564,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2023,Kharif,Soybean,Oilseed,78766.0,117744.41,1.495,0.556,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2023,Rabi,Gram,Pulse,69911.0,62898.32,0.9,0.415,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2023,Rabi,Jowar,Cereal,116866.0,106402.59,0.91,0.446,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2023,Rabi,Wheat,Cereal,51674.0,62476.81,1.209,0.397,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2023,Zaid,Groundnut,Oilseed,19680.0,24983.96,1.27,0.456,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2024,Kharif,Bajra,Cereal,108362.0,162374.18,1.498,0.673,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2024,Kharif,Cotton,Cash Crop,97665.0,172677.21,1.768,0.62,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2024,Kharif,Soybean,Oilseed,87765.0,164435.09,1.874,0.639,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2024,Rabi,Gram,Pulse,60547.0,19375.04,0.32,0.407,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2024,Rabi,Jowar,Cereal,106769.0,59548.01,0.558,0.394,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2024,Rabi,Wheat,Cereal,52018.0,45322.44,0.871,0.406,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2024,Zaid,Groundnut,Oilseed,21788.0,23419.54,1.075,0.385,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2025,Kharif,Bajra,Cereal,106969.0,162701.55,1.521,0.645,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2025,Kharif,Cotton,Cash Crop,88617.0,136717.09,1.543,0.687,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2025,Kharif,Soybean,Oilseed,86091.0,172617.19,2.005,0.635,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2025,Rabi,Gram,Pulse,65997.0,39777.55,0.603,0.445,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2025,Rabi,Jowar,Cereal,111257.0,73813.71,0.663,0.405,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2025,Rabi,Wheat,Cereal,54753.0,46884.28,0.856,0.43,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Solapur,Maharashtra,2025,Zaid,Groundnut,Oilseed,22904.0,30732.2,1.342,0.474,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True

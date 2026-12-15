@@ -1,0 +1,16 @@
+District,State,Year,Season,Crop_Name,Crop_Category,Cultivated_Area_ha,Production_tonnes,Crop_Yield_ton_ha,Synthetic_NDVI_Proxy,Data_Source,Is_Synthetic
+Ahilyanagar,Maharashtra,2015,Kharif,Bajra,Cereal,105041.0,134529.27,1.281,0.586,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2015,Kharif,Cotton,Cash Crop,97293.0,149907.57,1.541,0.545,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2015,Kharif,Soybean,Oilseed,90071.0,138968.92,1.543,0.545,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2015,Rabi,Gram,Pulse,72101.0,74358.45,1.031,0.423,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2015,Rabi,Jowar,Cereal,130584.0,151231.41,1.158,0.416,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2015,Rabi,Wheat,Cereal,61553.0,100493.02,1.633,0.43,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2015,Zaid,Groundnut,Oilseed,21431.0,28616.94,1.335,0.439,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2016,Kharif,Bajra,Cereal,116607.0,173733.8,1.49,0.596,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2016,Kharif,Cotton,Cash Crop,101705.0,181821.79,1.788,0.602,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2016,Kharif,Soybean,Oilseed,89128.0,175801.35,1.972,0.571,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2016,Rabi,Gram,Pulse,65793.0,35561.68,0.541,0.382,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2016,Rabi,Jowar,Cereal,113720.0,73168.91,0.643,0.437,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2016,Rabi,Wheat,Cereal,59222.0,57697.5,0.974,0.362,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2016,Zaid,Groundnut,Oilseed,20661.0,17409.35,0.843,0.362,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True
+Ahilyanagar,Maharashtra,2017,Kharif,Bajra,Cereal,115286.0,184722.61,1.602,0.613,Synthetic_Agronomic_Model_Linked_To_NASA_POWER,True

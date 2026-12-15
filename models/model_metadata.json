@@ -1,0 +1,53 @@
+{
+  "generated_utc": "2026-12-15T19:07:49.025687+00:00",
+  "classification": {
+    "artifact": "models/drought_classifier.joblib",
+    "selected_model": "Gradient Boosting",
+    "selection_justification": "Gradient Boosting achieved the highest chronological validation (2023) Macro-F1 (0.7724) with High-severity recall (0.8824) and strong unseen test generalization (Test Accuracy=0.775, Test Macro-F1=0.7729).",
+    "target": "Drought_Severity_Label",
+    "input_features": [
+      "Month",
+      "Rainfall_mm",
+      "Temperature_C",
+      "Temp_Max_C",
+      "Temp_Min_C",
+      "Humidity_pct",
+      "Soil_Moisture_pct",
+      "Solar_Radiation_MJ_m2_day",
+      "Diurnal_Temp_Range_C",
+      "District",
+      "Season"
+    ],
+    "excluded_leakage_columns": [
+      "Drought_Index",
+      "Drought_Severity_Code",
+      "Rainfall_Anomaly_pct"
+    ],
+    "split_strategy": {
+      "train": "2015-2022 (n=480)",
+      "validation": "2023 (n=60)",
+      "test": "2024-2025 (n=120)",
+      "group_cv": "5-fold GroupKFold by District on training split"
+    },
+    "is_synthetic_target": false
+  },
+  "regression": {
+    "artifact": "models/yield_regressor.joblib",
+    "selected_model": "Polynomial (Deg-2 Ridge)",
+    "selection_criterion": "Lowest chronological Validation (2023) RMSE",
+    "target": "Crop_Yield_ton_ha",
+    "excluded_leakage_columns": [
+      "Production_tonnes",
+      "Cultivated_Area_ha",
+      "Mean_Drought_Index",
+      "High_Drought_Months"
+    ],
+    "split_strategy": {
+      "train_years": "2015-2022 (n=280)",
+      "validation_year": "2023 (n=35)",
+      "test_years": "2024-2025 (n=70)"
+    },
+    "is_synthetic_target": true,
+    "disclaimer": "Crop yield targets come from the separately labelled synthetic agronomic demonstration dataset; real-world yield accuracy is not claimed."
+  }
+}
