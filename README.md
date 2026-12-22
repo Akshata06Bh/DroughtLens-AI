@@ -77,10 +77,47 @@ npm.cmd install
 npm.cmd run dev
 ```
 
-Dashboard: http://localhost:5173
+### 4. Start Backend
+
+Run the following command from the project root:
+
+```bash
+uvicorn backend.app.main:app --host 0.0.0.0 --port 8000 --reload
+```
+
+Local API Documentation: http://localhost:8000/docs
+
+### 5. Start Frontend
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Local Dashboard: http://localhost:5173
 
 ---
 
-**Disclaimer:** Academic analytical and decision-support project. Not an officially validated government or IMD drought forecasting system.
+### 6. Live Deployment
+
+The DroughtLens AI application is deployed and accessible online.
+
+- **Live Dashboard:** https://droughtlens-ai-frontend.onrender.com/
+- **Backend API:** https://droughtlens-ai-backend.onrender.com/
+- **API Documentation:** https://droughtlens-ai-backend.onrender.com/docs
+- **Backend Health Check:** https://droughtlens-ai-backend.onrender.com/api/v1/health
+
+**Deployment Platform:** Render
+
+- Frontend: Render Static Site
+- Backend: Render Web Service
+- Database: SQLite
+
+---
+
+**Disclaimer:** This is an academic analytical and decision-support project. It is not an officially validated government or IMD drought forecasting system.
 
 **DroughtLens AI — From Climate Data to Explainable Risk Insights.**
