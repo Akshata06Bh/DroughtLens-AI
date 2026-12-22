@@ -1,62 +1,86 @@
 # DroughtLens AI
 
-### End-to-End Climate Risk Prediction, Agricultural Vulnerability & Data Science Intelligence Platform
+### AI-Powered Climate Analytics & Agricultural Drought Risk Assessment Platform
 
-**Geographical Scope:** Maharashtra, India (Pune, Solapur, Ahilyanagar, Nashik, Satara)  
-**Study Period:** 2015–2025  
-**Disclaimer:** *DroughtLens AI is an academic analytical and decision-support platform demonstrating all six units of the Data Science curriculum. It is NOT an officially validated government or IMD drought forecasting system.*
+**Region:** Maharashtra, India — Pune, Solapur, Ahilyanagar, Nashik & Satara  
+**Study Period:** 2015–2025
 
----
+DroughtLens AI is an end-to-end data science platform that combines climate data engineering, statistical analytics, machine learning, and explainable AI to analyze drought-related patterns and agricultural vulnerability across selected districts of Maharashtra.
 
-## Key Capabilities
+## Key Features
 
-1. **Multi-Granularity Data Engineering:**
-   - **Real Monthly Climate Data (`660` records):** Collected from the **NASA POWER Agroclimatology (`AG`) Monthly API** (`PRECTOTCORR`, `T2M`, `T2M_MAX`, `T2M_MIN`, `RH2M`, `GWETROOT`, `ALLSKY_SFC_SW_DWN`) for 5 districts × 11 years × 12 months.
-   - **Separately Labelled Synthetic Agronomic Yield Layer (`385` seasonal records):** `District × Year × Season × Crop_Name` (`Is_Synthetic = True`), linked to seasonal climate summaries without duplicating seasonal yield onto monthly rows.
-2. **Unit 1 & 2 — SQLite Data Warehouse & OLAP:**
-   - Three-tier architecture (`database/warehouse.db`), Star Schema, Snowflake Schema demonstration, Fact Constellation (`Fact_Climate` + `Fact_Crop_Yield` sharing `Dim_Region` & `Dim_Season_Time`), Educational Data Mart views, and idempotent ETL (`ETL_Log`).
-   - All 5 OLAP operations (**Roll-up, Drill-down, Slice, Dice, Pivot**) with aggregation guards blocking invalid `SUM()` on rates/temperatures.
-3. **Unit 3 — Inferential Hypothesis Testing:**
-   - Z-test, One-sample/Welch/Paired T-tests, Chi-square Independence & Goodness-of-Fit, Variance F-test, One-Way ANOVA with Shapiro-Wilk/Levene assumption checks, Kruskal-Wallis fallback, and Holm-Bonferroni correction.
-4. **Unit 4 — Correlation & Regression:**
-   - Pearson $r$, Spearman $\rho$ (tie-corrected), VIF multicollinearity diagnostics, Simple Linear, Multiple Linear, Polynomial (Degree 1/2/3), Logistic Regression (binary drought demo), and Tree/Ensemble benchmarks.
-5. **Unit 5 — Association Rule Mining:**
-   - Apriori, FP-Growth, and vertical TID-set ECLAT benchmarked identically on 660 discretized climate transactions, plus isolated educational demonstrations of DIC, Sampling, Partitioning, Hash-based bucketing, and Multilevel rules.
-6. **Unit 6 — Classification & Scientific ML Validation:**
-   - Manual educational ID3 (Entropy/IG), C4.5 (Gain Ratio), and CART (Weighted Gini) verified in Python alongside a 6-model chronological benchmark (`2015–2022` Train, `2023` Val, `2024–2025` Unseen Test) + District `GroupKFold`, strictly excluding `Drought_Index` to guarantee zero target leakage.
-7. **Explainable AI, RAVI & Scenario Simulator:**
-   - Global permutation importance, CART rules, local perturbation attributions, 6-indicator Regional Agricultural Vulnerability Index (**RAVI**) with weight sensitivity analysis, and What-If Climate Scenario Simulator with out-of-distribution warnings.
-8. **Full-Stack Delivery:** FastAPI REST backend (`/api/v1/*`) + React/TypeScript/Tailwind/Recharts interactive dashboard + executable Jupyter Notebook (`notebooks/DroughtLens_AI_Complete.ipynb`).
+- **Climate Data Integration:** NASA POWER API integration with real daily and monthly climate datasets.
+- **Data Engineering:** Automated data collection, preprocessing, data quality checks, and ETL pipelines.
+- **Data Warehouse:** SQLite warehouse with dimensional modeling and multidimensional OLAP analytics.
+- **Exploratory Data Analysis:** Climate trends, rainfall distribution, temperature patterns, and district-level comparisons.
+- **Statistical Analytics:** Hypothesis testing, correlation, regression, and association rule mining.
+- **Machine Learning:** Multiple classification models, model benchmarking, and chronological validation.
+- **Explainable AI:** Feature importance, decision-tree rules, and local prediction explanations.
+- **Agricultural Vulnerability:** Regional Agricultural Vulnerability Index (RAVI) with sensitivity analysis.
+- **Climate Scenario Simulator:** Interactive what-if analysis with out-of-distribution warnings.
+- **Interactive Dashboard:** Daily and monthly climate analytics, visualizations, and model insights.
 
----
+## Technology Stack
 
-## Windows Installation & Execution Commands
+- **Languages:** Python, SQL, TypeScript
+- **Data Analysis:** Pandas, NumPy, SciPy, Statsmodels
+- **Machine Learning:** Scikit-learn
+- **Visualization:** Matplotlib, Seaborn, Recharts
+- **Database:** SQLite
+- **Backend:** FastAPI, Uvicorn
+- **Frontend:** React, TypeScript, Tailwind CSS, Vite
+- **Data Source:** NASA POWER Agroclimatology API
 
-### 1. Python Environment & Pipeline
+## Project Architecture
+
+`NASA POWER API → Data Collection → Preprocessing → ETL Pipeline → SQLite Data Warehouse → Analytics & ML → FastAPI → React Dashboard`
+
+## Installation & Execution
+
+### 1. Setup Environment
+
 ```powershell
 cd DroughtLens_AI
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+```
+
+### 2. Run Data Pipeline
+
+```powershell
 python scripts\verify_env.py
 python run_pipeline.py
 ```
 
-### 2. Run Complete Test Suite
+### 3. Run Tests
+
 ```powershell
 pytest tests -v
 ```
 
-### 3. Start Backend API (FastAPI)
+### 4. Start Backend
+
 ```powershell
 uvicorn backend.app.main:app --host 0.0.0.0 --port 8000 --reload
 ```
-Swagger Docs: `http://localhost:8000/docs`
 
-### 4. Start Frontend Dashboard (React + Vite)
+API Documentation: http://localhost:8000/docs
+
+### 5. Start Frontend
+
+Open another terminal:
+
 ```powershell
 cd frontend
 npm.cmd install
 npm.cmd run dev
 ```
-Dashboard URL: `http://localhost:5173` (or run `start.bat` to launch both).
+
+Dashboard: http://localhost:5173
+
+---
+
+**Disclaimer:** Academic analytical and decision-support project. Not an officially validated government or IMD drought forecasting system.
+
+**DroughtLens AI — From Climate Data to Explainable Risk Insights.**
