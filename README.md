@@ -97,8 +97,6 @@ npm install
 npm run dev
 ```
 
-Local Dashboard: http://localhost:5173
-
 ---
 
 ### 6. Live Deployment
