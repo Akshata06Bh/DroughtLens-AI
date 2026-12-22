@@ -45,6 +45,8 @@ class WarehouseManager:
 
     def get_table_counts(self) -> Dict[str, int]:
         tables = [
+		"Fact_Daily_Climate",
+		"Fact_Climate",
             "Dim_Region",
             "Dim_Time",
             "Dim_Season_Time",

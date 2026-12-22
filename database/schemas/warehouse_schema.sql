@@ -203,3 +203,33 @@ CREATE TABLE IF NOT EXISTS Warehouse_Metadata (
     Grain_Desc  TEXT    NOT NULL,
     Source_Note TEXT    NOT NULL
 );
+
+-- ----------------------------------------------------------------------------
+-- 6. DAILY CLIMATE FACT TABLE
+-- Grain: District x Observation Date
+-- Source: NASA POWER daily observations
+-- ----------------------------------------------------------------------------
+CREATE TABLE IF NOT EXISTS Fact_Daily_Climate (
+    Daily_Climate_Fact_ID INTEGER PRIMARY KEY AUTOINCREMENT,
+    Region_ID INTEGER NOT NULL,
+    Observation_Date TEXT NOT NULL,
+    Year INTEGER NOT NULL,
+    Month INTEGER NOT NULL,
+    Day INTEGER NOT NULL,
+    DayOfYear INTEGER NOT NULL,
+    Season TEXT NOT NULL,
+    Rainfall_mm REAL NOT NULL,
+    Temperature_C REAL NOT NULL,
+    Temp_Max_C REAL NOT NULL,
+    Temp_Min_C REAL NOT NULL,
+    Humidity_pct REAL NOT NULL,
+    Soil_Moisture_pct REAL NOT NULL,
+    Solar_Radiation_MJ_m2_day REAL NOT NULL,
+    Diurnal_Temp_Range_C REAL NOT NULL,
+    Rainfall_7Day_Sum_mm REAL NOT NULL,
+    Rainfall_30Day_Sum_mm REAL NOT NULL,
+    Data_Source TEXT NOT NULL,
+    Is_Synthetic INTEGER NOT NULL DEFAULT 0,
+    FOREIGN KEY (Region_ID) REFERENCES Dim_Region(Region_ID),
+    UNIQUE (Region_ID, Observation_Date)
+);

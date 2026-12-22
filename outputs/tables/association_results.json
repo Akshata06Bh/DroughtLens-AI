@@ -31,21 +31,21 @@
   "algorithm_comparison": [
     {
       "algorithm": "Apriori",
-      "execution_time_ms": 150.017,
-      "peak_memory_kb": 244.37,
+      "execution_time_ms": 26.918,
+      "peak_memory_kb": 244.35,
       "frequent_itemset_count": 115,
       "rule_count": 360
     },
     {
       "algorithm": "FP-Growth",
-      "execution_time_ms": 439.54,
-      "peak_memory_kb": 216.06,
+      "execution_time_ms": 66.427,
+      "peak_memory_kb": 231.9,
       "frequent_itemset_count": 115,
       "rule_count": 360
     },
     {
       "algorithm": "ECLAT",
-      "execution_time_ms": 38.298,
+      "execution_time_ms": 9.39,
       "peak_memory_kb": 253.11,
       "frequent_itemset_count": 115,
       "rule_count": 360

@@ -784,8 +784,8 @@
     }
   ],
   "insights": [
-    "Ahilyanagar receives the lowest mean monthly rainfall (59.14 mm/month), whereas Satara receives the highest (203.57 mm/month) \u2014 a 3.44x contrast.",
-    "Solapur records the highest share of High-severity drought months (47.73%), consistent with Maharashtra's semi-arid Scarcity Zone.",
-    "Monthly Rainfall shows strong positive skewness (2.2007), reflecting intense June\u2013October Kharif monsoon concentration versus dry Rabi/Zaid months."
+    "Ahilyanagar receives the lowest mean monthly rainfall (59.14 mm/month), whereas Satara receives the highest (203.57 mm/month).",
+    "Solapur records the highest share of High-severity drought months (47.73%).",
+    "Monthly rainfall skewness is 2.2007, showing the distribution's asymmetry."
   ]
 }

@@ -1,6 +1,6 @@
 {
   "project": "DroughtLens AI",
-  "generated_utc": "2026-12-15T19:04:39.837356+00:00",
+  "generated_utc": "2026-12-22T13:41:13.969960+00:00",
   "datasets": {
     "climate_monthly_raw.csv": {
       "grain": "District x Year x Month",

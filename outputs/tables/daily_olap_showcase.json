@@ -1,0 +1,3373 @@
+{
+  "roll_up": {
+    "definition": "Aggregates daily rainfall into District x Year summaries.",
+    "result": {
+      "operation": "roll_up",
+      "fact_table": "Fact_Daily_Climate (NASA POWER Daily)",
+      "dimensions": [
+        "District",
+        "Year"
+      ],
+      "measure": "Rainfall_mm",
+      "unit": "mm",
+      "aggregation": "SUM",
+      "aggregation_note": null,
+      "filters": {
+        "district": null,
+        "year_start": null,
+        "year_end": null,
+        "season": null
+      },
+      "sql_query": "SELECT r.District_Name AS District, f.Year AS Year, ROUND(SUM(f.Rainfall_mm), 3) AS Value, COUNT(*) AS Record_Count FROM Fact_Daily_Climate f JOIN Dim_Region r ON f.Region_ID = r.Region_ID GROUP BY r.District_Name, f.Year ORDER BY r.District_Name, f.Year",
+      "sql_params": [],
+      "row_count": 55,
+      "records": [
+        {
+          "District": "Ahilyanagar",
+          "Year": 2015,
+          "Value": 621.7,
+          "Record_Count": 365
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2016,
+          "Value": 625.52,
+          "Record_Count": 366
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2017,
+          "Value": 712.76,
+          "Record_Count": 365
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2018,
+          "Value": 295.93,
+          "Record_Count": 365
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2019,
+          "Value": 615.04,
+          "Record_Count": 365
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2020,
+          "Value": 1052.99,
+          "Record_Count": 366
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2021,
+          "Value": 754.07,
+          "Record_Count": 365
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2022,
+          "Value": 838.67,
+          "Record_Count": 365
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2023,
+          "Value": 520.08,
+          "Record_Count": 365
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2024,
+          "Value": 1003.63,
+          "Record_Count": 366
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2025,
+          "Value": 765.53,
+          "Record_Count": 365
+        },
+        {
+          "District": "Nashik",
+          "Year": 2015,
+          "Value": 1326.94,
+          "Record_Count": 365
+        },
+        {
+          "District": "Nashik",
+          "Year": 2016,
+          "Value": 2028.56,
+          "Record_Count": 366
+        },
+        {
+          "District": "Nashik",
+          "Year": 2017,
+          "Value": 1900.74,
+          "Record_Count": 365
+        },
+        {
+          "District": "Nashik",
+          "Year": 2018,
+          "Value": 1383.37,
+          "Record_Count": 365
+        },
+        {
+          "District": "Nashik",
+          "Year": 2019,
+          "Value": 2415.26,
+          "Record_Count": 365
+        },
+        {
+          "District": "Nashik",
+          "Year": 2020,
+          "Value": 2112.59,
+          "Record_Count": 366
+        },
+        {
+          "District": "Nashik",
+          "Year": 2021,
+          "Value": 1875.55,
+          "Record_Count": 365
+        },
+        {
+          "District": "Nashik",
+          "Year": 2022,
+          "Value": 2330.61,
+          "Record_Count": 365
+        },
+        {
+          "District": "Nashik",
+          "Year": 2023,
+          "Value": 1496.08,
+          "Record_Count": 365
+        },
+        {
+          "District": "Nashik",
+          "Year": 2024,
+          "Value": 2138.74,
+          "Record_Count": 366
+        },
+        {
+          "District": "Nashik",
+          "Year": 2025,
+          "Value": 2181.29,
+          "Record_Count": 365
+        },
+        {
+          "District": "Pune",
+          "Year": 2015,
+          "Value": 1297.32,
+          "Record_Count": 365
+        },
+        {
+          "District": "Pune",
+          "Year": 2016,
+          "Value": 2256.17,
+          "Record_Count": 366
+        },
+        {
+          "District": "Pune",
+          "Year": 2017,
+          "Value": 2269.6,
+          "Record_Count": 365
+        },
+        {
+          "District": "Pune",
+          "Year": 2018,
+          "Value": 1601.14,
+          "Record_Count": 365
+        },
+        {
+          "District": "Pune",
+          "Year": 2019,
+          "Value": 2747.45,
+          "Record_Count": 365
+        },
+        {
+          "District": "Pune",
+          "Year": 2020,
+          "Value": 2290.4,
+          "Record_Count": 366
+        },
+        {
+          "District": "Pune",
+          "Year": 2021,
+          "Value": 2424.5,
+          "Record_Count": 365
+        },
+        {
+          "District": "Pune",
+          "Year": 2022,
+          "Value": 2223.42,
+          "Record_Count": 365
+        },
+        {
+          "District": "Pune",
+          "Year": 2023,
+          "Value": 1940.73,
+          "Record_Count": 365
+        },
+        {
+          "District": "Pune",
+          "Year": 2024,
+          "Value": 2614.38,
+          "Record_Count": 366
+        },
+        {
+          "District": "Pune",
+          "Year": 2025,
+          "Value": 2603.41,
+          "Record_Count": 365
+        },
+        {
+          "District": "Satara",
+          "Year": 2015,
+          "Value": 1192.46,
+          "Record_Count": 365
+        },
+        {
+          "District": "Satara",
+          "Year": 2016,
+          "Value": 2676.08,
+          "Record_Count": 366
+        },
+        {
+          "District": "Satara",
+          "Year": 2017,
+          "Value": 2320.87,
+          "Record_Count": 365
+        },
+        {
+          "District": "Satara",
+          "Year": 2018,
+          "Value": 2041.54,
+          "Record_Count": 365
+        },
+        {
+          "District": "Satara",
+          "Year": 2019,
+          "Value": 3208.16,
+          "Record_Count": 365
+        },
+        {
+          "District": "Satara",
+          "Year": 2020,
+          "Value": 2627.26,
+          "Record_Count": 366
+        },
+        {
+          "District": "Satara",
+          "Year": 2021,
+          "Value": 2828.12,
+          "Record_Count": 365
+        },
+        {
+          "District": "Satara",
+          "Year": 2022,
+          "Value": 2328.73,
+          "Record_Count": 365
+        },
+        {
+          "District": "Satara",
+          "Year": 2023,
+          "Value": 2039.07,
+          "Record_Count": 365
+        },
+        {
+          "District": "Satara",
+          "Year": 2024,
+          "Value": 2897.12,
+          "Record_Count": 366
+        },
+        {
+          "District": "Satara",
+          "Year": 2025,
+          "Value": 2712.49,
+          "Record_Count": 365
+        },
+        {
+          "District": "Solapur",
+          "Year": 2015,
+          "Value": 399.88,
+          "Record_Count": 365
+        },
+        {
+          "District": "Solapur",
+          "Year": 2016,
+          "Value": 632.78,
+          "Record_Count": 366
+        },
+        {
+          "District": "Solapur",
+          "Year": 2017,
+          "Value": 681.46,
+          "Record_Count": 365
+        },
+        {
+          "District": "Solapur",
+          "Year": 2018,
+          "Value": 455.47,
+          "Record_Count": 365
+        },
+        {
+          "District": "Solapur",
+          "Year": 2019,
+          "Value": 701.01,
+          "Record_Count": 365
+        },
+        {
+          "District": "Solapur",
+          "Year": 2020,
+          "Value": 997.77,
+          "Record_Count": 366
+        },
+        {
+          "District": "Solapur",
+          "Year": 2021,
+          "Value": 796.07,
+          "Record_Count": 365
+        },
+        {
+          "District": "Solapur",
+          "Year": 2022,
+          "Value": 798.39,
+          "Record_Count": 365
+        },
+        {
+          "District": "Solapur",
+          "Year": 2023,
+          "Value": 559.57,
+          "Record_Count": 365
+        },
+        {
+          "District": "Solapur",
+          "Year": 2024,
+          "Value": 860.54,
+          "Record_Count": 366
+        },
+        {
+          "District": "Solapur",
+          "Year": 2025,
+          "Value": 925.44,
+          "Record_Count": 365
+        }
+      ],
+      "pivot_table": null,
+      "interpretation": "Daily warehouse analysis contains 55 grouped cells. SUM(Rainfall_mm) ranges from 295.93 to 3208.16 mm."
+    }
+  },
+  "drill_down": {
+    "definition": "Drills down from year to month and day for Pune during 2023.",
+    "result": {
+      "operation": "drill_down",
+      "fact_table": "Fact_Daily_Climate (NASA POWER Daily)",
+      "dimensions": [
+        "Year",
+        "Month",
+        "Day"
+      ],
+      "measure": "Rainfall_mm",
+      "unit": "mm",
+      "aggregation": "SUM",
+      "aggregation_note": null,
+      "filters": {
+        "district": "Pune",
+        "year_start": 2023,
+        "year_end": 2023,
+        "season": null
+      },
+      "sql_query": "SELECT f.Year AS Year, f.Month AS Month, f.Day AS Day, ROUND(SUM(f.Rainfall_mm), 3) AS Value, COUNT(*) AS Record_Count FROM Fact_Daily_Climate f JOIN Dim_Region r ON f.Region_ID = r.Region_ID WHERE r.District_Name = ? AND f.Year >= ? AND f.Year <= ? GROUP BY f.Year, f.Month, f.Day ORDER BY f.Year, f.Month, f.Day",
+      "sql_params": [
+        "Pune",
+        2023,
+        2023
+      ],
+      "row_count": 365,
+      "records": [
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 1,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 2,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 3,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 4,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 5,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 6,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 7,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 8,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 9,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 10,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 11,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 12,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 13,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 14,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 15,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 16,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 17,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 18,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 19,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 20,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 21,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 22,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 23,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 24,
+          "Value": 0.02,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 25,
+          "Value": 0.07,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 26,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 27,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 28,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 29,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 30,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 1,
+          "Day": 31,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 1,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 2,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 3,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 4,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 5,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 6,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 7,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 8,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 9,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 10,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 11,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 12,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 13,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 14,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 15,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 16,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 17,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 18,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 19,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 20,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 21,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 22,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 23,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 24,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 25,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 26,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 27,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 2,
+          "Day": 28,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 1,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 2,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 3,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 4,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 5,
+          "Value": 0.05,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 6,
+          "Value": 1.51,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 7,
+          "Value": 0.02,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 8,
+          "Value": 0.01,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 9,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 10,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 11,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 12,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 13,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 14,
+          "Value": 0.01,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 15,
+          "Value": 0.91,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 16,
+          "Value": 2.78,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 17,
+          "Value": 0.36,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 18,
+          "Value": 0.37,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 19,
+          "Value": 0.55,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 20,
+          "Value": 0.74,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 21,
+          "Value": 4.5,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 22,
+          "Value": 0.01,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 23,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 24,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 25,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 26,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 27,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 28,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 29,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 30,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 3,
+          "Day": 31,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 1,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 2,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 3,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 4,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 5,
+          "Value": 0.05,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 6,
+          "Value": 0.65,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 7,
+          "Value": 1.22,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 8,
+          "Value": 0.63,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 9,
+          "Value": 2.02,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 10,
+          "Value": 0.04,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 11,
+          "Value": 0.01,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 12,
+          "Value": 0.53,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 13,
+          "Value": 0.25,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 14,
+          "Value": 7.82,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 15,
+          "Value": 0.98,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 16,
+          "Value": 2.15,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 17,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 18,
+          "Value": 0.01,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 19,
+          "Value": 1.44,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 20,
+          "Value": 0.28,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 21,
+          "Value": 0.04,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 22,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 23,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 24,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 25,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 26,
+          "Value": 0.01,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 27,
+          "Value": 0.2,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 28,
+          "Value": 0.43,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 29,
+          "Value": 2.55,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 4,
+          "Day": 30,
+          "Value": 0.02,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 1,
+          "Value": 0.02,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 2,
+          "Value": 0.54,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 3,
+          "Value": 0.99,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 4,
+          "Value": 0.3,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 5,
+          "Value": 0.01,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 6,
+          "Value": 0.11,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 7,
+          "Value": 1.92,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 8,
+          "Value": 2.84,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 9,
+          "Value": 3.03,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 10,
+          "Value": 0.26,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 11,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 12,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 13,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 14,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 15,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 16,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 17,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 18,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 19,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 20,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 21,
+          "Value": 0.02,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 22,
+          "Value": 0.15,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 23,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 24,
+          "Value": 0.01,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 25,
+          "Value": 1.55,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 26,
+          "Value": 0.84,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 27,
+          "Value": 0.03,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 28,
+          "Value": 0.29,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 29,
+          "Value": 3.32,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 30,
+          "Value": 1.44,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 5,
+          "Day": 31,
+          "Value": 0.32,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 1,
+          "Value": 1.87,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 2,
+          "Value": 1.02,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 3,
+          "Value": 0.21,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 4,
+          "Value": 6.47,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 5,
+          "Value": 1.08,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 6,
+          "Value": 0.04,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 7,
+          "Value": 0.02,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 8,
+          "Value": 2.73,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 9,
+          "Value": 3.02,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 10,
+          "Value": 1.31,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 11,
+          "Value": 1.68,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 12,
+          "Value": 1.39,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 13,
+          "Value": 3.58,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 14,
+          "Value": 4.89,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 15,
+          "Value": 0.7,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 16,
+          "Value": 1.84,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 17,
+          "Value": 0.75,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 18,
+          "Value": 0.23,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 19,
+          "Value": 0.05,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 20,
+          "Value": 0.1,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 21,
+          "Value": 0.27,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 22,
+          "Value": 1.06,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 23,
+          "Value": 2.21,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 24,
+          "Value": 51.46,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 25,
+          "Value": 32.58,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 26,
+          "Value": 40.27,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 27,
+          "Value": 33.93,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 28,
+          "Value": 34.43,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 29,
+          "Value": 22.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 6,
+          "Day": 30,
+          "Value": 56.96,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 1,
+          "Value": 22.6,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 2,
+          "Value": 18.84,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 3,
+          "Value": 29.38,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 4,
+          "Value": 17.46,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 5,
+          "Value": 11.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 6,
+          "Value": 33.87,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 7,
+          "Value": 37.46,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 8,
+          "Value": 14.1,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 9,
+          "Value": 7.47,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 10,
+          "Value": 4.65,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 11,
+          "Value": 2.97,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 12,
+          "Value": 5.9,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 13,
+          "Value": 13.63,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 14,
+          "Value": 15.01,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 15,
+          "Value": 9.38,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 16,
+          "Value": 19.1,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 17,
+          "Value": 38.16,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 18,
+          "Value": 83.95,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 19,
+          "Value": 96.92,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 20,
+          "Value": 37.4,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 21,
+          "Value": 43.65,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 22,
+          "Value": 40.33,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 23,
+          "Value": 41.09,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 24,
+          "Value": 44.46,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 25,
+          "Value": 45.57,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 26,
+          "Value": 66.88,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 27,
+          "Value": 60.74,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 28,
+          "Value": 24.55,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 29,
+          "Value": 19.51,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 30,
+          "Value": 15.08,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 7,
+          "Day": 31,
+          "Value": 17.82,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 1,
+          "Value": 15.58,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 2,
+          "Value": 4.05,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 3,
+          "Value": 7.51,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 4,
+          "Value": 10.39,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 5,
+          "Value": 7.41,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 6,
+          "Value": 4.91,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 7,
+          "Value": 2.77,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 8,
+          "Value": 4.54,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 9,
+          "Value": 4.33,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 10,
+          "Value": 5.16,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 11,
+          "Value": 3.44,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 12,
+          "Value": 4.5,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 13,
+          "Value": 6.56,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 14,
+          "Value": 1.81,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 15,
+          "Value": 3.22,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 16,
+          "Value": 3.41,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 17,
+          "Value": 4.6,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 18,
+          "Value": 3.34,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 19,
+          "Value": 10.32,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 20,
+          "Value": 6.52,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 21,
+          "Value": 3.95,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 22,
+          "Value": 6.16,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 23,
+          "Value": 4.06,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 24,
+          "Value": 10.66,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 25,
+          "Value": 15.43,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 26,
+          "Value": 13.21,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 27,
+          "Value": 12.38,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 28,
+          "Value": 7.36,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 29,
+          "Value": 0.96,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 30,
+          "Value": 0.16,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 8,
+          "Day": 31,
+          "Value": 1.8,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 1,
+          "Value": 15.35,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 2,
+          "Value": 15.2,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 3,
+          "Value": 5.45,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 4,
+          "Value": 0.45,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 5,
+          "Value": 0.29,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 6,
+          "Value": 4.9,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 7,
+          "Value": 42.45,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 8,
+          "Value": 44.46,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 9,
+          "Value": 16.11,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 10,
+          "Value": 4.52,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 11,
+          "Value": 4.26,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 12,
+          "Value": 0.99,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 13,
+          "Value": 3.79,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 14,
+          "Value": 3.53,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 15,
+          "Value": 2.09,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 16,
+          "Value": 5.75,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 17,
+          "Value": 5.36,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 18,
+          "Value": 13.69,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 19,
+          "Value": 9.3,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 20,
+          "Value": 15.91,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 21,
+          "Value": 22.77,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 22,
+          "Value": 14.95,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 23,
+          "Value": 29.37,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 24,
+          "Value": 6.79,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 25,
+          "Value": 8.77,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 26,
+          "Value": 28.52,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 27,
+          "Value": 13.81,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 28,
+          "Value": 16.51,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 29,
+          "Value": 14.26,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 9,
+          "Day": 30,
+          "Value": 17.49,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 1,
+          "Value": 25.02,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 2,
+          "Value": 2.19,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 3,
+          "Value": 0.02,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 4,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 5,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 6,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 7,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 8,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 9,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 10,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 11,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 12,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 13,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 14,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 15,
+          "Value": 0.08,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 16,
+          "Value": 0.06,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 17,
+          "Value": 0.97,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 18,
+          "Value": 0.19,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 19,
+          "Value": 0.11,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 20,
+          "Value": 0.05,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 21,
+          "Value": 0.01,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 22,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 23,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 24,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 25,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 26,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 27,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 28,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 29,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 30,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 10,
+          "Day": 31,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 1,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 2,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 3,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 4,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 5,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 6,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 7,
+          "Value": 0.09,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 8,
+          "Value": 3.6,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 9,
+          "Value": 0.55,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 10,
+          "Value": 15.82,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 11,
+          "Value": 0.16,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 12,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 13,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 14,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 15,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 16,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 17,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 18,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 19,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 20,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 21,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 22,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 23,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 24,
+          "Value": 0.01,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 25,
+          "Value": 5.06,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 26,
+          "Value": 6.41,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 27,
+          "Value": 1.68,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 28,
+          "Value": 0.14,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 29,
+          "Value": 0.2,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 11,
+          "Day": 30,
+          "Value": 1.54,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 1,
+          "Value": 0.81,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 2,
+          "Value": 0.04,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 3,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 4,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 5,
+          "Value": 0.01,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 6,
+          "Value": 0.01,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 7,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 8,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 9,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 10,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 11,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 12,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 13,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 14,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 15,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 16,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 17,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 18,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 19,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 20,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 21,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 22,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 23,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 24,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 25,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 26,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 27,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 28,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 29,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 30,
+          "Value": 0.0,
+          "Record_Count": 1
+        },
+        {
+          "Year": 2023,
+          "Month": 12,
+          "Day": 31,
+          "Value": 0.0,
+          "Record_Count": 1
+        }
+      ],
+      "pivot_table": null,
+      "interpretation": "Daily warehouse analysis contains 365 grouped cells. SUM(Rainfall_mm) ranges from 0.0 to 96.92 mm."
+    }
+  },
+  "slice": {
+    "definition": "Analyzes average soil moisture during Kharif season.",
+    "result": {
+      "operation": "slice",
+      "fact_table": "Fact_Daily_Climate (NASA POWER Daily)",
+      "dimensions": [
+        "District"
+      ],
+      "measure": "Soil_Moisture_pct",
+      "unit": "%",
+      "aggregation": "AVG",
+      "aggregation_note": null,
+      "filters": {
+        "district": null,
+        "year_start": null,
+        "year_end": null,
+        "season": "Kharif"
+      },
+      "sql_query": "SELECT r.District_Name AS District, ROUND(AVG(f.Soil_Moisture_pct), 3) AS Value, COUNT(*) AS Record_Count FROM Fact_Daily_Climate f JOIN Dim_Region r ON f.Region_ID = r.Region_ID WHERE f.Season = ? GROUP BY r.District_Name ORDER BY r.District_Name",
+      "sql_params": [
+        "Kharif"
+      ],
+      "row_count": 5,
+      "records": [
+        {
+          "District": "Ahilyanagar",
+          "Value": 71.061,
+          "Record_Count": 1683
+        },
+        {
+          "District": "Nashik",
+          "Value": 88.323,
+          "Record_Count": 1683
+        },
+        {
+          "District": "Pune",
+          "Value": 86.969,
+          "Record_Count": 1683
+        },
+        {
+          "District": "Satara",
+          "Value": 89.64,
+          "Record_Count": 1683
+        },
+        {
+          "District": "Solapur",
+          "Value": 71.384,
+          "Record_Count": 1683
+        }
+      ],
+      "pivot_table": null,
+      "interpretation": "Daily warehouse analysis contains 5 grouped cells. AVG(Soil_Moisture_pct) ranges from 71.061 to 89.64 %."
+    }
+  },
+  "dice": {
+    "definition": "Selects daily Kharif rainfall between 2018 and 2023 across all five districts.",
+    "result": {
+      "operation": "dice",
+      "fact_table": "Fact_Daily_Climate (NASA POWER Daily)",
+      "dimensions": [
+        "District",
+        "Year"
+      ],
+      "measure": "Rainfall_mm",
+      "unit": "mm",
+      "aggregation": "SUM",
+      "aggregation_note": null,
+      "filters": {
+        "district": null,
+        "year_start": 2018,
+        "year_end": 2023,
+        "season": "Kharif"
+      },
+      "sql_query": "SELECT r.District_Name AS District, f.Year AS Year, ROUND(SUM(f.Rainfall_mm), 3) AS Value, COUNT(*) AS Record_Count FROM Fact_Daily_Climate f JOIN Dim_Region r ON f.Region_ID = r.Region_ID WHERE f.Year >= ? AND f.Year <= ? AND f.Season = ? GROUP BY r.District_Name, f.Year ORDER BY r.District_Name, f.Year",
+      "sql_params": [
+        2018,
+        2023,
+        "Kharif"
+      ],
+      "row_count": 30,
+      "records": [
+        {
+          "District": "Ahilyanagar",
+          "Year": 2018,
+          "Value": 280.92,
+          "Record_Count": 153
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2019,
+          "Value": 596.33,
+          "Record_Count": 153
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2020,
+          "Value": 1010.74,
+          "Record_Count": 153
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2021,
+          "Value": 619.6,
+          "Record_Count": 153
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2022,
+          "Value": 817.28,
+          "Record_Count": 153
+        },
+        {
+          "District": "Ahilyanagar",
+          "Year": 2023,
+          "Value": 406.38,
+          "Record_Count": 153
+        },
+        {
+          "District": "Nashik",
+          "Year": 2018,
+          "Value": 1377.32,
+          "Record_Count": 153
+        },
+        {
+          "District": "Nashik",
+          "Year": 2019,
+          "Value": 2364.95,
+          "Record_Count": 153
+        },
+        {
+          "District": "Nashik",
+          "Year": 2020,
+          "Value": 2074.16,
+          "Record_Count": 153
+        },
+        {
+          "District": "Nashik",
+          "Year": 2021,
+          "Value": 1549.52,
+          "Record_Count": 153
+        },
+        {
+          "District": "Nashik",
+          "Year": 2022,
+          "Value": 2304.25,
+          "Record_Count": 153
+        },
+        {
+          "District": "Nashik",
+          "Year": 2023,
+          "Value": 1420.68,
+          "Record_Count": 153
+        },
+        {
+          "District": "Pune",
+          "Year": 2018,
+          "Value": 1568.35,
+          "Record_Count": 153
+        },
+        {
+          "District": "Pune",
+          "Year": 2019,
+          "Value": 2699.02,
+          "Record_Count": 153
+        },
+        {
+          "District": "Pune",
+          "Year": 2020,
+          "Value": 2243.6,
+          "Record_Count": 153
+        },
+        {
+          "District": "Pune",
+          "Year": 2021,
+          "Value": 1991.58,
+          "Record_Count": 153
+        },
+        {
+          "District": "Pune",
+          "Year": 2022,
+          "Value": 2201.6,
+          "Record_Count": 153
+        },
+        {
+          "District": "Pune",
+          "Year": 2023,
+          "Value": 1853.37,
+          "Record_Count": 153
+        },
+        {
+          "District": "Satara",
+          "Year": 2018,
+          "Value": 1982.28,
+          "Record_Count": 153
+        },
+        {
+          "District": "Satara",
+          "Year": 2019,
+          "Value": 3185.37,
+          "Record_Count": 153
+        },
+        {
+          "District": "Satara",
+          "Year": 2020,
+          "Value": 2567.38,
+          "Record_Count": 153
+        },
+        {
+          "District": "Satara",
+          "Year": 2021,
+          "Value": 2416.08,
+          "Record_Count": 153
+        },
+        {
+          "District": "Satara",
+          "Year": 2022,
+          "Value": 2269.55,
+          "Record_Count": 153
+        },
+        {
+          "District": "Satara",
+          "Year": 2023,
+          "Value": 1947.71,
+          "Record_Count": 153
+        },
+        {
+          "District": "Solapur",
+          "Year": 2018,
+          "Value": 375.17,
+          "Record_Count": 153
+        },
+        {
+          "District": "Solapur",
+          "Year": 2019,
+          "Value": 671.2,
+          "Record_Count": 153
+        },
+        {
+          "District": "Solapur",
+          "Year": 2020,
+          "Value": 943.52,
+          "Record_Count": 153
+        },
+        {
+          "District": "Solapur",
+          "Year": 2021,
+          "Value": 625.31,
+          "Record_Count": 153
+        },
+        {
+          "District": "Solapur",
+          "Year": 2022,
+          "Value": 708.73,
+          "Record_Count": 153
+        },
+        {
+          "District": "Solapur",
+          "Year": 2023,
+          "Value": 439.0,
+          "Record_Count": 153
+        }
+      ],
+      "pivot_table": null,
+      "interpretation": "Daily warehouse analysis contains 30 grouped cells. SUM(Rainfall_mm) ranges from 280.92 to 3185.37 mm."
+    }
+  },
+  "pivot": {
+    "definition": "Compares average daily rainfall across districts and seasons.",
+    "result": {
+      "operation": "pivot",
+      "fact_table": "Fact_Daily_Climate (NASA POWER Daily)",
+      "dimensions": [
+        "District",
+        "Season"
+      ],
+      "measure": "Rainfall_mm",
+      "unit": "mm",
+      "aggregation": "AVG",
+      "aggregation_note": null,
+      "filters": {
+        "district": null,
+        "year_start": null,
+        "year_end": null,
+        "season": null
+      },
+      "sql_query": "SELECT r.District_Name AS District, f.Season AS Season, ROUND(AVG(f.Rainfall_mm), 3) AS Value, COUNT(*) AS Record_Count FROM Fact_Daily_Climate f JOIN Dim_Region r ON f.Region_ID = r.Region_ID GROUP BY r.District_Name, f.Season ORDER BY r.District_Name, f.Season",
+      "sql_params": [],
+      "row_count": 15,
+      "records": [
+        {
+          "District": "Ahilyanagar",
+          "Season": "Kharif",
+          "Value": 4.166,
+          "Record_Count": 1683
+        },
+        {
+          "District": "Ahilyanagar",
+          "Season": "Rabi",
+          "Value": 0.183,
+          "Record_Count": 1664
+        },
+        {
+          "District": "Ahilyanagar",
+          "Season": "Zaid",
+          "Value": 0.731,
+          "Record_Count": 671
+        },
+        {
+          "District": "Nashik",
+          "Season": "Kharif",
+          "Value": 12.049,
+          "Record_Count": 1683
+        },
+        {
+          "District": "Nashik",
+          "Season": "Rabi",
+          "Value": 0.236,
+          "Record_Count": 1664
+        },
+        {
+          "District": "Nashik",
+          "Season": "Zaid",
+          "Value": 0.773,
+          "Record_Count": 671
+        },
+        {
+          "District": "Pune",
+          "Season": "Kharif",
+          "Value": 13.593,
+          "Record_Count": 1683
+        },
+        {
+          "District": "Pune",
+          "Season": "Rabi",
+          "Value": 0.266,
+          "Record_Count": 1664
+        },
+        {
+          "District": "Pune",
+          "Season": "Zaid",
+          "Value": 1.414,
+          "Record_Count": 671
+        },
+        {
+          "District": "Satara",
+          "Season": "Kharif",
+          "Value": 15.091,
+          "Record_Count": 1683
+        },
+        {
+          "District": "Satara",
+          "Season": "Rabi",
+          "Value": 0.225,
+          "Record_Count": 1664
+        },
+        {
+          "District": "Satara",
+          "Season": "Zaid",
+          "Value": 1.64,
+          "Record_Count": 671
+        },
+        {
+          "District": "Solapur",
+          "Season": "Kharif",
+          "Value": 4.044,
+          "Record_Count": 1683
+        },
+        {
+          "District": "Solapur",
+          "Season": "Rabi",
+          "Value": 0.144,
+          "Record_Count": 1664
+        },
+        {
+          "District": "Solapur",
+          "Season": "Zaid",
+          "Value": 1.138,
+          "Record_Count": 671
+        }
+      ],
+      "pivot_table": {
+        "row_dimension": "District",
+        "col_dimension": "Season",
+        "columns": [
+          "District",
+          "Kharif",
+          "Rabi",
+          "Zaid"
+        ],
+        "rows": [
+          {
+            "District": "Ahilyanagar",
+            "Kharif": 4.166,
+            "Rabi": 0.183,
+            "Zaid": 0.731
+          },
+          {
+            "District": "Nashik",
+            "Kharif": 12.049,
+            "Rabi": 0.236,
+            "Zaid": 0.773
+          },
+          {
+            "District": "Pune",
+            "Kharif": 13.593,
+            "Rabi": 0.266,
+            "Zaid": 1.414
+          },
+          {
+            "District": "Satara",
+            "Kharif": 15.091,
+            "Rabi": 0.225,
+            "Zaid": 1.64
+          },
+          {
+            "District": "Solapur",
+            "Kharif": 4.044,
+            "Rabi": 0.144,
+            "Zaid": 1.138
+          }
+        ]
+      },
+      "interpretation": "Daily warehouse analysis contains 15 grouped cells. AVG(Rainfall_mm) ranges from 0.144 to 15.091 mm."
+    }
+  }
+}

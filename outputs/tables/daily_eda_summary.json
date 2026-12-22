@@ -1,0 +1,683 @@
+{
+  "dataset_information": {
+    "total_records": 20090,
+    "total_columns": 23,
+    "district_count": 5,
+    "date_start": "2015-01-01",
+    "date_end": "2025-12-31",
+    "data_source": "NASA POWER Agroclimatology daily data",
+    "synthetic_records": 0
+  },
+  "daily_univariate_statistics": {
+    "Rainfall_mm": {
+      "count": 20090,
+      "mean": 4.3775,
+      "median": 0.01,
+      "mode": 0.0,
+      "min": 0.0,
+      "max": 260.72,
+      "range": 260.72,
+      "variance": 132.8567,
+      "std_dev": 11.5263,
+      "q1": 0.0,
+      "q3": 2.82,
+      "iqr": 2.82,
+      "skewness": 5.1383
+    },
+    "Temperature_C": {
+      "count": 20090,
+      "mean": 25.1311,
+      "median": 24.64,
+      "mode": 24.16,
+      "min": 12.71,
+      "max": 36.98,
+      "range": 24.27,
+      "variance": 13.798,
+      "std_dev": 3.7146,
+      "q1": 22.84,
+      "q3": 27.4,
+      "iqr": 4.56,
+      "skewness": 0.3509
+    },
+    "Temp_Max_C": {
+      "count": 20090,
+      "mean": 31.8518,
+      "median": 30.79,
+      "mode": 27.11,
+      "min": 20.71,
+      "max": 44.51,
+      "range": 23.8,
+      "variance": 22.3281,
+      "std_dev": 4.7253,
+      "q1": 27.9925,
+      "q3": 35.36,
+      "iqr": 7.3675,
+      "skewness": 0.5487
+    },
+    "Temp_Min_C": {
+      "count": 20090,
+      "mean": 19.3801,
+      "median": 20.73,
+      "mode": 21.98,
+      "min": 5.58,
+      "max": 29.46,
+      "range": 23.88,
+      "variance": 16.1355,
+      "std_dev": 4.0169,
+      "q1": 16.23,
+      "q3": 22.37,
+      "iqr": 6.14,
+      "skewness": -0.5989
+    },
+    "Humidity_pct": {
+      "count": 20090,
+      "mean": 62.5161,
+      "median": 67.16,
+      "mode": 92.46,
+      "min": 6.58,
+      "max": 97.01,
+      "range": 90.43,
+      "variance": 524.1957,
+      "std_dev": 22.8953,
+      "q1": 42.73,
+      "q3": 82.2675,
+      "iqr": 39.5375,
+      "skewness": -0.341
+    },
+    "Soil_Moisture_pct": {
+      "count": 20090,
+      "mean": 68.7696,
+      "median": 64.0,
+      "mode": 59.0,
+      "min": 46.0,
+      "max": 100.0,
+      "range": 54.0,
+      "variance": 250.9711,
+      "std_dev": 15.8421,
+      "q1": 58.0,
+      "q3": 80.0,
+      "iqr": 22.0,
+      "skewness": 0.5712
+    },
+    "Solar_Radiation_MJ_m2_day": {
+      "count": 20090,
+      "mean": 18.3011,
+      "median": 18.285,
+      "mode": 18.08,
+      "min": 2.03,
+      "max": 29.09,
+      "range": 27.06,
+      "variance": 25.0556,
+      "std_dev": 5.0056,
+      "q1": 15.2,
+      "q3": 21.76,
+      "iqr": 6.56,
+      "skewness": -0.2124
+    },
+    "Diurnal_Temp_Range_C": {
+      "count": 20090,
+      "mean": 12.4716,
+      "median": 12.97,
+      "mode": 17.6,
+      "min": 0.91,
+      "max": 24.52,
+      "range": 23.61,
+      "variance": 25.7669,
+      "std_dev": 5.0761,
+      "q1": 8.11,
+      "q3": 16.92,
+      "iqr": 8.81,
+      "skewness": -0.2192
+    },
+    "Rainfall_7Day_Sum_mm": {
+      "count": 20090,
+      "mean": 30.6426,
+      "median": 1.99,
+      "mode": 0.0,
+      "min": 0.0,
+      "max": 652.93,
+      "range": 652.93,
+      "variance": 3973.3699,
+      "std_dev": 63.0347,
+      "q1": 0.0,
+      "q3": 30.8575,
+      "iqr": 30.8575,
+      "skewness": 3.3954
+    },
+    "Rainfall_30Day_Sum_mm": {
+      "count": 20090,
+      "mean": 131.3253,
+      "median": 21.88,
+      "mode": 0.0,
+      "min": 0.0,
+      "max": 1394.99,
+      "range": 1394.99,
+      "variance": 45710.5749,
+      "std_dev": 213.8003,
+      "q1": 1.25,
+      "q3": 171.82,
+      "iqr": 170.57,
+      "skewness": 2.2261
+    }
+  },
+  "district_summary": [
+    {
+      "District": "Ahilyanagar",
+      "Record_Count": 4018,
+      "Mean_Daily_Rainfall_mm": 1.94,
+      "Total_Rainfall_mm": 7805.92,
+      "Mean_Temperature_C": 25.71,
+      "Mean_Humidity_pct": 56.1,
+      "Mean_Soil_Moisture_pct": 65.72
+    },
+    {
+      "District": "Nashik",
+      "Record_Count": 4018,
+      "Mean_Daily_Rainfall_mm": 5.27,
+      "Total_Rainfall_mm": 21189.73,
+      "Mean_Temperature_C": 24.43,
+      "Mean_Humidity_pct": 63.01,
+      "Mean_Soil_Moisture_pct": 72.34
+    },
+    {
+      "District": "Pune",
+      "Record_Count": 4018,
+      "Mean_Daily_Rainfall_mm": 6.04,
+      "Total_Rainfall_mm": 24268.52,
+      "Mean_Temperature_C": 23.85,
+      "Mean_Humidity_pct": 68.85,
+      "Mean_Soil_Moisture_pct": 70.56
+    },
+    {
+      "District": "Satara",
+      "Record_Count": 4018,
+      "Mean_Daily_Rainfall_mm": 6.69,
+      "Total_Rainfall_mm": 26871.9,
+      "Mean_Temperature_C": 24.86,
+      "Mean_Humidity_pct": 68.91,
+      "Mean_Soil_Moisture_pct": 69.04
+    },
+    {
+      "District": "Solapur",
+      "Record_Count": 4018,
+      "Mean_Daily_Rainfall_mm": 1.94,
+      "Total_Rainfall_mm": 7808.38,
+      "Mean_Temperature_C": 26.81,
+      "Mean_Humidity_pct": 55.71,
+      "Mean_Soil_Moisture_pct": 66.19
+    }
+  ],
+  "annual_summary": [
+    {
+      "Year": 2015,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 621.7,
+      "Mean_Temperature_C": 26.03,
+      "Mean_Humidity_pct": 53.26,
+      "Mean_Soil_Moisture_pct": 62.32
+    },
+    {
+      "Year": 2015,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 1326.94,
+      "Mean_Temperature_C": 24.55,
+      "Mean_Humidity_pct": 61.6,
+      "Mean_Soil_Moisture_pct": 69.08
+    },
+    {
+      "Year": 2015,
+      "District": "Pune",
+      "Total_Rainfall_mm": 1297.32,
+      "Mean_Temperature_C": 23.97,
+      "Mean_Humidity_pct": 66.9,
+      "Mean_Soil_Moisture_pct": 64.28
+    },
+    {
+      "Year": 2015,
+      "District": "Satara",
+      "Total_Rainfall_mm": 1192.46,
+      "Mean_Temperature_C": 25.05,
+      "Mean_Humidity_pct": 66.47,
+      "Mean_Soil_Moisture_pct": 62.74
+    },
+    {
+      "Year": 2015,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 399.88,
+      "Mean_Temperature_C": 27.43,
+      "Mean_Humidity_pct": 50.24,
+      "Mean_Soil_Moisture_pct": 61.33
+    },
+    {
+      "Year": 2016,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 625.52,
+      "Mean_Temperature_C": 25.69,
+      "Mean_Humidity_pct": 52.52,
+      "Mean_Soil_Moisture_pct": 64.66
+    },
+    {
+      "Year": 2016,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 2028.56,
+      "Mean_Temperature_C": 24.4,
+      "Mean_Humidity_pct": 59.67,
+      "Mean_Soil_Moisture_pct": 70.81
+    },
+    {
+      "Year": 2016,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2256.17,
+      "Mean_Temperature_C": 23.73,
+      "Mean_Humidity_pct": 65.78,
+      "Mean_Soil_Moisture_pct": 68.63
+    },
+    {
+      "Year": 2016,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2676.08,
+      "Mean_Temperature_C": 24.66,
+      "Mean_Humidity_pct": 66.22,
+      "Mean_Soil_Moisture_pct": 67.18
+    },
+    {
+      "Year": 2016,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 632.78,
+      "Mean_Temperature_C": 26.86,
+      "Mean_Humidity_pct": 52.32,
+      "Mean_Soil_Moisture_pct": 64.64
+    },
+    {
+      "Year": 2017,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 712.76,
+      "Mean_Temperature_C": 25.71,
+      "Mean_Humidity_pct": 52.98,
+      "Mean_Soil_Moisture_pct": 65.16
+    },
+    {
+      "Year": 2017,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 1900.74,
+      "Mean_Temperature_C": 24.4,
+      "Mean_Humidity_pct": 60.72,
+      "Mean_Soil_Moisture_pct": 72.66
+    },
+    {
+      "Year": 2017,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2269.6,
+      "Mean_Temperature_C": 23.83,
+      "Mean_Humidity_pct": 66.48,
+      "Mean_Soil_Moisture_pct": 70.33
+    },
+    {
+      "Year": 2017,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2320.87,
+      "Mean_Temperature_C": 24.72,
+      "Mean_Humidity_pct": 67.5,
+      "Mean_Soil_Moisture_pct": 69.09
+    },
+    {
+      "Year": 2017,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 681.46,
+      "Mean_Temperature_C": 26.81,
+      "Mean_Humidity_pct": 52.33,
+      "Mean_Soil_Moisture_pct": 65.45
+    },
+    {
+      "Year": 2018,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 295.93,
+      "Mean_Temperature_C": 26.47,
+      "Mean_Humidity_pct": 45.94,
+      "Mean_Soil_Moisture_pct": 60.66
+    },
+    {
+      "Year": 2018,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 1383.37,
+      "Mean_Temperature_C": 24.85,
+      "Mean_Humidity_pct": 55.41,
+      "Mean_Soil_Moisture_pct": 67.4
+    },
+    {
+      "Year": 2018,
+      "District": "Pune",
+      "Total_Rainfall_mm": 1601.14,
+      "Mean_Temperature_C": 23.94,
+      "Mean_Humidity_pct": 64.12,
+      "Mean_Soil_Moisture_pct": 66.41
+    },
+    {
+      "Year": 2018,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2041.54,
+      "Mean_Temperature_C": 24.88,
+      "Mean_Humidity_pct": 65.33,
+      "Mean_Soil_Moisture_pct": 65.96
+    },
+    {
+      "Year": 2018,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 455.47,
+      "Mean_Temperature_C": 27.1,
+      "Mean_Humidity_pct": 48.9,
+      "Mean_Soil_Moisture_pct": 61.96
+    },
+    {
+      "Year": 2019,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 615.04,
+      "Mean_Temperature_C": 25.95,
+      "Mean_Humidity_pct": 55.02,
+      "Mean_Soil_Moisture_pct": 65.1
+    },
+    {
+      "Year": 2019,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 2415.26,
+      "Mean_Temperature_C": 24.34,
+      "Mean_Humidity_pct": 63.84,
+      "Mean_Soil_Moisture_pct": 74.29
+    },
+    {
+      "Year": 2019,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2747.45,
+      "Mean_Temperature_C": 24.23,
+      "Mean_Humidity_pct": 67.15,
+      "Mean_Soil_Moisture_pct": 71.39
+    },
+    {
+      "Year": 2019,
+      "District": "Satara",
+      "Total_Rainfall_mm": 3208.16,
+      "Mean_Temperature_C": 25.14,
+      "Mean_Humidity_pct": 68.05,
+      "Mean_Soil_Moisture_pct": 70.11
+    },
+    {
+      "Year": 2019,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 701.01,
+      "Mean_Temperature_C": 27.23,
+      "Mean_Humidity_pct": 54.38,
+      "Mean_Soil_Moisture_pct": 66.24
+    },
+    {
+      "Year": 2020,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 1052.99,
+      "Mean_Temperature_C": 25.37,
+      "Mean_Humidity_pct": 62.83,
+      "Mean_Soil_Moisture_pct": 71.93
+    },
+    {
+      "Year": 2020,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 2112.59,
+      "Mean_Temperature_C": 24.27,
+      "Mean_Humidity_pct": 67.26,
+      "Mean_Soil_Moisture_pct": 75.09
+    },
+    {
+      "Year": 2020,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2290.4,
+      "Mean_Temperature_C": 23.73,
+      "Mean_Humidity_pct": 73.5,
+      "Mean_Soil_Moisture_pct": 73.99
+    },
+    {
+      "Year": 2020,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2627.26,
+      "Mean_Temperature_C": 24.82,
+      "Mean_Humidity_pct": 72.99,
+      "Mean_Soil_Moisture_pct": 72.42
+    },
+    {
+      "Year": 2020,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 997.77,
+      "Mean_Temperature_C": 26.66,
+      "Mean_Humidity_pct": 61.57,
+      "Mean_Soil_Moisture_pct": 70.57
+    },
+    {
+      "Year": 2021,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 754.07,
+      "Mean_Temperature_C": 25.39,
+      "Mean_Humidity_pct": 62.22,
+      "Mean_Soil_Moisture_pct": 66.98
+    },
+    {
+      "Year": 2021,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 1875.55,
+      "Mean_Temperature_C": 24.41,
+      "Mean_Humidity_pct": 67.23,
+      "Mean_Soil_Moisture_pct": 74.43
+    },
+    {
+      "Year": 2021,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2424.5,
+      "Mean_Temperature_C": 23.78,
+      "Mean_Humidity_pct": 73.29,
+      "Mean_Soil_Moisture_pct": 74.2
+    },
+    {
+      "Year": 2021,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2828.12,
+      "Mean_Temperature_C": 24.81,
+      "Mean_Humidity_pct": 73.52,
+      "Mean_Soil_Moisture_pct": 72.64
+    },
+    {
+      "Year": 2021,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 796.07,
+      "Mean_Temperature_C": 26.4,
+      "Mean_Humidity_pct": 61.86,
+      "Mean_Soil_Moisture_pct": 67.43
+    },
+    {
+      "Year": 2022,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 838.67,
+      "Mean_Temperature_C": 25.24,
+      "Mean_Humidity_pct": 59.91,
+      "Mean_Soil_Moisture_pct": 69.43
+    },
+    {
+      "Year": 2022,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 2330.61,
+      "Mean_Temperature_C": 24.11,
+      "Mean_Humidity_pct": 65.7,
+      "Mean_Soil_Moisture_pct": 73.92
+    },
+    {
+      "Year": 2022,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2223.42,
+      "Mean_Temperature_C": 23.5,
+      "Mean_Humidity_pct": 71.7,
+      "Mean_Soil_Moisture_pct": 72.42
+    },
+    {
+      "Year": 2022,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2328.73,
+      "Mean_Temperature_C": 24.47,
+      "Mean_Humidity_pct": 71.95,
+      "Mean_Soil_Moisture_pct": 69.78
+    },
+    {
+      "Year": 2022,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 798.39,
+      "Mean_Temperature_C": 26.31,
+      "Mean_Humidity_pct": 59.82,
+      "Mean_Soil_Moisture_pct": 68.5
+    },
+    {
+      "Year": 2023,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 520.08,
+      "Mean_Temperature_C": 25.73,
+      "Mean_Humidity_pct": 55.85,
+      "Mean_Soil_Moisture_pct": 62.95
+    },
+    {
+      "Year": 2023,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 1496.08,
+      "Mean_Temperature_C": 24.38,
+      "Mean_Humidity_pct": 62.8,
+      "Mean_Soil_Moisture_pct": 69.81
+    },
+    {
+      "Year": 2023,
+      "District": "Pune",
+      "Total_Rainfall_mm": 1940.73,
+      "Mean_Temperature_C": 23.82,
+      "Mean_Humidity_pct": 68.73,
+      "Mean_Soil_Moisture_pct": 68.85
+    },
+    {
+      "Year": 2023,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2039.07,
+      "Mean_Temperature_C": 25.02,
+      "Mean_Humidity_pct": 67.03,
+      "Mean_Soil_Moisture_pct": 66.44
+    },
+    {
+      "Year": 2023,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 559.57,
+      "Mean_Temperature_C": 26.95,
+      "Mean_Humidity_pct": 53.93,
+      "Mean_Soil_Moisture_pct": 63.48
+    },
+    {
+      "Year": 2024,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 1003.63,
+      "Mean_Temperature_C": 26.02,
+      "Mean_Humidity_pct": 58.11,
+      "Mean_Soil_Moisture_pct": 67.06
+    },
+    {
+      "Year": 2024,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 2138.74,
+      "Mean_Temperature_C": 24.8,
+      "Mean_Humidity_pct": 63.99,
+      "Mean_Soil_Moisture_pct": 73.05
+    },
+    {
+      "Year": 2024,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2614.38,
+      "Mean_Temperature_C": 24.24,
+      "Mean_Humidity_pct": 69.7,
+      "Mean_Soil_Moisture_pct": 71.27
+    },
+    {
+      "Year": 2024,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2897.12,
+      "Mean_Temperature_C": 25.31,
+      "Mean_Humidity_pct": 69.53,
+      "Mean_Soil_Moisture_pct": 69.64
+    },
+    {
+      "Year": 2024,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 860.54,
+      "Mean_Temperature_C": 27.14,
+      "Mean_Humidity_pct": 58.3,
+      "Mean_Soil_Moisture_pct": 68.82
+    },
+    {
+      "Year": 2025,
+      "District": "Ahilyanagar",
+      "Total_Rainfall_mm": 765.53,
+      "Mean_Temperature_C": 25.19,
+      "Mean_Humidity_pct": 58.47,
+      "Mean_Soil_Moisture_pct": 66.6
+    },
+    {
+      "Year": 2025,
+      "District": "Nashik",
+      "Total_Rainfall_mm": 2181.29,
+      "Mean_Temperature_C": 24.17,
+      "Mean_Humidity_pct": 64.9,
+      "Mean_Soil_Moisture_pct": 75.22
+    },
+    {
+      "Year": 2025,
+      "District": "Pune",
+      "Total_Rainfall_mm": 2603.41,
+      "Mean_Temperature_C": 23.54,
+      "Mean_Humidity_pct": 69.99,
+      "Mean_Soil_Moisture_pct": 74.41
+    },
+    {
+      "Year": 2025,
+      "District": "Satara",
+      "Total_Rainfall_mm": 2712.49,
+      "Mean_Temperature_C": 24.59,
+      "Mean_Humidity_pct": 69.37,
+      "Mean_Soil_Moisture_pct": 73.41
+    },
+    {
+      "Year": 2025,
+      "District": "Solapur",
+      "Total_Rainfall_mm": 925.44,
+      "Mean_Temperature_C": 26.05,
+      "Mean_Humidity_pct": 59.15,
+      "Mean_Soil_Moisture_pct": 69.65
+    }
+  ],
+  "seasonal_summary": [
+    {
+      "Season": "Kharif",
+      "Record_Count": 8415,
+      "Mean_Daily_Rainfall_mm": 9.79,
+      "Total_Rainfall_mm": 82370.52,
+      "Mean_Temperature_C": 24.95,
+      "Mean_Soil_Moisture_pct": 81.48
+    },
+    {
+      "Season": "Rabi",
+      "Record_Count": 8320,
+      "Mean_Daily_Rainfall_mm": 0.21,
+      "Total_Rainfall_mm": 1752.46,
+      "Mean_Temperature_C": 23.14,
+      "Mean_Soil_Moisture_pct": 61.54
+    },
+    {
+      "Season": "Zaid",
+      "Record_Count": 3355,
+      "Mean_Daily_Rainfall_mm": 1.14,
+      "Total_Rainfall_mm": 3821.47,
+      "Mean_Temperature_C": 30.51,
+      "Mean_Soil_Moisture_pct": 54.82
+    }
+  ],
+  "insights": [
+    "Daily dataset contains 20090 valid observations across 5 districts.",
+    "Highest daily rainfall was 260.72 mm in Ahilyanagar on 2024-08-18.",
+    "Highest recorded mean daily temperature was 36.98 \u00b0C in Solapur on 2020-05-25."
+  ]
+}

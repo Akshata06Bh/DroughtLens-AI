@@ -24,10 +24,12 @@ METADATA_DIR = DATA_DIR / "metadata"
 SAMPLE_DIR = DATA_DIR / "sample"
 
 CLIMATE_RAW_FILE = RAW_DIR / "climate_monthly_raw.csv"
+CLIMATE_DAILY_RAW_FILE = RAW_DIR / "climate_daily_raw.csv"
 CROP_YIELD_RAW_FILE = RAW_DIR / "crop_yield_seasonal_raw.csv"
 NASA_POWER_RAW_JSON = RAW_DIR / "nasa_power_raw.json"
 
 CLIMATE_PROCESSED_FILE = PROCESSED_DIR / "climate_monthly_processed.csv"
+CLIMATE_DAILY_PROCESSED_FILE = PROCESSED_DIR / "climate_daily_processed.csv"
 CROP_YIELD_PROCESSED_FILE = PROCESSED_DIR / "crop_yield_seasonal_processed.csv"
 INTEGRATED_SEASONAL_FILE = PROCESSED_DIR / "integrated_seasonal_dataset.csv"
 

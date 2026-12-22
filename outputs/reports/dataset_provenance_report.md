@@ -1,6 +1,6 @@
 # DroughtLens AI — Dataset Provenance & Coverage Report
 
-Generated UTC: 2026-12-15 19:04:39
+Generated UTC: 2026-12-22 13:41:13
 
 ## 1. Real-World Climate Dataset (`climate_monthly_raw.csv`)
 - **Source:** NASA Prediction Of Worldwide Energy Resources (POWER) Agroclimatology (`AG`) Monthly API (MERRA-2 / GEOS-5 assimilation)

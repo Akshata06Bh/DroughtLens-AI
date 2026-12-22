@@ -1,14 +1,16 @@
 {
-  "last_run_utc": "2026-12-15T19:13:28.355911+00:00",
+  "last_run_utc": "2026-12-22T17:25:30.182927+00:00",
   "fact_climate_total": 660,
+  "fact_daily_climate_total": 20090,
   "fact_crop_yield_total": 385,
   "table_counts": {
+    "Fact_Daily_Climate": 20090,
+    "Fact_Climate": 660,
     "Dim_Region": 5,
     "Dim_Time": 132,
     "Dim_Season_Time": 33,
     "Dim_Crop": 7,
     "Dim_Drought": 3,
-    "Fact_Climate": 660,
     "Fact_Crop_Yield": 385,
     "Dim_Country_SF": 1,
     "Dim_State_SF": 1,
@@ -17,14 +19,14 @@
     "Dim_Year_SF": 11,
     "Dim_Quarter_SF": 44,
     "Dim_Month_SF": 132,
-    "ETL_Log": 10,
+    "ETL_Log": 20,
     "ETL_Rejected_Rows": 0,
-    "Warehouse_Metadata": 9
+    "Warehouse_Metadata": 10
   },
   "recent_etl_logs": [
     {
-      "Log_ID": 10,
-      "Run_Timestamp": "2026-12-15T19:13:28.355911+00:00",
+      "Log_ID": 20,
+      "Run_Timestamp": "2026-12-22T17:25:30.182927+00:00",
       "Pipeline_Stage": "FULL_ETL",
       "Target_Table": "Fact_Crop_Yield",
       "Rows_Extracted": 385,
@@ -35,8 +37,20 @@
       "Notes": "Total rows in Fact_Crop_Yield: 385"
     },
     {
-      "Log_ID": 9,
-      "Run_Timestamp": "2026-12-15T19:13:28.355911+00:00",
+      "Log_ID": 19,
+      "Run_Timestamp": "2026-12-22T17:25:30.182927+00:00",
+      "Pipeline_Stage": "FULL_ETL",
+      "Target_Table": "Fact_Daily_Climate",
+      "Rows_Extracted": 20090,
+      "Rows_Validated": 20090,
+      "Rows_Loaded": 0,
+      "Rows_Rejected": 0,
+      "Status": "SUCCESS",
+      "Notes": "Total rows in Fact_Daily_Climate: 20090"
+    },
+    {
+      "Log_ID": 18,
+      "Run_Timestamp": "2026-12-22T17:25:30.182927+00:00",
       "Pipeline_Stage": "FULL_ETL",
       "Target_Table": "Fact_Climate",
       "Rows_Extracted": 660,
@@ -47,8 +61,8 @@
       "Notes": "Total rows in Fact_Climate: 660"
     },
     {
-      "Log_ID": 8,
-      "Run_Timestamp": "2026-12-15T19:04:42.473328+00:00",
+      "Log_ID": 17,
+      "Run_Timestamp": "2026-12-22T17:24:30.386982+00:00",
       "Pipeline_Stage": "FULL_ETL",
       "Target_Table": "Fact_Crop_Yield",
       "Rows_Extracted": 385,
@@ -59,8 +73,20 @@
       "Notes": "Total rows in Fact_Crop_Yield: 385"
     },
     {
-      "Log_ID": 7,
-      "Run_Timestamp": "2026-12-15T19:04:42.473328+00:00",
+      "Log_ID": 16,
+      "Run_Timestamp": "2026-12-22T17:24:30.386982+00:00",
+      "Pipeline_Stage": "FULL_ETL",
+      "Target_Table": "Fact_Daily_Climate",
+      "Rows_Extracted": 20090,
+      "Rows_Validated": 20090,
+      "Rows_Loaded": 20090,
+      "Rows_Rejected": 0,
+      "Status": "SUCCESS",
+      "Notes": "Total rows in Fact_Daily_Climate: 20090"
+    },
+    {
+      "Log_ID": 15,
+      "Run_Timestamp": "2026-12-22T17:24:30.386982+00:00",
       "Pipeline_Stage": "FULL_ETL",
       "Target_Table": "Fact_Climate",
       "Rows_Extracted": 660,
@@ -71,8 +97,8 @@
       "Notes": "Total rows in Fact_Climate: 660"
     },
     {
-      "Log_ID": 6,
-      "Run_Timestamp": "2026-12-15T19:02:51.566568+00:00",
+      "Log_ID": 14,
+      "Run_Timestamp": "2026-12-22T13:45:15.607872+00:00",
       "Pipeline_Stage": "FULL_ETL",
       "Target_Table": "Fact_Crop_Yield",
       "Rows_Extracted": 385,
@@ -83,8 +109,8 @@
       "Notes": "Total rows in Fact_Crop_Yield: 385"
     },
     {
-      "Log_ID": 5,
-      "Run_Timestamp": "2026-12-15T19:02:51.566568+00:00",
+      "Log_ID": 13,
+      "Run_Timestamp": "2026-12-22T13:45:15.607872+00:00",
       "Pipeline_Stage": "FULL_ETL",
       "Target_Table": "Fact_Climate",
       "Rows_Extracted": 660,
@@ -95,8 +121,8 @@
       "Notes": "Total rows in Fact_Climate: 660"
     },
     {
-      "Log_ID": 4,
-      "Run_Timestamp": "2026-12-15T18:54:54.496905+00:00",
+      "Log_ID": 12,
+      "Run_Timestamp": "2026-12-22T13:41:16.239027+00:00",
       "Pipeline_Stage": "FULL_ETL",
       "Target_Table": "Fact_Crop_Yield",
       "Rows_Extracted": 385,
@@ -107,37 +133,13 @@
       "Notes": "Total rows in Fact_Crop_Yield: 385"
     },
     {
-      "Log_ID": 3,
-      "Run_Timestamp": "2026-12-15T18:54:54.496905+00:00",
+      "Log_ID": 11,
+      "Run_Timestamp": "2026-12-22T13:41:16.239027+00:00",
       "Pipeline_Stage": "FULL_ETL",
       "Target_Table": "Fact_Climate",
       "Rows_Extracted": 660,
       "Rows_Validated": 660,
       "Rows_Loaded": 0,
-      "Rows_Rejected": 0,
-      "Status": "SUCCESS",
-      "Notes": "Total rows in Fact_Climate: 660"
-    },
-    {
-      "Log_ID": 2,
-      "Run_Timestamp": "2026-12-15T18:54:50.720084+00:00",
-      "Pipeline_Stage": "FULL_ETL",
-      "Target_Table": "Fact_Crop_Yield",
-      "Rows_Extracted": 385,
-      "Rows_Validated": 385,
-      "Rows_Loaded": 385,
-      "Rows_Rejected": 0,
-      "Status": "SUCCESS",
-      "Notes": "Total rows in Fact_Crop_Yield: 385"
-    },
-    {
-      "Log_ID": 1,
-      "Run_Timestamp": "2026-12-15T18:54:50.720084+00:00",
-      "Pipeline_Stage": "FULL_ETL",
-      "Target_Table": "Fact_Climate",
-      "Rows_Extracted": 660,
-      "Rows_Validated": 660,
-      "Rows_Loaded": 660,
       "Rows_Rejected": 0,
       "Status": "SUCCESS",
       "Notes": "Total rows in Fact_Climate: 660"

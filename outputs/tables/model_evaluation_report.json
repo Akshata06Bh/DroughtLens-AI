@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_utc": "2026-12-15T19:07:49.025687+00:00",
+    "generated_utc": "2026-12-22T13:42:09.356163+00:00",
     "classification": {
       "artifact": "models/drought_classifier.joblib",
       "selected_model": "Gradient Boosting",

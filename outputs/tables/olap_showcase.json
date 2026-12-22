@@ -1,9 +1,9 @@
 {
   "roll_up": {
-    "definition": "Aggregates finer monthly observations up to higher-level District x Year summaries.",
+    "definition": "Aggregates monthly observations into District x Year rainfall summaries.",
     "result": {
       "operation": "roll_up",
-      "fact_table": "Fact_Climate (NASA POWER)",
+      "fact_table": "Fact_Climate (NASA POWER Monthly)",
       "dimensions": [
         "District",
         "Year"
@@ -359,10 +359,10 @@
     }
   },
   "drill_down": {
-    "definition": "Navigates from annual/seasonal level down to Quarter x Month granularity for Pune (2023).",
+    "definition": "Navigates to Quarter x Month granularity for Pune during 2023.",
     "result": {
       "operation": "drill_down",
-      "fact_table": "Fact_Climate (NASA POWER)",
+      "fact_table": "Fact_Climate (NASA POWER Monthly)",
       "dimensions": [
         "Year",
         "Quarter",
@@ -477,10 +477,10 @@
     }
   },
   "slice": {
-    "definition": "Fixes a single dimension value (Season = 'Kharif') across all districts and years.",
+    "definition": "Fixes Season = Kharif across districts and years.",
     "result": {
       "operation": "slice",
-      "fact_table": "Fact_Climate (NASA POWER)",
+      "fact_table": "Fact_Climate (NASA POWER Monthly)",
       "dimensions": [
         "District"
       ],
@@ -532,10 +532,10 @@
     }
   },
   "dice": {
-    "definition": "Selects a sub-cube across multiple dimension conditions (Solapur & Ahilyanagar via Kharif 2018-2023).",
+    "definition": "Analyzes Kharif season soil moisture between 2018 and 2023.",
     "result": {
       "operation": "dice",
-      "fact_table": "Fact_Climate (NASA POWER)",
+      "fact_table": "Fact_Climate (NASA POWER Monthly)",
       "dimensions": [
         "District",
         "Year"
@@ -745,10 +745,10 @@
     }
   },
   "pivot": {
-    "definition": "Cross-tabulates District (rows) against Season (columns) for average monthly Rainfall_mm.",
+    "definition": "Compares average monthly rainfall across districts and seasons.",
     "result": {
       "operation": "pivot",
-      "fact_table": "Fact_Climate (NASA POWER)",
+      "fact_table": "Fact_Climate (NASA POWER Monthly)",
       "dimensions": [
         "District",
         "Season"

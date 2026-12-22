@@ -1,0 +1,49 @@
+{
+  "dataset": "Daily NASA POWER climate data",
+  "total_records": 20090,
+  "total_columns": 23,
+  "date_start": "2015-01-01",
+  "date_end": "2025-12-31",
+  "district_record_counts": {
+    "Ahilyanagar": 4018,
+    "Nashik": 4018,
+    "Pune": 4018,
+    "Satara": 4018,
+    "Solapur": 4018
+  },
+  "missing_values": {
+    "District": 0,
+    "State": 0,
+    "Latitude": 0,
+    "Longitude": 0,
+    "Agro_Zone": 0,
+    "Date": 0,
+    "Year": 0,
+    "Month": 0,
+    "Day": 0,
+    "DayOfYear": 0,
+    "Season": 0,
+    "Rainfall_mm": 0,
+    "Temperature_C": 0,
+    "Temp_Max_C": 0,
+    "Temp_Min_C": 0,
+    "Humidity_pct": 0,
+    "Soil_Moisture_pct": 0,
+    "Solar_Radiation_MJ_m2_day": 0,
+    "Data_Source": 0,
+    "Is_Synthetic": 0,
+    "Diurnal_Temp_Range_C": 0,
+    "Rainfall_7Day_Sum_mm": 0,
+    "Rainfall_30Day_Sum_mm": 0
+  },
+  "duplicate_district_date_records": 0,
+  "synthetic_records": 0,
+  "range_check_issues": {
+    "Rainfall_mm": 0,
+    "Humidity_pct": 0,
+    "Soil_Moisture_pct": 0,
+    "Solar_Radiation_MJ_m2_day": 0
+  },
+  "data_source": "NASA POWER daily Agroclimatology API",
+  "note": "Daily gridded estimates at selected district coordinates. Daily data is maintained separately from monthly and seasonal model datasets."
+}
